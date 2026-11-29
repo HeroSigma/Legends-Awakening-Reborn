@@ -10,18 +10,8 @@ Route110_OnResume:
 
 Route110_OnTransition:
 	setflag FLAG_TEMP_1
-	call_if_eq VAR_REGISTER_BIRCH_STATE, 2, Route110_EventScript_CheckRowanGift
 	call_if_eq VAR_CYCLING_CHALLENGE_STATE, 1, Route110_EventScript_SaveCyclingMusic
 	end
-
-Route110_EventScript_CheckRowanGift::
-	checkitem ITEM_Z_POWER_RING
-	goto_if_eq VAR_RESULT, TRUE, Route110_EventScript_RowanReturn
-	setvar VAR_REGISTER_BIRCH_STATE, 1
-	return
-
-Route110_EventScript_RowanReturn::
-	return
 
 Route110_EventScript_SaveCyclingMusic::
 	savebgm MUS_CYCLING
@@ -671,7 +661,7 @@ Route110_EventScript_BirchScene::
 	msgbox Route110_Text_PlayerExplainsBarry, MSGBOX_DEFAULT
 	setspeaker SP_NAME_ROWAN
 	msgbox Route110_Text_RowanComparesReadings, MSGBOX_DEFAULT
-	call Route110_EventScript_GiveRowanRing
+	call Route110_EventScript_DiscussReadings
 	call_if_unset FLAG_ENABLE_PROF_BIRCH_MATCH_CALL, Route110_EventScript_RegisterBirch
 	setspeaker SP_NAME_BIRCH
 	msgbox Route110_Text_BirchBarry, MSGBOX_DEFAULT
@@ -723,18 +713,12 @@ Route110_EventScript_RegisterBirch::
 	setflag FLAG_ENABLE_PROF_BIRCH_MATCH_CALL
 	return
 
-Route110_EventScript_GiveRowanRing::
-	checkitem ITEM_Z_POWER_RING
-	goto_if_eq VAR_RESULT, TRUE, Route110_EventScript_RowanReturn
-	setspeaker SP_NAME_ROWAN
-	msgbox Route110_Text_RowanRing, MSGBOX_DEFAULT
-	closemessage
-	setspeaker SP_NAME_NONE
-	setvar VAR_0x8004, 6
-	setvar VAR_0x8000, ITEM_Z_POWER_RING
-	call LegendsQuest_StoryReward
-	closemessage
-	return
+Route110_EventScript_DiscussReadings::
+    setspeaker SP_NAME_ROWAN
+    msgbox Route110_Text_RowanReadings, MSGBOX_DEFAULT
+    closemessage
+    setspeaker SP_NAME_NONE
+    return
 
 Route110_Text_RowanRecognizesBarry:
 	.string "Barry?! Where is he now?$"
@@ -742,8 +726,8 @@ Route110_Text_RowanRecognizesBarry:
 Route110_Text_PlayerExplainsBarry:
 	.string "He helped me stop Team Aqua.\pThen he ran off to find a phone.\nHe wanted to call his dad.$"
 
-Route110_Text_RowanRing:
-	.string "We found this near the generator\nat New Mauville after the surge.\pIt's a Z-Power Ring. Pair it with\na matching Z-Crystal, and your\lPokémon can use a Z-Move.\pHere. It may come in handy if you\nrun into Team Aqua again.$"
+Route110_Text_RowanReadings:
+    .string "Those readings don't belong to any\nnormal electrical discharge.\pIf you find another source, keep\nyour distance and call Birch.\pWe need to learn what these rifts\nare doing before anyone gets hurt.$"
 
 Route110_EventScript_RowanApproach1::
 	applymovement LOCALID_ROUTE110_ROWAN, Route110_Movement_RowanApproach1

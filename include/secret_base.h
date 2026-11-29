@@ -1,5 +1,7 @@
 #ifndef GUARD_SECRET_BASE_H
 #define GUARD_SECRET_BASE_H
+void SetCurSecretBaseId(void);
+void EnterSecretBase(void);
 
 void HideSecretBaseDecorationSprites(void);
 void CopyCurSecretBaseOwnerName_StrVar1(void);

@@ -1,28 +1,7 @@
 Route111_Text_MakingRoomUseTMToMakeYourOwn:
-	.string "What's that?\n"
-	.string "What am I doing?\p"
-	.string "I'm thinking about making my own room\n"
-	.string "here using a POKéMON move.\p"
-	.string "I know! I'll give you this TM.\n"
-	.string "Will you use it to make your own room?$"
-
+    .string "Listen... Can you hear that sound\ninside the hollow?\pI've heard it near strange trees\nand cracks in the rock, too.\pSecret Power can open a way in.\nWant the TM so you can investigate?$"
 Route111_Text_ExplainSecretPower:
-	.string "Find a big tree that looks like it might\n"
-	.string "drop some vines.\p"
-	.string "Use SECRET POWER in front of the tree.\n"
-	.string "Some vines should get free and drop\l"
-	.string "down, so you can climb the tree.\p"
-	.string "You'll find a lot of space for putting\n"
-	.string "your favorite things.\p"
-	.string "It'll be your own secret room…\n"
-	.string "A SECRET BASE!\p"
-	.string "You should make one, too.\p"
-	.string "Another thing, you don't always have\n"
-	.string "to make your SECRET BASE in a tree.\p"
-	.string "Try using SECRET POWER on rock walls\n"
-	.string "that have small indents in them.\p"
-	.string "I'm going to look for other places, too.\n"
-	.string "Okay, bye!$"
+    .string "Those hollows are hidden grottos.\nTry Secret Power at an entrance.\pI've seen crystals shining inside,\nbut something is guarding them.\pBring at least two ready Pokémon.\nDon't underestimate the Totems!\pThe Legends Store can stock ordinary\nZ-Crystals for you now, too.$"
 
 Route111_Text_DontWantThis:
 	.string "Oh, you don't want this?\n"

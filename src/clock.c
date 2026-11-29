@@ -1,4 +1,5 @@
 #include "global.h"
+#include "legends_grottos.h"
 #include "berry.h"
 #include "clock.h"
 #include "dewford_trend.h"
@@ -47,6 +48,7 @@ void UpdateDailySeed(void)
 void DoDailyEvents(u32 daysSince)
 {
     ClearDailyFlags();
+    LegendsGrottos_ResetDaily();
     UpdateDailySeed();
     UpdateMassOutbreakDaysLeft(daysSince);
     UpdateDewfordTrendPerDay(daysSince);

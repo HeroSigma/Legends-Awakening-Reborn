@@ -691,3 +691,10 @@ gSpecials::
 
 	def_special LegendsNews_WeatherReport
 	def_special LegendsNews_OutbreakReport
+	def_special LegendsGrottos_CheckEntrance
+	def_special LegendsGrottos_Enter
+	def_special LegendsGrottos_Prepare
+	def_special LegendsGrottos_CheckItem
+	def_special LegendsGrottos_StartBattle
+	def_special LegendsGrottos_Claim
+	def_special LegendsGrottos_ClaimRing

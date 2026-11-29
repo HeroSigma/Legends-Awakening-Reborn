@@ -1,0 +1,2206 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "75_unique_entrances",
+      "passed": true
+    },
+    {
+      "test": "35_unique_crystals",
+      "passed": true
+    },
+    {
+      "test": "closed_before_TM",
+      "passed": true
+    },
+    {
+      "test": "Z_shop_locked_before_TM",
+      "passed": true
+    },
+    {
+      "test": "Z_shop_unlocks_with_TM",
+      "passed": true
+    },
+    {
+      "test": "Mega_shop_still_badge_gated",
+      "passed": true
+    },
+    {
+      "test": "identity_0",
+      "passed": true
+    },
+    {
+      "test": "actor_0",
+      "passed": true
+    },
+    {
+      "test": "floor_0",
+      "passed": true
+    },
+    {
+      "test": "approach_0",
+      "passed": true
+    },
+    {
+      "test": "state_0",
+      "passed": true
+    },
+    {
+      "test": "identity_1",
+      "passed": true
+    },
+    {
+      "test": "actor_1",
+      "passed": true
+    },
+    {
+      "test": "floor_1",
+      "passed": true
+    },
+    {
+      "test": "approach_1",
+      "passed": true
+    },
+    {
+      "test": "state_1",
+      "passed": true
+    },
+    {
+      "test": "identity_2",
+      "passed": true
+    },
+    {
+      "test": "actor_2",
+      "passed": true
+    },
+    {
+      "test": "floor_2",
+      "passed": true
+    },
+    {
+      "test": "approach_2",
+      "passed": true
+    },
+    {
+      "test": "state_2",
+      "passed": true
+    },
+    {
+      "test": "identity_3",
+      "passed": true
+    },
+    {
+      "test": "actor_3",
+      "passed": true
+    },
+    {
+      "test": "floor_3",
+      "passed": true
+    },
+    {
+      "test": "approach_3",
+      "passed": true
+    },
+    {
+      "test": "state_3",
+      "passed": true
+    },
+    {
+      "test": "identity_4",
+      "passed": true
+    },
+    {
+      "test": "actor_4",
+      "passed": true
+    },
+    {
+      "test": "floor_4",
+      "passed": true
+    },
+    {
+      "test": "approach_4",
+      "passed": true
+    },
+    {
+      "test": "state_4",
+      "passed": true
+    },
+    {
+      "test": "identity_5",
+      "passed": true
+    },
+    {
+      "test": "actor_5",
+      "passed": true
+    },
+    {
+      "test": "floor_5",
+      "passed": true
+    },
+    {
+      "test": "approach_5",
+      "passed": true
+    },
+    {
+      "test": "state_5",
+      "passed": true
+    },
+    {
+      "test": "identity_6",
+      "passed": true
+    },
+    {
+      "test": "actor_6",
+      "passed": true
+    },
+    {
+      "test": "floor_6",
+      "passed": true
+    },
+    {
+      "test": "approach_6",
+      "passed": true
+    },
+    {
+      "test": "state_6",
+      "passed": true
+    },
+    {
+      "test": "identity_7",
+      "passed": true
+    },
+    {
+      "test": "actor_7",
+      "passed": true
+    },
+    {
+      "test": "floor_7",
+      "passed": true
+    },
+    {
+      "test": "approach_7",
+      "passed": true
+    },
+    {
+      "test": "state_7",
+      "passed": true
+    },
+    {
+      "test": "identity_8",
+      "passed": true
+    },
+    {
+      "test": "actor_8",
+      "passed": true
+    },
+    {
+      "test": "floor_8",
+      "passed": true
+    },
+    {
+      "test": "approach_8",
+      "passed": true
+    },
+    {
+      "test": "state_8",
+      "passed": true
+    },
+    {
+      "test": "identity_9",
+      "passed": true
+    },
+    {
+      "test": "actor_9",
+      "passed": true
+    },
+    {
+      "test": "floor_9",
+      "passed": true
+    },
+    {
+      "test": "approach_9",
+      "passed": true
+    },
+    {
+      "test": "state_9",
+      "passed": true
+    },
+    {
+      "test": "identity_10",
+      "passed": true
+    },
+    {
+      "test": "actor_10",
+      "passed": true
+    },
+    {
+      "test": "floor_10",
+      "passed": true
+    },
+    {
+      "test": "approach_10",
+      "passed": true
+    },
+    {
+      "test": "state_10",
+      "passed": true
+    },
+    {
+      "test": "identity_11",
+      "passed": true
+    },
+    {
+      "test": "actor_11",
+      "passed": true
+    },
+    {
+      "test": "floor_11",
+      "passed": true
+    },
+    {
+      "test": "approach_11",
+      "passed": true
+    },
+    {
+      "test": "state_11",
+      "passed": true
+    },
+    {
+      "test": "identity_12",
+      "passed": true
+    },
+    {
+      "test": "actor_12",
+      "passed": true
+    },
+    {
+      "test": "floor_12",
+      "passed": true
+    },
+    {
+      "test": "approach_12",
+      "passed": true
+    },
+    {
+      "test": "state_12",
+      "passed": true
+    },
+    {
+      "test": "identity_13",
+      "passed": true
+    },
+    {
+      "test": "actor_13",
+      "passed": true
+    },
+    {
+      "test": "floor_13",
+      "passed": true
+    },
+    {
+      "test": "approach_13",
+      "passed": true
+    },
+    {
+      "test": "state_13",
+      "passed": true
+    },
+    {
+      "test": "identity_14",
+      "passed": true
+    },
+    {
+      "test": "actor_14",
+      "passed": true
+    },
+    {
+      "test": "floor_14",
+      "passed": true
+    },
+    {
+      "test": "approach_14",
+      "passed": true
+    },
+    {
+      "test": "state_14",
+      "passed": true
+    },
+    {
+      "test": "identity_15",
+      "passed": true
+    },
+    {
+      "test": "actor_15",
+      "passed": true
+    },
+    {
+      "test": "floor_15",
+      "passed": true
+    },
+    {
+      "test": "approach_15",
+      "passed": true
+    },
+    {
+      "test": "state_15",
+      "passed": true
+    },
+    {
+      "test": "identity_16",
+      "passed": true
+    },
+    {
+      "test": "actor_16",
+      "passed": true
+    },
+    {
+      "test": "floor_16",
+      "passed": true
+    },
+    {
+      "test": "approach_16",
+      "passed": true
+    },
+    {
+      "test": "state_16",
+      "passed": true
+    },
+    {
+      "test": "identity_17",
+      "passed": true
+    },
+    {
+      "test": "actor_17",
+      "passed": true
+    },
+    {
+      "test": "floor_17",
+      "passed": true
+    },
+    {
+      "test": "approach_17",
+      "passed": true
+    },
+    {
+      "test": "state_17",
+      "passed": true
+    },
+    {
+      "test": "identity_18",
+      "passed": true
+    },
+    {
+      "test": "actor_18",
+      "passed": true
+    },
+    {
+      "test": "floor_18",
+      "passed": true
+    },
+    {
+      "test": "approach_18",
+      "passed": true
+    },
+    {
+      "test": "state_18",
+      "passed": true
+    },
+    {
+      "test": "identity_19",
+      "passed": true
+    },
+    {
+      "test": "actor_19",
+      "passed": true
+    },
+    {
+      "test": "floor_19",
+      "passed": true
+    },
+    {
+      "test": "approach_19",
+      "passed": true
+    },
+    {
+      "test": "state_19",
+      "passed": true
+    },
+    {
+      "test": "identity_20",
+      "passed": true
+    },
+    {
+      "test": "actor_20",
+      "passed": true
+    },
+    {
+      "test": "floor_20",
+      "passed": true
+    },
+    {
+      "test": "approach_20",
+      "passed": true
+    },
+    {
+      "test": "state_20",
+      "passed": true
+    },
+    {
+      "test": "identity_21",
+      "passed": true
+    },
+    {
+      "test": "actor_21",
+      "passed": true
+    },
+    {
+      "test": "floor_21",
+      "passed": true
+    },
+    {
+      "test": "approach_21",
+      "passed": true
+    },
+    {
+      "test": "state_21",
+      "passed": true
+    },
+    {
+      "test": "identity_22",
+      "passed": true
+    },
+    {
+      "test": "actor_22",
+      "passed": true
+    },
+    {
+      "test": "floor_22",
+      "passed": true
+    },
+    {
+      "test": "approach_22",
+      "passed": true
+    },
+    {
+      "test": "state_22",
+      "passed": true
+    },
+    {
+      "test": "identity_23",
+      "passed": true
+    },
+    {
+      "test": "actor_23",
+      "passed": true
+    },
+    {
+      "test": "floor_23",
+      "passed": true
+    },
+    {
+      "test": "approach_23",
+      "passed": true
+    },
+    {
+      "test": "state_23",
+      "passed": true
+    },
+    {
+      "test": "identity_24",
+      "passed": true
+    },
+    {
+      "test": "actor_24",
+      "passed": true
+    },
+    {
+      "test": "floor_24",
+      "passed": true
+    },
+    {
+      "test": "approach_24",
+      "passed": true
+    },
+    {
+      "test": "state_24",
+      "passed": true
+    },
+    {
+      "test": "identity_25",
+      "passed": true
+    },
+    {
+      "test": "actor_25",
+      "passed": true
+    },
+    {
+      "test": "floor_25",
+      "passed": true
+    },
+    {
+      "test": "approach_25",
+      "passed": true
+    },
+    {
+      "test": "state_25",
+      "passed": true
+    },
+    {
+      "test": "identity_26",
+      "passed": true
+    },
+    {
+      "test": "actor_26",
+      "passed": true
+    },
+    {
+      "test": "floor_26",
+      "passed": true
+    },
+    {
+      "test": "approach_26",
+      "passed": true
+    },
+    {
+      "test": "state_26",
+      "passed": true
+    },
+    {
+      "test": "identity_27",
+      "passed": true
+    },
+    {
+      "test": "actor_27",
+      "passed": true
+    },
+    {
+      "test": "floor_27",
+      "passed": true
+    },
+    {
+      "test": "approach_27",
+      "passed": true
+    },
+    {
+      "test": "state_27",
+      "passed": true
+    },
+    {
+      "test": "identity_28",
+      "passed": true
+    },
+    {
+      "test": "actor_28",
+      "passed": true
+    },
+    {
+      "test": "floor_28",
+      "passed": true
+    },
+    {
+      "test": "approach_28",
+      "passed": true
+    },
+    {
+      "test": "state_28",
+      "passed": true
+    },
+    {
+      "test": "identity_29",
+      "passed": true
+    },
+    {
+      "test": "actor_29",
+      "passed": true
+    },
+    {
+      "test": "floor_29",
+      "passed": true
+    },
+    {
+      "test": "approach_29",
+      "passed": true
+    },
+    {
+      "test": "state_29",
+      "passed": true
+    },
+    {
+      "test": "identity_30",
+      "passed": true
+    },
+    {
+      "test": "actor_30",
+      "passed": true
+    },
+    {
+      "test": "floor_30",
+      "passed": true
+    },
+    {
+      "test": "approach_30",
+      "passed": true
+    },
+    {
+      "test": "state_30",
+      "passed": true
+    },
+    {
+      "test": "identity_31",
+      "passed": true
+    },
+    {
+      "test": "actor_31",
+      "passed": true
+    },
+    {
+      "test": "floor_31",
+      "passed": true
+    },
+    {
+      "test": "approach_31",
+      "passed": true
+    },
+    {
+      "test": "state_31",
+      "passed": true
+    },
+    {
+      "test": "identity_32",
+      "passed": true
+    },
+    {
+      "test": "actor_32",
+      "passed": true
+    },
+    {
+      "test": "floor_32",
+      "passed": true
+    },
+    {
+      "test": "approach_32",
+      "passed": true
+    },
+    {
+      "test": "state_32",
+      "passed": true
+    },
+    {
+      "test": "identity_33",
+      "passed": true
+    },
+    {
+      "test": "actor_33",
+      "passed": true
+    },
+    {
+      "test": "floor_33",
+      "passed": true
+    },
+    {
+      "test": "approach_33",
+      "passed": true
+    },
+    {
+      "test": "state_33",
+      "passed": true
+    },
+    {
+      "test": "identity_34",
+      "passed": true
+    },
+    {
+      "test": "actor_34",
+      "passed": true
+    },
+    {
+      "test": "floor_34",
+      "passed": true
+    },
+    {
+      "test": "approach_34",
+      "passed": true
+    },
+    {
+      "test": "state_34",
+      "passed": true
+    },
+    {
+      "test": "identity_35",
+      "passed": true
+    },
+    {
+      "test": "actor_35",
+      "passed": true
+    },
+    {
+      "test": "floor_35",
+      "passed": true
+    },
+    {
+      "test": "approach_35",
+      "passed": true
+    },
+    {
+      "test": "state_35",
+      "passed": true
+    },
+    {
+      "test": "identity_38",
+      "passed": true
+    },
+    {
+      "test": "actor_38",
+      "passed": true
+    },
+    {
+      "test": "floor_38",
+      "passed": true
+    },
+    {
+      "test": "approach_38",
+      "passed": true
+    },
+    {
+      "test": "state_38",
+      "passed": true
+    },
+    {
+      "test": "identity_39",
+      "passed": true
+    },
+    {
+      "test": "actor_39",
+      "passed": true
+    },
+    {
+      "test": "floor_39",
+      "passed": true
+    },
+    {
+      "test": "approach_39",
+      "passed": true
+    },
+    {
+      "test": "state_39",
+      "passed": true
+    },
+    {
+      "test": "identity_43",
+      "passed": true
+    },
+    {
+      "test": "actor_43",
+      "passed": true
+    },
+    {
+      "test": "floor_43",
+      "passed": true
+    },
+    {
+      "test": "approach_43",
+      "passed": true
+    },
+    {
+      "test": "state_43",
+      "passed": true
+    },
+    {
+      "test": "24_existing_interiors",
+      "passed": true
+    },
+    {
+      "test": "unwon_crystal_cannot_be_taken",
+      "passed": true
+    },
+    {
+      "test": "unwon_ring_cannot_be_taken",
+      "passed": true
+    },
+    {
+      "test": "two_ready_partners_required",
+      "passed": true
+    },
+    {
+      "test": "battle_started",
+      "passed": true
+    },
+    {
+      "test": "real_totem_session",
+      "passed": true
+    },
+    {
+      "test": "Totem_capture_blocked",
+      "passed": true
+    },
+    {
+      "test": "SOS_helper_arrives",
+      "passed": true
+    },
+    {
+      "test": "victory_leaves_reward_pending",
+      "passed": true
+    },
+    {
+      "test": "first_win_ring",
+      "passed": true
+    },
+    {
+      "test": "ring_not_duplicated",
+      "passed": true
+    },
+    {
+      "test": "crystal_award",
+      "passed": true
+    },
+    {
+      "test": "same_day_no_supply",
+      "passed": true
+    },
+    {
+      "test": "next_day_supplies",
+      "passed": true
+    },
+    {
+      "test": "daily_award",
+      "passed": true
+    },
+    {
+      "test": "daily_only_once",
+      "passed": true
+    },
+    {
+      "test": "pending_1",
+      "passed": true
+    },
+    {
+      "test": "claim_1",
+      "passed": true
+    },
+    {
+      "test": "owned_1",
+      "passed": true
+    },
+    {
+      "test": "pending_2",
+      "passed": true
+    },
+    {
+      "test": "claim_2",
+      "passed": true
+    },
+    {
+      "test": "owned_2",
+      "passed": true
+    },
+    {
+      "test": "pending_3",
+      "passed": true
+    },
+    {
+      "test": "claim_3",
+      "passed": true
+    },
+    {
+      "test": "owned_3",
+      "passed": true
+    },
+    {
+      "test": "pending_4",
+      "passed": true
+    },
+    {
+      "test": "claim_4",
+      "passed": true
+    },
+    {
+      "test": "owned_4",
+      "passed": true
+    },
+    {
+      "test": "pending_5",
+      "passed": true
+    },
+    {
+      "test": "claim_5",
+      "passed": true
+    },
+    {
+      "test": "owned_5",
+      "passed": true
+    },
+    {
+      "test": "pending_6",
+      "passed": true
+    },
+    {
+      "test": "claim_6",
+      "passed": true
+    },
+    {
+      "test": "owned_6",
+      "passed": true
+    },
+    {
+      "test": "pending_7",
+      "passed": true
+    },
+    {
+      "test": "claim_7",
+      "passed": true
+    },
+    {
+      "test": "owned_7",
+      "passed": true
+    },
+    {
+      "test": "pending_8",
+      "passed": true
+    },
+    {
+      "test": "claim_8",
+      "passed": true
+    },
+    {
+      "test": "owned_8",
+      "passed": true
+    },
+    {
+      "test": "pending_9",
+      "passed": true
+    },
+    {
+      "test": "claim_9",
+      "passed": true
+    },
+    {
+      "test": "owned_9",
+      "passed": true
+    },
+    {
+      "test": "pending_10",
+      "passed": true
+    },
+    {
+      "test": "claim_10",
+      "passed": true
+    },
+    {
+      "test": "owned_10",
+      "passed": true
+    },
+    {
+      "test": "pending_11",
+      "passed": true
+    },
+    {
+      "test": "claim_11",
+      "passed": true
+    },
+    {
+      "test": "owned_11",
+      "passed": true
+    },
+    {
+      "test": "pending_12",
+      "passed": true
+    },
+    {
+      "test": "claim_12",
+      "passed": true
+    },
+    {
+      "test": "owned_12",
+      "passed": true
+    },
+    {
+      "test": "pending_13",
+      "passed": true
+    },
+    {
+      "test": "claim_13",
+      "passed": true
+    },
+    {
+      "test": "owned_13",
+      "passed": true
+    },
+    {
+      "test": "pending_14",
+      "passed": true
+    },
+    {
+      "test": "claim_14",
+      "passed": true
+    },
+    {
+      "test": "owned_14",
+      "passed": true
+    },
+    {
+      "test": "pending_15",
+      "passed": true
+    },
+    {
+      "test": "claim_15",
+      "passed": true
+    },
+    {
+      "test": "owned_15",
+      "passed": true
+    },
+    {
+      "test": "pending_16",
+      "passed": true
+    },
+    {
+      "test": "claim_16",
+      "passed": true
+    },
+    {
+      "test": "owned_16",
+      "passed": true
+    },
+    {
+      "test": "pending_17",
+      "passed": true
+    },
+    {
+      "test": "claim_17",
+      "passed": true
+    },
+    {
+      "test": "owned_17",
+      "passed": true
+    },
+    {
+      "test": "pending_18",
+      "passed": true
+    },
+    {
+      "test": "claim_18",
+      "passed": true
+    },
+    {
+      "test": "owned_18",
+      "passed": true
+    },
+    {
+      "test": "pending_19",
+      "passed": true
+    },
+    {
+      "test": "claim_19",
+      "passed": true
+    },
+    {
+      "test": "owned_19",
+      "passed": true
+    },
+    {
+      "test": "pending_20",
+      "passed": true
+    },
+    {
+      "test": "claim_20",
+      "passed": true
+    },
+    {
+      "test": "owned_20",
+      "passed": true
+    },
+    {
+      "test": "pending_21",
+      "passed": true
+    },
+    {
+      "test": "claim_21",
+      "passed": true
+    },
+    {
+      "test": "owned_21",
+      "passed": true
+    },
+    {
+      "test": "pending_22",
+      "passed": true
+    },
+    {
+      "test": "claim_22",
+      "passed": true
+    },
+    {
+      "test": "owned_22",
+      "passed": true
+    },
+    {
+      "test": "pending_23",
+      "passed": true
+    },
+    {
+      "test": "claim_23",
+      "passed": true
+    },
+    {
+      "test": "owned_23",
+      "passed": true
+    },
+    {
+      "test": "pending_24",
+      "passed": true
+    },
+    {
+      "test": "claim_24",
+      "passed": true
+    },
+    {
+      "test": "owned_24",
+      "passed": true
+    },
+    {
+      "test": "pending_25",
+      "passed": true
+    },
+    {
+      "test": "claim_25",
+      "passed": true
+    },
+    {
+      "test": "owned_25",
+      "passed": true
+    },
+    {
+      "test": "pending_26",
+      "passed": true
+    },
+    {
+      "test": "claim_26",
+      "passed": true
+    },
+    {
+      "test": "owned_26",
+      "passed": true
+    },
+    {
+      "test": "pending_27",
+      "passed": true
+    },
+    {
+      "test": "claim_27",
+      "passed": true
+    },
+    {
+      "test": "owned_27",
+      "passed": true
+    },
+    {
+      "test": "pending_28",
+      "passed": true
+    },
+    {
+      "test": "claim_28",
+      "passed": true
+    },
+    {
+      "test": "owned_28",
+      "passed": true
+    },
+    {
+      "test": "pending_29",
+      "passed": true
+    },
+    {
+      "test": "claim_29",
+      "passed": true
+    },
+    {
+      "test": "owned_29",
+      "passed": true
+    },
+    {
+      "test": "pending_30",
+      "passed": true
+    },
+    {
+      "test": "claim_30",
+      "passed": true
+    },
+    {
+      "test": "owned_30",
+      "passed": true
+    },
+    {
+      "test": "pending_31",
+      "passed": true
+    },
+    {
+      "test": "claim_31",
+      "passed": true
+    },
+    {
+      "test": "owned_31",
+      "passed": true
+    },
+    {
+      "test": "pending_32",
+      "passed": true
+    },
+    {
+      "test": "claim_32",
+      "passed": true
+    },
+    {
+      "test": "owned_32",
+      "passed": true
+    },
+    {
+      "test": "pending_33",
+      "passed": true
+    },
+    {
+      "test": "claim_33",
+      "passed": true
+    },
+    {
+      "test": "owned_33",
+      "passed": true
+    },
+    {
+      "test": "pending_34",
+      "passed": true
+    },
+    {
+      "test": "claim_34",
+      "passed": true
+    },
+    {
+      "test": "owned_34",
+      "passed": true
+    },
+    {
+      "test": "first_receipt_preserved",
+      "passed": true
+    },
+    {
+      "test": "daily_site_0",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_0",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_0",
+      "passed": true
+    },
+    {
+      "test": "daily_site_1",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_1",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_1",
+      "passed": true
+    },
+    {
+      "test": "daily_site_2",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_2",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_2",
+      "passed": true
+    },
+    {
+      "test": "daily_site_3",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_3",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_3",
+      "passed": true
+    },
+    {
+      "test": "daily_site_4",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_4",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_4",
+      "passed": true
+    },
+    {
+      "test": "daily_site_5",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_5",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_5",
+      "passed": true
+    },
+    {
+      "test": "daily_site_6",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_6",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_6",
+      "passed": true
+    },
+    {
+      "test": "daily_site_7",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_7",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_7",
+      "passed": true
+    },
+    {
+      "test": "daily_site_8",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_8",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_8",
+      "passed": true
+    },
+    {
+      "test": "daily_site_9",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_9",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_9",
+      "passed": true
+    },
+    {
+      "test": "daily_site_10",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_10",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_10",
+      "passed": true
+    },
+    {
+      "test": "daily_site_11",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_11",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_11",
+      "passed": true
+    },
+    {
+      "test": "daily_site_12",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_12",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_12",
+      "passed": true
+    },
+    {
+      "test": "daily_site_13",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_13",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_13",
+      "passed": true
+    },
+    {
+      "test": "daily_site_14",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_14",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_14",
+      "passed": true
+    },
+    {
+      "test": "daily_site_15",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_15",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_15",
+      "passed": true
+    },
+    {
+      "test": "daily_site_16",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_16",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_16",
+      "passed": true
+    },
+    {
+      "test": "daily_site_17",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_17",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_17",
+      "passed": true
+    },
+    {
+      "test": "daily_site_18",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_18",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_18",
+      "passed": true
+    },
+    {
+      "test": "daily_site_19",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_19",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_19",
+      "passed": true
+    },
+    {
+      "test": "daily_site_20",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_20",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_20",
+      "passed": true
+    },
+    {
+      "test": "daily_site_21",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_21",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_21",
+      "passed": true
+    },
+    {
+      "test": "daily_site_22",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_22",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_22",
+      "passed": true
+    },
+    {
+      "test": "daily_site_23",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_23",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_23",
+      "passed": true
+    },
+    {
+      "test": "daily_site_24",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_24",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_24",
+      "passed": true
+    },
+    {
+      "test": "daily_site_25",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_25",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_25",
+      "passed": true
+    },
+    {
+      "test": "daily_site_26",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_26",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_26",
+      "passed": true
+    },
+    {
+      "test": "daily_site_27",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_27",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_27",
+      "passed": true
+    },
+    {
+      "test": "daily_site_28",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_28",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_28",
+      "passed": true
+    },
+    {
+      "test": "daily_site_29",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_29",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_29",
+      "passed": true
+    },
+    {
+      "test": "daily_site_30",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_30",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_30",
+      "passed": true
+    },
+    {
+      "test": "daily_site_31",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_31",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_31",
+      "passed": true
+    },
+    {
+      "test": "daily_site_32",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_32",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_32",
+      "passed": true
+    },
+    {
+      "test": "daily_site_33",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_33",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_33",
+      "passed": true
+    },
+    {
+      "test": "daily_site_34",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_34",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_34",
+      "passed": true
+    },
+    {
+      "test": "daily_site_35",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_35",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_35",
+      "passed": true
+    },
+    {
+      "test": "daily_site_36",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_36",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_36",
+      "passed": true
+    },
+    {
+      "test": "daily_site_37",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_37",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_37",
+      "passed": true
+    },
+    {
+      "test": "daily_site_38",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_38",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_38",
+      "passed": true
+    },
+    {
+      "test": "daily_site_39",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_39",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_39",
+      "passed": true
+    },
+    {
+      "test": "daily_site_40",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_40",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_40",
+      "passed": true
+    },
+    {
+      "test": "daily_site_41",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_41",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_41",
+      "passed": true
+    },
+    {
+      "test": "daily_site_42",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_42",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_42",
+      "passed": true
+    },
+    {
+      "test": "daily_site_43",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_43",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_43",
+      "passed": true
+    },
+    {
+      "test": "daily_site_44",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_44",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_44",
+      "passed": true
+    },
+    {
+      "test": "daily_site_45",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_45",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_45",
+      "passed": true
+    },
+    {
+      "test": "daily_site_46",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_46",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_46",
+      "passed": true
+    },
+    {
+      "test": "daily_site_47",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_47",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_47",
+      "passed": true
+    },
+    {
+      "test": "daily_site_48",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_48",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_48",
+      "passed": true
+    },
+    {
+      "test": "daily_site_49",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_49",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_49",
+      "passed": true
+    },
+    {
+      "test": "daily_site_50",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_50",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_50",
+      "passed": true
+    },
+    {
+      "test": "daily_site_51",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_51",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_51",
+      "passed": true
+    },
+    {
+      "test": "daily_site_52",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_52",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_52",
+      "passed": true
+    },
+    {
+      "test": "daily_site_53",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_53",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_53",
+      "passed": true
+    },
+    {
+      "test": "daily_site_54",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_54",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_54",
+      "passed": true
+    },
+    {
+      "test": "daily_site_55",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_55",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_55",
+      "passed": true
+    },
+    {
+      "test": "daily_site_56",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_56",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_56",
+      "passed": true
+    },
+    {
+      "test": "daily_site_57",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_57",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_57",
+      "passed": true
+    },
+    {
+      "test": "daily_site_58",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_58",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_58",
+      "passed": true
+    },
+    {
+      "test": "daily_site_59",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_59",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_59",
+      "passed": true
+    },
+    {
+      "test": "daily_site_60",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_60",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_60",
+      "passed": true
+    },
+    {
+      "test": "daily_site_61",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_61",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_61",
+      "passed": true
+    },
+    {
+      "test": "daily_site_62",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_62",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_62",
+      "passed": true
+    },
+    {
+      "test": "daily_site_63",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_63",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_63",
+      "passed": true
+    },
+    {
+      "test": "daily_site_64",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_64",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_64",
+      "passed": true
+    },
+    {
+      "test": "daily_site_65",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_65",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_65",
+      "passed": true
+    },
+    {
+      "test": "daily_site_66",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_66",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_66",
+      "passed": true
+    },
+    {
+      "test": "daily_site_67",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_67",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_67",
+      "passed": true
+    },
+    {
+      "test": "daily_site_68",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_68",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_68",
+      "passed": true
+    },
+    {
+      "test": "daily_site_69",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_69",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_69",
+      "passed": true
+    },
+    {
+      "test": "daily_site_70",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_70",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_70",
+      "passed": true
+    },
+    {
+      "test": "daily_site_71",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_71",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_71",
+      "passed": true
+    },
+    {
+      "test": "daily_site_72",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_72",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_72",
+      "passed": true
+    },
+    {
+      "test": "daily_site_73",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_73",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_73",
+      "passed": true
+    },
+    {
+      "test": "daily_site_74",
+      "passed": true
+    },
+    {
+      "test": "daily_claim_74",
+      "passed": true
+    },
+    {
+      "test": "daily_empty_74",
+      "passed": true
+    },
+    {
+      "test": "save",
+      "passed": true
+    },
+    {
+      "test": "reload",
+      "passed": true
+    },
+    {
+      "test": "receipts_survive_save",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "784998d65711ae692463196e44de93a3413d2c210a78a13da53675aa8887d016"
+}

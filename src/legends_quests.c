@@ -39,7 +39,7 @@ static bool32 MainComplete(u32 id)
     if (sQuests[id].completionFlag) return FlagGet(sQuests[id].completionFlag);
     switch (id) {
     case 8: return FlagGet(FLAG_LA_WALLY_RESCUED);
-    case 6: return CheckBagHasItem(ITEM_Z_POWER_RING, 1);
+    case 6: return VarGet(VAR_REGISTER_BIRCH_STATE) == 2;
     case 7: return RiftTracker_IsActive();
     case 9: return VarGet(VAR_LA_OAK_STARTER) >= 10;
     }
@@ -110,7 +110,7 @@ void LegendsQuest_Claim(void)
         return;
     }
     if (id < 10) {
-        static const u16 items[] = {ITEM_TERA_ORB, ITEM_MEGA_RING, 0, ITEM_POKEVIAL, 0, ITEM_DYNAMAX_BAND, ITEM_Z_POWER_RING, ITEM_RIFT_TRACKER};
+        static const u16 items[] = {ITEM_TERA_ORB, ITEM_MEGA_RING, 0, ITEM_POKEVIAL, 0, ITEM_DYNAMAX_BAND, 0, ITEM_RIFT_TRACKER};
         gSpecialVar_Result = 4;
         if ((map != sQuests[id].map && !(id == 0 && map == MAP_LITTLEROOT_TOWN_MAYS_HOUSE_2F)) || id >= ARRAY_COUNT(items) || !items[id]) return;
         gSpecialVar_Result = 2;

@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "real_route_entrance",
+      "passed": true
+    },
+    {
+      "test": "grotto_item_actor",
+      "passed": true
+    },
+    {
+      "test": "decline_keeps_Totem",
+      "passed": true
+    },
+    {
+      "test": "field_script_grants_ring",
+      "passed": true
+    },
+    {
+      "test": "field_script_grants_crystal",
+      "passed": true
+    },
+    {
+      "test": "field_item_disappears",
+      "passed": true
+    },
+    {
+      "test": "native_exit_returns_to_route",
+      "passed": true
+    },
+    {
+      "test": "exit_preserves_entrance_location",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "784998d65711ae692463196e44de93a3413d2c210a78a13da53675aa8887d016"
+}

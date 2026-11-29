@@ -1,4 +1,5 @@
 #include "global.h"
+#include "legends_grottos.h"
 #include "malloc.h"
 #include "battle.h"
 #include "battle_setup.h"
@@ -233,7 +234,7 @@ void ClearSecretBases(void)
         ClearSecretBase(&gSaveBlock1Ptr->secretBases[i]);
 }
 
-static void SetCurSecretBaseId(void)
+void SetCurSecretBaseId(void)
 {
     sCurSecretBaseId = gSpecialVar_0x8004;
 }
@@ -428,7 +429,7 @@ static void Task_EnterSecretBase(u8 taskId)
         break;
     case 1:
         secretBaseIdx = VarGet(VAR_CURRENT_SECRET_BASE);
-        if (gSaveBlock1Ptr->secretBases[secretBaseIdx].numTimesEntered < 255)
+        if (!LegendsGrottos_IsEntrance(sCurSecretBaseId) && gSaveBlock1Ptr->secretBases[secretBaseIdx].numTimesEntered < 255)
             gSaveBlock1Ptr->secretBases[secretBaseIdx].numTimesEntered++;
 
         SetSecretBaseWarpDestination();
@@ -517,34 +518,13 @@ bool8 CurMapIsSecretBase(void)
 
 void InitSecretBaseAppearance(bool8 hidePC)
 {
-    u16 secretBaseIdx;
-    s16 x, y = 0;
-    u8 *decorations;
-    u8 *decorPos;
+    s16 x = 0, y = 0;
 
     if (CurMapIsSecretBase())
     {
-        secretBaseIdx = VarGet(VAR_CURRENT_SECRET_BASE);
-        decorations = gSaveBlock1Ptr->secretBases[secretBaseIdx].decorations;
-        decorPos = gSaveBlock1Ptr->secretBases[secretBaseIdx].decorationPositions;
-        for (x = 0; x < DECOR_MAX_SECRET_BASE; x++)
-        {
-            if (decorations[x] > 0 && decorations[x] <= NUM_DECORATIONS && gDecorations[decorations[x]].permission != DECORPERM_SPRITE)
-                ShowDecorationOnMap((decorPos[x] >> 4) + MAP_OFFSET, (decorPos[x] & 0xF) + MAP_OFFSET, decorations[x]);
-        }
-
-        if (secretBaseIdx != 0)
-        {
-            // Another player's secret base. Change PC type to the "Register" PC.
-            FindMetatileIdMapCoords(&x, &y, METATILE_SecretBase_PC);
-            MapGridSetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET, METATILE_SecretBase_RegisterPC | MAPGRID_IMPASSABLE);
-        }
-        else if (hidePC == TRUE && VarGet(VAR_SECRET_BASE_INITIALIZED) == 1)
-        {
-            // Change PC to regular ground tile.
-            FindMetatileIdMapCoords(&x, &y, METATILE_SecretBase_PC);
-            MapGridSetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET, METATILE_SecretBase_Ground | MAPGRID_IMPASSABLE);
-        }
+        // Preserve the existing hollow geometry; grottos have no furniture PC.
+        FindMetatileIdMapCoords(&x, &y, METATILE_SecretBase_PC);
+        MapGridSetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET, METATILE_SecretBase_Ground);
     }
 }
 
@@ -673,6 +653,12 @@ void SetCurSecretBaseIdFromPosition(const struct MapPosition *position, const st
 void WarpIntoSecretBase(const struct MapPosition *position, const struct MapEvents *events)
 {
     SetCurSecretBaseIdFromPosition(position, events);
+    if (LegendsGrottos_IsEntrance(sCurSecretBaseId))
+    {
+        gSpecialVar_0x8004 = sCurSecretBaseId;
+        ScriptContext_SetupScript(LegendsGrotto_Entrance);
+        return;
+    }
     TrySetCurSecretBaseIndex();
     ScriptContext_SetupScript(SecretBase_EventScript_Enter);
 }
@@ -733,6 +719,8 @@ static u8 *GetSecretBaseName(u8 *dest, u8 secretBaseIdx)
 
 u8 *GetSecretBaseMapName(u8 *dest)
 {
+    if (CurMapIsSecretBase())
+        return StringCopy(dest, COMPOUND_STRING("Hidden Grotto"));
     return GetSecretBaseName(dest, VarGet(VAR_CURRENT_SECRET_BASE));
 }
 

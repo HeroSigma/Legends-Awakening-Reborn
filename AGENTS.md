@@ -180,3 +180,16 @@ The standard TV script offers regional weather/outbreak bulletins after the Poke
 ## Two independent playthrough profiles
 
 The user chose external two-file profiles to retain 60-box support and native recovery banks. The installed entry point is Legends Awakening - Save Slots.cmd beside the permanent ROM. Source is tools/save_profiles. Preserve SaveProfiles/Data, active-profile.json and the paired active .sav during releases. Never switch profiles while mGBA is open or silently replace an archive after ambiguous recovery. Keep profile-specific savestate paths and autoload=0 in launch arguments; the user normally has global autoload enabled. Installation must not initialize/swap the active save while a game is running. Difficulty stays inside each profile's native game save. See docs/features/save-profiles/README.md.
+
+## Hidden grotto state and Z-Power progression
+
+All 75 Hoenn Secret Base entrances are now grottos, reusing 24 interiors. Reserve
+VAR_UNUSED_0x408B and route-state vars 0x4064-0x4068, 0x406A-0x406E, 0x4070
+for the entrance identity and packed victory/claim/daily receipts. Do not reuse
+these for route scenes. Site order in data/legends_grottos.json is save-stable.
+Secret Power receipt unlocks grotto access and ordinary Z-Crystal shop stock;
+the first crystal Totem victory unlocks the Z-Power Ring. This supersedes the
+Brawly Z-shop milestone and Rowan's former ring gift. Preserve existing items.
+Do not restore crystal Gym/loose-pickup awards or bypass Totem receipts with
+inventory ownership. Only daily supply bits reset; victory/claim bits persist.
+See docs/features/hidden-grottos/README.md and keep Plate SOS receipts separate.

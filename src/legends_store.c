@@ -70,7 +70,7 @@ u32 LegendsStore_RequiredBadgeTier(enum Item item)
     switch (gItemsInfo[item].sortType)
     {
     case ITEM_TYPE_MEGA_STONE: return 3;
-    case ITEM_TYPE_Z_CRYSTAL: return 2;
+    case ITEM_TYPE_Z_CRYSTAL: return 0;
     case ITEM_TYPE_STAT_BOOST_DRINK:
     case ITEM_TYPE_STAT_BOOST_MOCHI: return 1;
     case ITEM_TYPE_NATURE_MINT:
@@ -82,7 +82,8 @@ u32 LegendsStore_RequiredBadgeTier(enum Item item)
 bool32 __attribute__((noinline)) LegendsStore_ItemAllowed(enum Item item)
 {
     if (item<=ITEM_NONE || item>=ITEMS_COUNT) return FALSE;
-    return StoreProgressionTier() >= LegendsStore_RequiredBadgeTier(item)
+    return (gItemsInfo[item].sortType != ITEM_TYPE_Z_CRYSTAL || FlagGet(FLAG_RECEIVED_SECRET_POWER))
+        && StoreProgressionTier() >= LegendsStore_RequiredBadgeTier(item)
         && !Item_IsQuestRelic(item)
         && item != ITEM_STRANGE_BALL
         && (item != ITEM_MASTER_BALL || MasterBall_IsUnlocked())

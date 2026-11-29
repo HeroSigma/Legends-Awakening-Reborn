@@ -1,4 +1,5 @@
 #include "global.h"
+#include "legends_grottos.h"
 #include "rift_tracker.h"
 #include "legends_ashes.h"
 #include "pokeride.h"
@@ -478,6 +479,8 @@ static const u8 *GetInteractedBackgroundEventScript(struct MapPosition *position
         if (direction == DIR_NORTH)
         {
             gSpecialVar_0x8004 = bgEvent->bgUnion.secretBaseId;
+            if (LegendsGrottos_IsEntrance(gSpecialVar_0x8004))
+                return LegendsGrotto_Entrance;
             if (TrySetCurSecretBase())
                 return SecretBase_EventScript_CheckEntrance;
         }

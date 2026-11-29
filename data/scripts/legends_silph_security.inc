@@ -461,7 +461,7 @@ LegendsSilph_Loot_2::
 LegendsSilph_Loot_3::
     lockall
     setspeaker SP_NAME_NONE
-    giveitem ITEM_NORMALIUM_Z
+    giveitem ITEM_BOTTLE_CAP
     goto_if_eq VAR_RESULT, FALSE, LegendsAshes_End
     setflag FLAG_LA_SILPH_LOOT_BASE + 3
     removeobject LOCALID_LA_SILPH_LOOT_F5
@@ -469,7 +469,7 @@ LegendsSilph_Loot_3::
 LegendsSilph_Loot_4::
     lockall
     setspeaker SP_NAME_NONE
-    giveitem ITEM_ELECTRIUM_Z
+    giveitem ITEM_PP_MAX
     goto_if_eq VAR_RESULT, FALSE, LegendsAshes_End
     setflag FLAG_LA_SILPH_LOOT_BASE + 4
     removeobject LOCALID_LA_SILPH_LOOT_F7
@@ -477,7 +477,7 @@ LegendsSilph_Loot_4::
 LegendsSilph_Loot_5::
     lockall
     setspeaker SP_NAME_NONE
-    giveitem ITEM_PSYCHIUM_Z
+    giveitem ITEM_RARE_CANDY
     goto_if_eq VAR_RESULT, FALSE, LegendsAshes_End
     setflag FLAG_LA_SILPH_LOOT_BASE + 5
     removeobject LOCALID_LA_SILPH_LOOT_F10

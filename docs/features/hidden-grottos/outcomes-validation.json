@@ -1,0 +1,66 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "run_started",
+      "passed": true
+    },
+    {
+      "test": "escape",
+      "passed": true
+    },
+    {
+      "test": "run_retry_available",
+      "passed": true
+    },
+    {
+      "test": "run_no_ring",
+      "passed": true
+    },
+    {
+      "test": "run_no_crystal",
+      "passed": true
+    },
+    {
+      "test": "run_no_capture_leak",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "loss_started",
+      "passed": true
+    },
+    {
+      "test": "loss_retry_available",
+      "passed": true
+    },
+    {
+      "test": "loss_no_ring",
+      "passed": true
+    },
+    {
+      "test": "loss_no_crystal",
+      "passed": true
+    },
+    {
+      "test": "loss_no_capture_leak",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "784998d65711ae692463196e44de93a3413d2c210a78a13da53675aa8887d016"
+}

@@ -6,6 +6,7 @@ bool32 LegendsSOS_TryPrepareWild(void);
 u32 LegendsSOS_GetCallChance(void);
 bool32 LegendsSOS_TryCall(void);
 void LegendsSOS_StartGuardian(void);
+u32 LegendsSOS_StartGrotto(u32 site, u32 guardian, u32 ally, u32 level);
 void LegendsSOS_Finish(void);
 void LegendsSOS_PrepareMeadow(void);
 void LegendsSOS_CheckMeadow(void);

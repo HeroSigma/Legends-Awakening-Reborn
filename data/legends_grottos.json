@@ -1,0 +1,752 @@
+[
+  {
+    "map": "Route111",
+    "base": "SECRET_BASE_TREE1_1",
+    "x": 13,
+    "y": 19,
+    "item": "ITEM_NORMALIUM_Z",
+    "guardian": "GUMSHOOS",
+    "ally": "YUNGOOS",
+    "league": false
+  },
+  {
+    "map": "Route110",
+    "base": "SECRET_BASE_TREE3_1",
+    "x": 16,
+    "y": 25,
+    "item": "ITEM_FIRIUM_Z",
+    "guardian": "SALAZZLE",
+    "ally": "SALANDIT",
+    "league": false
+  },
+  {
+    "map": "Route113",
+    "base": "SECRET_BASE_RED_CAVE1_3",
+    "x": 49,
+    "y": 8,
+    "item": "ITEM_WATERIUM_Z",
+    "guardian": "ARAQUANID",
+    "ally": "DEWPIDER",
+    "league": false
+  },
+  {
+    "map": "Route114",
+    "base": "SECRET_BASE_TREE3_2",
+    "x": 11,
+    "y": 27,
+    "item": "ITEM_ELECTRIUM_Z",
+    "guardian": "VIKAVOLT",
+    "ally": "CHARJABUG",
+    "league": false
+  },
+  {
+    "map": "Route115",
+    "base": "SECRET_BASE_BROWN_CAVE4_2",
+    "x": 32,
+    "y": 6,
+    "item": "ITEM_GRASSIUM_Z",
+    "guardian": "LURANTIS",
+    "ally": "FOMANTIS",
+    "league": false
+  },
+  {
+    "map": "Route116",
+    "base": "SECRET_BASE_BLUE_CAVE1_1",
+    "x": 67,
+    "y": 4,
+    "item": "ITEM_ICIUM_Z",
+    "guardian": "FROSLASS",
+    "ally": "SNORUNT",
+    "league": false
+  },
+  {
+    "map": "Route118",
+    "base": "SECRET_BASE_YELLOW_CAVE1_2",
+    "x": 29,
+    "y": 5,
+    "item": "ITEM_FIGHTINIUM_Z",
+    "guardian": "HAKAMO_O",
+    "ally": "JANGMO_O",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_SHRUB1_1",
+    "x": 5,
+    "y": 2,
+    "item": "ITEM_POISONIUM_Z",
+    "guardian": "CROBAT",
+    "ally": "GOLBAT",
+    "league": false
+  },
+  {
+    "map": "Route120",
+    "base": "SECRET_BASE_SHRUB3_2",
+    "x": 26,
+    "y": 10,
+    "item": "ITEM_GROUNDIUM_Z",
+    "guardian": "MUDSDALE",
+    "ally": "MUDBRAY",
+    "league": false
+  },
+  {
+    "map": "Route121",
+    "base": "SECRET_BASE_TREE2_2",
+    "x": 42,
+    "y": 7,
+    "item": "ITEM_FLYINIUM_Z",
+    "guardian": "SKARMORY",
+    "ally": "SWABLU",
+    "league": false
+  },
+  {
+    "map": "Route123",
+    "base": "SECRET_BASE_BLUE_CAVE1_2",
+    "x": 47,
+    "y": 3,
+    "item": "ITEM_PSYCHIUM_Z",
+    "guardian": "XATU",
+    "ally": "NATU",
+    "league": false
+  },
+  {
+    "map": "Route125",
+    "base": "SECRET_BASE_RED_CAVE1_2",
+    "x": 53,
+    "y": 10,
+    "item": "ITEM_BUGINIUM_Z",
+    "guardian": "RIBOMBEE",
+    "ally": "CUTIEFLY",
+    "league": false
+  },
+  {
+    "map": "Route127",
+    "base": "SECRET_BASE_YELLOW_CAVE3_3",
+    "x": 61,
+    "y": 21,
+    "item": "ITEM_ROCKIUM_Z",
+    "guardian": "LYCANROC_MIDDAY",
+    "ally": "ROCKRUFF",
+    "league": false
+  },
+  {
+    "map": "Route111",
+    "base": "SECRET_BASE_RED_CAVE2_3",
+    "x": 35,
+    "y": 1,
+    "item": "ITEM_GHOSTIUM_Z",
+    "guardian": "MIMIKYU",
+    "ally": "SHUPPET",
+    "league": false
+  },
+  {
+    "map": "Route110",
+    "base": "SECRET_BASE_TREE4_1",
+    "x": 17,
+    "y": 25,
+    "item": "ITEM_DRAGONIUM_Z",
+    "guardian": "KOMMO_O",
+    "ally": "HAKAMO_O",
+    "league": false
+  },
+  {
+    "map": "Route114",
+    "base": "SECRET_BASE_TREE4_2",
+    "x": 12,
+    "y": 27,
+    "item": "ITEM_DARKINIUM_Z",
+    "guardian": "UMBREON",
+    "ally": "MURKROW",
+    "league": false
+  },
+  {
+    "map": "Route115",
+    "base": "SECRET_BASE_BROWN_CAVE1_3",
+    "x": 23,
+    "y": 8,
+    "item": "ITEM_STEELIUM_Z",
+    "guardian": "MAGNEZONE",
+    "ally": "MAGNETON",
+    "league": false
+  },
+  {
+    "map": "Route116",
+    "base": "SECRET_BASE_BLUE_CAVE3_2",
+    "x": 55,
+    "y": 6,
+    "item": "ITEM_FAIRIUM_Z",
+    "guardian": "CLEFABLE",
+    "ally": "CLEFAIRY",
+    "league": false
+  },
+  {
+    "map": "Route118",
+    "base": "SECRET_BASE_TREE2_1",
+    "x": 46,
+    "y": 5,
+    "item": "ITEM_PIKANIUM_Z",
+    "guardian": "RAICHU",
+    "ally": "PIKACHU",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_SHRUB4_3",
+    "x": 6,
+    "y": 2,
+    "item": "ITEM_EEVIUM_Z",
+    "guardian": "ESPEON",
+    "ally": "EEVEE",
+    "league": false
+  },
+  {
+    "map": "Route120",
+    "base": "SECRET_BASE_BLUE_CAVE2_3",
+    "x": 18,
+    "y": 12,
+    "item": "ITEM_SNORLIUM_Z",
+    "guardian": "SNORLAX",
+    "ally": "MUNCHLAX",
+    "league": false
+  },
+  {
+    "map": "Route121",
+    "base": "SECRET_BASE_TREE1_2",
+    "x": 43,
+    "y": 7,
+    "item": "ITEM_MEWNIUM_Z",
+    "guardian": "ALAKAZAM",
+    "ally": "KADABRA",
+    "league": true
+  },
+  {
+    "map": "Route123",
+    "base": "SECRET_BASE_BLUE_CAVE2_2",
+    "x": 49,
+    "y": 3,
+    "item": "ITEM_DECIDIUM_Z",
+    "guardian": "DECIDUEYE",
+    "ally": "DARTRIX",
+    "league": false
+  },
+  {
+    "map": "Route125",
+    "base": "SECRET_BASE_RED_CAVE4_2",
+    "x": 55,
+    "y": 11,
+    "item": "ITEM_INCINIUM_Z",
+    "guardian": "INCINEROAR",
+    "ally": "TORRACAT",
+    "league": false
+  },
+  {
+    "map": "Route127",
+    "base": "SECRET_BASE_YELLOW_CAVE1_3",
+    "x": 45,
+    "y": 24,
+    "item": "ITEM_PRIMARIUM_Z",
+    "guardian": "PRIMARINA",
+    "ally": "BRIONNE",
+    "league": false
+  },
+  {
+    "map": "Route111",
+    "base": "SECRET_BASE_TREE1_4",
+    "x": 14,
+    "y": 19,
+    "item": "ITEM_LYCANIUM_Z",
+    "guardian": "LYCANROC_MIDNIGHT",
+    "ally": "ROCKRUFF",
+    "league": false
+  },
+  {
+    "map": "Route114",
+    "base": "SECRET_BASE_BROWN_CAVE1_1",
+    "x": 9,
+    "y": 47,
+    "item": "ITEM_MIMIKIUM_Z",
+    "guardian": "MIMIKYU",
+    "ally": "SHUPPET",
+    "league": false
+  },
+  {
+    "map": "Route115",
+    "base": "SECRET_BASE_BROWN_CAVE2_2",
+    "x": 26,
+    "y": 15,
+    "item": "ITEM_KOMMONIUM_Z",
+    "guardian": "KOMMO_O",
+    "ally": "HAKAMO_O",
+    "league": false
+  },
+  {
+    "map": "Route116",
+    "base": "SECRET_BASE_BLUE_CAVE2_1",
+    "x": 79,
+    "y": 11,
+    "item": "ITEM_TAPUNIUM_Z",
+    "guardian": "BRONZONG",
+    "ally": "BRONZOR",
+    "league": true
+  },
+  {
+    "map": "Route118",
+    "base": "SECRET_BASE_TREE1_3",
+    "x": 47,
+    "y": 5,
+    "item": "ITEM_SOLGANIUM_Z",
+    "guardian": "SOLROCK",
+    "ally": "LUNATONE",
+    "league": true
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_SHRUB3_3",
+    "x": 4,
+    "y": 15,
+    "item": "ITEM_LUNALIUM_Z",
+    "guardian": "LUNATONE",
+    "ally": "SOLROCK",
+    "league": true
+  },
+  {
+    "map": "Route120",
+    "base": "SECRET_BASE_SHRUB2_3",
+    "x": 31,
+    "y": 23,
+    "item": "ITEM_MARSHADIUM_Z",
+    "guardian": "DUSKNOIR",
+    "ally": "DUSCLOPS",
+    "league": true
+  },
+  {
+    "map": "Route121",
+    "base": "SECRET_BASE_RED_CAVE2_2",
+    "x": 40,
+    "y": 11,
+    "item": "ITEM_ALORAICHIUM_Z",
+    "guardian": "RAICHU_ALOLA",
+    "ally": "PIKACHU",
+    "league": false
+  },
+  {
+    "map": "Route123",
+    "base": "SECRET_BASE_BLUE_CAVE1_3",
+    "x": 57,
+    "y": 5,
+    "item": "ITEM_PIKASHUNIUM_Z",
+    "guardian": "RAICHU",
+    "ally": "PIKACHU",
+    "league": false
+  },
+  {
+    "map": "Route125",
+    "base": "SECRET_BASE_YELLOW_CAVE2_2",
+    "x": 7,
+    "y": 25,
+    "item": "ITEM_ULTRANECROZIUM_Z",
+    "guardian": "METAGROSS",
+    "ally": "METANG",
+    "league": true
+  },
+  {
+    "map": "Route127",
+    "base": "SECRET_BASE_YELLOW_CAVE4_1",
+    "x": 67,
+    "y": 63,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route111",
+    "base": "SECRET_BASE_RED_CAVE4_3",
+    "x": 27,
+    "y": 27,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route114",
+    "base": "SECRET_BASE_BROWN_CAVE2_1",
+    "x": 30,
+    "y": 51,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route115",
+    "base": "SECRET_BASE_BROWN_CAVE3_2",
+    "x": 21,
+    "y": 18,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route116",
+    "base": "SECRET_BASE_BLUE_CAVE4_2",
+    "x": 55,
+    "y": 15,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route118",
+    "base": "SECRET_BASE_RED_CAVE2_1",
+    "x": 67,
+    "y": 6,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_SHRUB2_1",
+    "x": 5,
+    "y": 15,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route120",
+    "base": "SECRET_BASE_SHRUB1_3",
+    "x": 38,
+    "y": 54,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route121",
+    "base": "SECRET_BASE_RED_CAVE3_2",
+    "x": 19,
+    "y": 13,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route125",
+    "base": "SECRET_BASE_YELLOW_CAVE4_2",
+    "x": 24,
+    "y": 32,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route127",
+    "base": "SECRET_BASE_RED_CAVE4_1",
+    "x": 59,
+    "y": 67,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route111",
+    "base": "SECRET_BASE_YELLOW_CAVE4_3",
+    "x": 35,
+    "y": 31,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route114",
+    "base": "SECRET_BASE_BROWN_CAVE4_3",
+    "x": 32,
+    "y": 57,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route115",
+    "base": "SECRET_BASE_TREE2_4",
+    "x": 7,
+    "y": 20,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route118",
+    "base": "SECRET_BASE_RED_CAVE1_1",
+    "x": 47,
+    "y": 14,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_SHRUB3_1",
+    "x": 34,
+    "y": 24,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route120",
+    "base": "SECRET_BASE_BLUE_CAVE3_1",
+    "x": 28,
+    "y": 63,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route127",
+    "base": "SECRET_BASE_YELLOW_CAVE3_2",
+    "x": 59,
+    "y": 72,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route111",
+    "base": "SECRET_BASE_YELLOW_CAVE1_1",
+    "x": 33,
+    "y": 34,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route114",
+    "base": "SECRET_BASE_BROWN_CAVE3_1",
+    "x": 11,
+    "y": 62,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route115",
+    "base": "SECRET_BASE_TREE3_3",
+    "x": 8,
+    "y": 20,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_BLUE_CAVE4_3",
+    "x": 16,
+    "y": 28,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route120",
+    "base": "SECRET_BASE_BLUE_CAVE4_1",
+    "x": 30,
+    "y": 63,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route111",
+    "base": "SECRET_BASE_YELLOW_CAVE2_1",
+    "x": 24,
+    "y": 36,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route114",
+    "base": "SECRET_BASE_BROWN_CAVE4_1",
+    "x": 19,
+    "y": 70,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route115",
+    "base": "SECRET_BASE_BROWN_CAVE3_3",
+    "x": 25,
+    "y": 24,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_SHRUB4_1",
+    "x": 31,
+    "y": 73,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route120",
+    "base": "SECRET_BASE_SHRUB1_4",
+    "x": 5,
+    "y": 76,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route111",
+    "base": "SECRET_BASE_YELLOW_CAVE3_1",
+    "x": 34,
+    "y": 50,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route115",
+    "base": "SECRET_BASE_YELLOW_CAVE2_3",
+    "x": 8,
+    "y": 30,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_TREE4_3",
+    "x": 18,
+    "y": 76,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route120",
+    "base": "SECRET_BASE_SHRUB4_2",
+    "x": 29,
+    "y": 85,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route115",
+    "base": "SECRET_BASE_BROWN_CAVE1_2",
+    "x": 32,
+    "y": 39,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_TREE2_3",
+    "x": 19,
+    "y": 76,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route115",
+    "base": "SECRET_BASE_BROWN_CAVE2_3",
+    "x": 32,
+    "y": 46,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_BLUE_CAVE3_3",
+    "x": 16,
+    "y": 81,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route115",
+    "base": "SECRET_BASE_RED_CAVE3_1",
+    "x": 20,
+    "y": 53,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_RED_CAVE3_3",
+    "x": 26,
+    "y": 81,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_SHRUB1_2",
+    "x": 4,
+    "y": 89,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  },
+  {
+    "map": "Route119",
+    "base": "SECRET_BASE_SHRUB2_2",
+    "x": 7,
+    "y": 101,
+    "item": "ITEM_NONE",
+    "guardian": "",
+    "ally": "",
+    "league": false
+  }
+]
