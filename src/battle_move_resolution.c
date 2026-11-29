@@ -1,4 +1,5 @@
 #include "global.h"
+#include "legends_raid.h"
 #include "battle.h"
 #include "battle_arena.h"
 #include "battle_environment.h"
@@ -1183,6 +1184,12 @@ static bool32 ShouldSkipFailureCheckOnBattler(enum BattlerId battlerAtk, enum Ba
 // Insert failure here when it doesn't depend on the target
 static enum CancelerResult CancelerMoveFailure(struct BattleCalcValues *cv)
 {
+    if (LegendsRaid_BlockStatus(cv->battlerAtk, cv->battlerDef, cv->move))
+    {
+        gBattlescriptCurrInstr = BattleScript_ButItFailed;
+        return CANCELER_RESULT_FAILURE;
+    }
+
     const u8 *battleScript = NULL;
 
     switch (cv->moveEffect)
@@ -3025,6 +3032,7 @@ static bool32 TryMoveDamageUpdate(struct BattleCalcValues *cv)
                 gBattleMons[cv->battlerDef].hp = 0;
             }
 
+            LegendsRaid_AfterHit(cv->battlerAtk, cv->battlerDef, cv->move, hpBefore);
             hpLost = hpBefore - gBattleMons[cv->battlerDef].hp;
             if (hpLost != 0)
                 gBattleStruct->innardsOutHpLost[cv->battlerDef] += hpLost;

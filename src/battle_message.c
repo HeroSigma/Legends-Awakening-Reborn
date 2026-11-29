@@ -195,6 +195,9 @@ static const u8 sText_TerrainReturnedToNormal[] = _("The terrain returned to nor
 
 const u8 *const gBattleStringsTable[STRINGID_COUNT] =
 {
+    [STRINGID_LEGENDSRAIDBOSS] = COMPOUND_STRING("The raid boss unleashed its\nDynamax power!"),
+    [STRINGID_LEGENDSRAIDSHIELD] = COMPOUND_STRING("The boss raised a barrier!\nA shock wave reset the field!"),
+    [STRINGID_LEGENDSRAIDBROKEN] = COMPOUND_STRING("The barrier shattered!\nThe boss's defenses fell!"),
     [STRINGID_LEGENDSSOSCALL] = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} called for help!"),
     [STRINGID_LEGENDSSOSARRIVED] = COMPOUND_STRING("A wild {B_DEF_NAME} answered the call!"),
     [STRINGID_TRAINER1LOSETEXT]                     = COMPOUND_STRING("{B_TRAINER1_LOSE_TEXT}"),

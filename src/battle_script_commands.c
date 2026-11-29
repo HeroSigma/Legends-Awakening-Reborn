@@ -12448,3 +12448,17 @@ void BS_TryDoMoveEffectsBeforeMoves(void)
 
     gBattlescriptCurrInstr = cmd->nextInstr;
 }
+
+void BS_LegendsRaidBarrierChip(void)
+{
+    NATIVE_ARGS();
+    LegendsRaid_AfterChip();
+    gBattlescriptCurrInstr = cmd->nextInstr;
+}
+
+void BS_LegendsRaidRestoreBattler(void)
+{
+    NATIVE_ARGS();
+    LegendsRaid_RestoreScriptBattler();
+    gBattlescriptCurrInstr = cmd->nextInstr;
+}

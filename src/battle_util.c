@@ -4951,6 +4951,9 @@ enum Ability GetBattlerAbilityInternal(enum BattlerId battler, bool32 ignoreMold
         return gBattleMons[battler].ability;
     }
 
+    if (!hasAbilityShield && LegendsRaid_AbilitySuppressed(battler, gBattleMons[battler].ability))
+        return ABILITY_NONE;
+
     if (gBattleMons[battler].volatiles.gastroAcid)
         return ABILITY_NONE;
 
@@ -8152,6 +8155,7 @@ static bool32 IsCriticalHit(struct DamageContext *ctx)
 
 s32 GetAdjustedDamage(struct DamageContext *ctx, s32 damage)
 {
+    damage = LegendsRaid_AdjustDamage(ctx->battlerAtk, ctx->battlerDef, ctx->move, damage);
     if (DoesSubstituteBlockMove(ctx->battlerAtk, ctx->battlerDef, ctx->move)
      || DoesDisguiseBlockMove(ctx->battlerDef, ctx->move)
      || DoesIceFaceBlockMove(ctx->battlerDef, ctx->move))

@@ -1733,6 +1733,7 @@ static void CB2_HandleStartMultiBattle(void)
 
 void BattleMainCB2(void)
 {
+    LegendsRaid_UpdateHud();
     AnimateSprites();
     BuildOamBuffer();
     RunTextPrinters();
@@ -4840,6 +4841,7 @@ static bool32 TryActivateGimmick(enum BattlerId battler)
 
 static bool32 TryDoGimmicksBeforeMoves(void)
 {
+    LegendsRaid_PrepareTeamDynamax();
     if (!(gHitMarker & HITMARKER_RUN) && gBattleStruct->gimmick.toActivate)
     {
         enum BattlerId battlers[MAX_BATTLERS_COUNT];
@@ -5036,6 +5038,7 @@ static void CheckChangingTurnOrderEffects(void)
 
 static void RunTurnActionsFunctions(void)
 {
+    if (LegendsRaid_TryMessage()) return;
     if (gBattleOutcome != 0)
         gCurrentActionFuncId = B_ACTION_FINISHED;
 

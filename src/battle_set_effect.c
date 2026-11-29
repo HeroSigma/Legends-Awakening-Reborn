@@ -1,4 +1,5 @@
 #include "global.h"
+#include "legends_raid.h"
 #include "battle.h"
 #include "battle_set_effect.h"
 #include "battle_util.h"
@@ -1436,7 +1437,9 @@ void SetMoveEffect(struct BattleCalcValues *cv, struct SetEffect *se)
     gBattleScripting.battler = cv->battlerAtk;
     gEffectBattler = se->effectBattler;
 
-    if (!se->primary && !affectsUser && IsMoveEffectBlockedByTarget(cv->abilities[se->effectBattler]))
+    if (!affectsUser && LegendsRaid_BlockSecondary(se->effectBattler))
+        se->moveEffect = MOVE_EFFECT_NONE;
+    else if (!se->primary && !affectsUser && IsMoveEffectBlockedByTarget(cv->abilities[se->effectBattler]))
         se->moveEffect = MOVE_EFFECT_NONE;
     else if (!se->primary
           && !se->bypassSheerForce

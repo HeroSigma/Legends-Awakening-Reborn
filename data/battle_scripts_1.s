@@ -6471,3 +6471,21 @@ BattleScript_LegendsSOSArrival::
     switchineffects BS_TARGET
     switchinevents
     return
+
+BattleScript_LegendsRaidBoss::
+    printstring STRINGID_LEGENDSRAIDBOSS
+    waitmessage B_WAIT_TIME_LONG
+    goto BattleScript_DynamaxBegins_SwitchIn
+BattleScript_LegendsRaidShield::
+    printstring STRINGID_LEGENDSRAIDSHIELD
+    waitmessage B_WAIT_TIME_LONG
+    callnative BS_LegendsRaidRestoreBattler
+    end3
+BattleScript_LegendsRaidBroken::
+    healthbarupdate BS_SCRIPTING
+    datahpupdate BS_SCRIPTING, ASSURANCE_IGNORE
+    callnative BS_LegendsRaidBarrierChip
+    printstring STRINGID_LEGENDSRAIDBROKEN
+    waitmessage B_WAIT_TIME_LONG
+    callnative BS_LegendsRaidRestoreBattler
+    end3

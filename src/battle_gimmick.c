@@ -1,4 +1,5 @@
 #include "global.h"
+#include "legends_raid.h"
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_controllers.h"
@@ -57,6 +58,7 @@ bool32 CycleUsableGimmick(enum BattlerId battler)
 // Returns whether a battler is able to use a gimmick. Checks consumption and gimmick specific functions.
 bool32 CanActivateGimmick(enum BattlerId battler, enum Gimmick gimmick)
 {
+    if (LegendsRaid_IsTrial() && gimmick != GIMMICK_DYNAMAX) return FALSE;
     return gGimmicksInfo[gimmick].CanActivate != NULL && gGimmicksInfo[gimmick].CanActivate(battler);
 }
 
