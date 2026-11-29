@@ -1,0 +1,11 @@
+{
+  "flash_bytes": 131072,
+  "bank_payload_capacity": 65152,
+  "full_collection_payload_bytes": 65135,
+  "free_bytes_per_generation": 17,
+  "two_playthroughs_with_two_generations_physical_bytes": 262144,
+  "packed_bag_bytes": 1098,
+  "pc_item_slots": 50,
+  "rom_and_user_save_modified": false,
+  "source": "https://github.com/mgba-emu/mgba/blob/master/include/mgba/internal/gba/memory.h"
+}

@@ -1,0 +1,114 @@
+﻿{
+    "checks":  [
+                   {
+                       "test":  "running_emulator_blocks_switch",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "blocked_switch_preserves_active",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "blocked_switch_creates_no_profile_state",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "migration_preserves_active_bytes",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "migration_copies_current_save_to_slot1",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "slot2_starts_with_empty_flash",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "slot2_archive_receives_its_progress",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "slot2_prior_archive_has_backup",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "switch_back_restores_original_slot1",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "slot1_edits_do_not_change_slot2",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "slot1_progress_archived",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "slot1_backup_keeps_previous_save",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "interrupted_activation_recovers_target_slot",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "recovered_switch_keeps_both_archives",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "interrupted_before_activation_keeps_source",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "ambiguous_switch_fails_closed",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "ambiguous_active_bytes_preserved",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "ambiguous_switch_preserves_archives",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "invalid_target_is_rejected",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "invalid_target_does_not_replace_active",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "ROM_unchanged",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "launcher_forces_expected_battery_directory",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "save_states_are_separate_per_profile",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "automatic_state_loading_is_disabled",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "both_profiles_use_the_same_main_ROM",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "native_slot1_activates_verbatim",
+                       "passed":  true
+                   },
+                   {
+                       "test":  "native_slot2_activates_verbatim",
+                       "passed":  true
+                   }
+               ],
+    "temporary_root":  "C:\\Users\\aadair\\AppData\\Local\\Temp\\LegendsAwakeningProfileTests\\d65f7cee342e4c71baebc9615cccc9a0",
+    "real_save_modified":  false
+}

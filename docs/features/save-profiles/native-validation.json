@@ -1,0 +1,102 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "1_load_profile",
+      "passed": true
+    },
+    {
+      "test": "1_independent_difficulty",
+      "passed": true
+    },
+    {
+      "test": "1_independent_party",
+      "passed": true
+    },
+    {
+      "test": "1_retains_60_boxes",
+      "passed": true
+    },
+    {
+      "test": "1_retains_final_box_Pokemon",
+      "passed": true
+    },
+    {
+      "test": "1_find_recovery_banks",
+      "passed": true
+    },
+    {
+      "test": "1_inject_bad_sector",
+      "passed": true
+    },
+    {
+      "test": "1_recover_other_generation",
+      "passed": true
+    },
+    {
+      "test": "1_recovery_keeps_difficulty",
+      "passed": true
+    },
+    {
+      "test": "1_recovery_keeps_box60",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_1",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_1",
+      "passed": true
+    },
+    {
+      "test": "2_load_profile",
+      "passed": true
+    },
+    {
+      "test": "2_independent_difficulty",
+      "passed": true
+    },
+    {
+      "test": "2_independent_party",
+      "passed": true
+    },
+    {
+      "test": "2_retains_60_boxes",
+      "passed": true
+    },
+    {
+      "test": "2_retains_final_box_Pokemon",
+      "passed": true
+    },
+    {
+      "test": "2_find_recovery_banks",
+      "passed": true
+    },
+    {
+      "test": "2_inject_bad_sector",
+      "passed": true
+    },
+    {
+      "test": "2_recover_other_generation",
+      "passed": true
+    },
+    {
+      "test": "2_recovery_keeps_difficulty",
+      "passed": true
+    },
+    {
+      "test": "2_recovery_keeps_box60",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "efc54a034d978a2d01a8aa0bbc18c6fa4f118a6b1511d27c9ac77773b5b581c6"
+}

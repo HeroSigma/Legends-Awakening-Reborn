@@ -176,3 +176,7 @@ Use the reviewed climate policy in src/data/legends_weather.h and docs/features/
 ## TV weather and outbreaks
 
 The standard TV script offers regional weather/outbreak bulletins after the Pokedex, preserving normal programs and Lati emergency priority. Tracker-gated rift advisories intentionally allow unusual snow/mist on one reviewed ordinary map per region per hour; TV and field weather must use the same selection. Scripted weather always wins. Outbreaks rotate every six hours and prefer one species from a map's effective local land table at 60 percent. Do not inject foreign species, raise object counts, replace DexNav targets, or retain pointers to remote progression-cache views across wild generation. No persistent save state is added. See docs/features/tv-weather-outbreaks/README.md.
+
+## Two independent playthrough profiles
+
+The user chose external two-file profiles to retain 60-box support and native recovery banks. The installed entry point is Legends Awakening - Save Slots.cmd beside the permanent ROM. Source is tools/save_profiles. Preserve SaveProfiles/Data, active-profile.json and the paired active .sav during releases. Never switch profiles while mGBA is open or silently replace an archive after ambiguous recovery. Keep profile-specific savestate paths and autoload=0 in launch arguments; the user normally has global autoload enabled. Installation must not initialize/swap the active save while a game is running. Difficulty stays inside each profile's native game save. See docs/features/save-profiles/README.md.

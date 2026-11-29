@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "1_enable_full_60_boxes",
+      "passed": true
+    },
+    {
+      "test": "1_write_box60",
+      "passed": true
+    },
+    {
+      "test": "1_save_first_generation",
+      "passed": true
+    },
+    {
+      "test": "1_save_recovery_generation",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_1",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_1",
+      "passed": true
+    },
+    {
+      "test": "2_enable_full_60_boxes",
+      "passed": true
+    },
+    {
+      "test": "2_write_box60",
+      "passed": true
+    },
+    {
+      "test": "2_save_first_generation",
+      "passed": true
+    },
+    {
+      "test": "2_save_recovery_generation",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "efc54a034d978a2d01a8aa0bbc18c6fa4f118a6b1511d27c9ac77773b5b581c6"
+}
