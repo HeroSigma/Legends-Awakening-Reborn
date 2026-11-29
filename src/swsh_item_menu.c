@@ -1451,6 +1451,12 @@ STATIC_ASSERT(ARRAY_COUNT(sContextMenuWindowTemplates) == ITEMWIN_COUNT, BagCont
 
 EWRAM_DATA struct BagMenu *gBagMenu = 0;
 EWRAM_DATA struct BagPosition gBagPosition = {0};
+static EWRAM_DATA u8 sLastFieldPocket = POCKET_ITEMS;
+#if SWSH_BAG_BATTLE_POCKETS
+static EWRAM_DATA u8 sLastBattlePocket = BATTLE_POCKET_MEDICINE;
+#else
+static EWRAM_DATA u8 sLastBattlePocket = POCKET_ITEMS;
+#endif
 static EWRAM_DATA struct ListBuffer2 *sListBuffer2 = 0;
 EWRAM_DATA enum Item gSpecialVar_ItemId = 0;
 static EWRAM_DATA struct TempWallyBag *sTempWallyBag = 0;
@@ -1463,6 +1469,12 @@ static EWRAM_DATA struct BagFusionState *sBagFusionState = NULL;
 void ResetBagScrollPositions(void)
 {
     gBagPosition.pocket = POCKET_ITEMS;
+    sLastFieldPocket = POCKET_ITEMS;
+#if SWSH_BAG_BATTLE_POCKETS
+    sLastBattlePocket = BATTLE_POCKET_MEDICINE;
+#else
+    sLastBattlePocket = POCKET_ITEMS;
+#endif
     memset(gBagPosition.cursorPosition, 0, sizeof(gBagPosition.cursorPosition));
     memset(gBagPosition.scrollPosition, 0, sizeof(gBagPosition.scrollPosition));
 }
@@ -1545,6 +1557,16 @@ void GoToBagMenu(u8 location, u8 pocket, MainCallback exitCallback)
 #if SWSH_BAG_PYRAMID
         gBagPosition.isPyramid = FALSE;
 #endif
+        // Forced berry/ball selectors and battle pockets must not overwrite
+        // the player's last field category when returning to the Start menu.
+        if (gBagPosition.location == ITEMMENULOCATION_FIELD && gBagPosition.pocket < BAG_CATEGORIES_COUNT)
+            sLastFieldPocket = gBagPosition.pocket;
+        if (gBagPosition.location == ITEMMENULOCATION_BATTLE && gBagPosition.pocket < BAG_POCKET_IDS_COUNT)
+            sLastBattlePocket = gBagPosition.pocket;
+        if (pocket == BAG_CATEGORIES_COUNT && location == ITEMMENULOCATION_FIELD)
+            gBagPosition.pocket = sLastFieldPocket;
+        else if (pocket == BAG_CATEGORIES_COUNT && location == ITEMMENULOCATION_BATTLE)
+            gBagPosition.pocket = sLastBattlePocket;
         if (location != ITEMMENULOCATION_LAST)
             gBagPosition.location = location;
         if (exitCallback)

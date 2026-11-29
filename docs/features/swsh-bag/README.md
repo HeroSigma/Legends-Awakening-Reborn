@@ -17,3 +17,12 @@ Item Use/Give retains our installed SwSh party selector and its bulk training/ca
 Existing UI tests now allow the donor text callbacks to finish, wait for the actual Bag input task on a full inventory, and account for the donor list omitting the classic Close Bag row. Temporary test HP buffers use unused IWRAM instead of overlapping gWindows.
 
 Build: EWRAM 261364/262144 bytes, IWRAM 28140/32768 bytes, ROM 32692596/33554432 bytes. Release updates the permanent ROM while preserving its paired save.
+
+## Pocket memory
+
+Field and battle Bag openings now remember their last pockets independently
+for the current play session. Berry/other forced selectors cannot replace the
+field browsing selection. Existing per-pocket cursor and scroll positions are
+retained; new-game initialization resets the remembered selections. No save
+layout changes. Native smoke checks cover every field category, cursor/scroll
+restoration, berry selection, battle reopen and returning to field browsing.
