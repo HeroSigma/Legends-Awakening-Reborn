@@ -890,3 +890,32 @@ DewfordTown_EventScript_HyperConstruction_Registered2::
 DewfordTown_Text_HyperConstruction_Registered2:
 	.string "This area is under construction.\p"
 	.string "Please check back later!$"
+
+@ Development raid trial; no items, catches or persistent rewards.
+DewfordTown_EventScript_RaidTrial::
+	lockall
+	msgbox DewfordTown_Text_RaidTrial, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, DewfordTown_RaidTrialEnd
+	closemessage
+	callnative LegendsRaid_StartTrial
+	goto_if_eq VAR_RESULT, 0, DewfordTown_RaidTrialNotReady
+	waitstate
+	msgbox DewfordTown_Text_RaidTrialDone, MSGBOX_DEFAULT
+DewfordTown_RaidTrialEnd:
+	releaseall
+	end
+DewfordTown_RaidTrialNotReady:
+	msgbox DewfordTown_Text_RaidTrialNeedMon, MSGBOX_DEFAULT
+	releaseall
+	end
+DewfordTown_Text_RaidTrial:
+	.string "RAID PRACTICE: Lv. 20 DREDNAW.\n"
+	.string "RED and PIKACHU will join you.\p"
+	.string "Your party is restored afterward.\n"
+	.string "Free entry. No catches or rewards.\p"
+	.string "Try the practice raid?$"
+DewfordTown_Text_RaidTrialDone:
+	.string "The raid practice has ended.\n"
+	.string "Your party has been restored.$"
+DewfordTown_Text_RaidTrialNeedMon:
+	.string "Bring a healthy POKEMON first.$"

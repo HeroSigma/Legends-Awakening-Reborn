@@ -353,6 +353,14 @@ void BattleSetup_StartDoubleWildBattle(void)
     DoStandardWildBattle(TRUE);
 }
 
+// Isolated practice encounter: no trainer prize money or story progression.
+void BattleSetup_StartRaidTrial(void)
+{
+    gBattleTypeFlags = BATTLE_TYPE_DOUBLE | BATTLE_TYPE_MULTI | BATTLE_TYPE_INGAME_PARTNER;
+    gBattleScripting.specialTrainerBattleType = 0xFF;
+    CreateBattleStartTask(GetWildBattleTransition(), 0);
+}
+
 void BattleSetup_StartMultiBattle(void)
 {
     gBattleScripting.specialTrainerBattleType = SPECIAL_BATTLE_MULTI;

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "legends_raid.h"
 #include "progression_qol.h"
 #include "legends_tera.h"
 #include "battle.h"
@@ -2165,7 +2166,8 @@ static void Cmd_getexp(void)
     case 0: // check if should receive exp at all
         if (IsOnPlayerSide(gBattlerFainted)
             || IsAiVsAiBattle()
-            || !BattleTypeAllowsExp())
+            || !BattleTypeAllowsExp()
+            || LegendsRaid_IsTrial())
         {
             gBattleScripting.getexpState = 6; // goto last case
         }
@@ -10350,7 +10352,7 @@ void BS_JumpIfCanGigantamax(void)
 void BS_JumpIfNoWhiteOut(void)
 {
     NATIVE_ARGS(const u8 *jumpInstr);
-    if (FlagGet(B_FLAG_NO_WHITEOUT)
+    if (LegendsRaid_IsTrial() || FlagGet(B_FLAG_NO_WHITEOUT)
      || (gBattleTypeFlags & BATTLE_TYPE_FIRST_BATTLE && FlagGet(FLAG_LA_BIRCH_RESCUE_BATTLE))
      || FlagGet(FLAG_LA_MIRAIDON_BATTLE)
      || FlagGet(FLAG_LA_RED_LAB_BATTLE)

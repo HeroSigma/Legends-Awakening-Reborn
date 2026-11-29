@@ -1,4 +1,5 @@
 #include "global.h"
+#include "legends_raid.h"
 #include "legends_sos.h"
 #include "dynamic_move_info.h"
 #include "caps.h"
@@ -11280,7 +11281,7 @@ void SetValuesOnFaint(enum BattlerId battler)
 
 bool32 IsStoryBattleCaptureBlocked(void)
 {
-    if (LegendsSOS_IsGuardian()) return TRUE;
+    if (LegendsSOS_IsGuardian() || LegendsRaid_IsTrial()) return TRUE;
     for (u32 battler = 0; gMain.inBattle && battler < gBattlersCount; battler++)
     {
         u32 species = gBattleMons[battler].species;

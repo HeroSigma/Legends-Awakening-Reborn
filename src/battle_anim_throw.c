@@ -2173,6 +2173,14 @@ void TryShinyAnimation(enum BattlerId battler, struct Pokemon *mon)
                 LoadSpritePalette(&gBattleAnimTable[GET_TRUE_SPRITE_INDEX(ANIM_TAG_GOLD_STARS)].palette);
             }
 
+            // Optional stars must not stall a populated Dynamax battle when
+            // its graphics sheet cannot fit in object VRAM.
+            if (GetSpriteTileStartByTag(ANIM_TAG_GOLD_STARS) == TAG_NONE)
+            {
+                gBattleSpritesDataPtr->healthBoxesData[battler].finishedShinyMonAnim = TRUE;
+                return;
+            }
+
             taskCirc = CreateTask(Task_ShinyStars, 10);
             taskDgnl = CreateTask(Task_ShinyStars, 10);
             gTasks[taskCirc].tBattler = battler;
@@ -2216,17 +2224,24 @@ static void Task_ShinyStars(u8 taskId)
     starIdx = gTasks[taskId].tStarIdx;
     if (starIdx == 0) // Big star
     {
-        spriteId = CreateSprite(&gWishStarSpriteTemplate, x, y, 5);
+        spriteId = CreateSpriteUnchecked(&gWishStarSpriteTemplate, x, y, 5);
     }
     else if (starIdx >= 0 && gTasks[taskId].tStarIdx < 4) // Medium star
     {
-        spriteId = CreateSprite(&gMiniTwinklingStarSpriteTemplate, x, y, 5);
-        gSprites[spriteId].oam.tileNum += 4;
+        spriteId = CreateSpriteUnchecked(&gMiniTwinklingStarSpriteTemplate, x, y, 5);
+        if (spriteId != MAX_SPRITES) gSprites[spriteId].oam.tileNum += 4;
     }
     else // Small star
     {
-        spriteId = CreateSprite(&gMiniTwinklingStarSpriteTemplate, x, y, 5);
-        gSprites[spriteId].oam.tileNum += 5;
+        spriteId = CreateSpriteUnchecked(&gMiniTwinklingStarSpriteTemplate, x, y, 5);
+        if (spriteId != MAX_SPRITES) gSprites[spriteId].oam.tileNum += 5;
+    }
+
+    if (spriteId == MAX_SPRITES)
+    {
+        if (++gTasks[taskId].tStarIdx == 5)
+            gTasks[taskId].func = Task_ShinyStars_Wait;
+        return;
     }
 
     if (gTasks[taskId].tStarMove == SHINY_STAR_ENCIRCLE)

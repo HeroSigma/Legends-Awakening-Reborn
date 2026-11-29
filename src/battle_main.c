@@ -1,4 +1,5 @@
 #include "global.h"
+#include "legends_raid.h"
 #include "legends_sos.h"
 #include "legends_tera.h"
 #include "battle.h"
@@ -3461,6 +3462,8 @@ static void TryDoEventsBeforeFirstTurn(void)
         gBattleStruct->eventState.beforeFirstTurn++;
         break;
     case FIRST_TURN_EVENTS_OVERWORLD_WEATHER:
+        if (LegendsRaid_TryActivateBoss())
+            return;
         gBattleStruct->eventState.beforeFirstTurn++;
         if (TryFieldEffects(FIELD_EFFECT_OVERWORLD_WEATHER))
             return;

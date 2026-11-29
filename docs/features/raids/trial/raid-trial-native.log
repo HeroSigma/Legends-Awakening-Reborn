@@ -1,0 +1,18 @@
+started 1
+battlers 4 absent 8 outcome 0
+species [448, 834, 25, 0]
+turns 0
+finished True outcome 1 frames 1940
+gBattleMainFunc 0x8072a05 [(1, 'ReturnFromBattleToOverworld'), (269, 'FreeResetData_ReturnToOvOrDoEvolutions'), (1501, 'CB2_HandleStartMultiPartnerBattle')]
+gBattleControllerExecFlags 0x0 []
+gBattlescriptCurrInstr 0x8259913 [(2, 'BattleScript_PayDayMoneyAndPickUpItems'), (9, 'BattleScript_LocalBattleWonReward'), (38, 'BattleScript_LocalBattleWonLoseTexts')]
+action 11 turnaction 4 pause 0
+communication [5, 5, 5, 0, 0, 1, 0, 0]
+cb1 0x816b27d 0x80710b4
+maincb 0x816e269 0x8073a9c
+controller 0 0x8059031 [(1, 'PlayerBufferRunCommand')]
+controller 1 0x8057b95 [(1, 'OpponentBufferRunCommand')]
+controller 2 0x805b0a5 [(1, 'PlayerPartnerBufferRunCommand')]
+controller 3 0x8057b95 [(1, 'OpponentBufferRunCommand')]
+eventstate [72, 3, 0, 0, 72, 3, 0, 0, 72, 3, 0, 0, 72, 3, 0, 0]
+party byte differences []
