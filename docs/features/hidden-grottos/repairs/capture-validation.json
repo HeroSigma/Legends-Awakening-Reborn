@@ -1,0 +1,82 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "grotto_capture_policy",
+      "passed": true
+    },
+    {
+      "test": "grotto_Ball_menu_blocked",
+      "passed": true
+    },
+    {
+      "test": "grotto_ITEM_MASTER_BALL_not_caught",
+      "passed": true
+    },
+    {
+      "test": "grotto_ITEM_MASTER_BALL_still_blocked",
+      "passed": true
+    },
+    {
+      "test": "grotto_ITEM_STRANGE_BALL_not_caught",
+      "passed": true
+    },
+    {
+      "test": "grotto_ITEM_STRANGE_BALL_still_blocked",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "Totem_form_capture_policy",
+      "passed": true
+    },
+    {
+      "test": "Totem_form_Ball_menu_blocked",
+      "passed": true
+    },
+    {
+      "test": "Totem_form_ITEM_MASTER_BALL_not_caught",
+      "passed": true
+    },
+    {
+      "test": "Totem_form_ITEM_MASTER_BALL_still_blocked",
+      "passed": true
+    },
+    {
+      "test": "Totem_form_ITEM_STRANGE_BALL_not_caught",
+      "passed": true
+    },
+    {
+      "test": "Totem_form_ITEM_STRANGE_BALL_still_blocked",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "ordinary_wild_still_catchable",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "f6e8a9df6bfa2123a91bbe5395a381f131529ff457376bac744d4c1f33f202d1"
+}

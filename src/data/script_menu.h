@@ -1187,6 +1187,11 @@ static const struct MenuAction sMultichoiceList_GymFormat[] =
     {COMPOUND_STRING("Doubles")},
 };
 
+static const struct MenuAction sMultichoiceList_RowanStarter[] = {
+    {COMPOUND_STRING("Turtwig")}, {COMPOUND_STRING("Chimchar")},
+    {COMPOUND_STRING("Piplup")}, {COMPOUND_STRING("Not yet")},
+};
+
 static const struct MenuAction sMultichoiceList_OakStarter[] = {
     {COMPOUND_STRING("Bulbasaur")}, {COMPOUND_STRING("Charmander")},
     {COMPOUND_STRING("Squirtle")}, {COMPOUND_STRING("Not yet")},
@@ -1194,6 +1199,7 @@ static const struct MenuAction sMultichoiceList_OakStarter[] = {
 
 static const struct MultichoiceListStruct sMultichoiceLists[] =
 {
+    [MULTI_LA_ROWAN_STARTER] = MULTICHOICE(sMultichoiceList_RowanStarter),
     [MULTI_LA_OAK_STARTER] = MULTICHOICE(sMultichoiceList_OakStarter),
     [MULTI_LA_GYM_FORMAT]             = MULTICHOICE(sMultichoiceList_GymFormat),
     [MULTI_LA_TERA_PAGE1] = MULTICHOICE(MultichoiceList_LaTera1),

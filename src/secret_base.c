@@ -518,14 +518,8 @@ bool8 CurMapIsSecretBase(void)
 
 void InitSecretBaseAppearance(bool8 hidePC)
 {
-    s16 x = 0, y = 0;
-
-    if (CurMapIsSecretBase())
-    {
-        // Preserve the existing hollow geometry; grottos have no furniture PC.
-        FindMetatileIdMapCoords(&x, &y, METATILE_SecretBase_PC);
-        MapGridSetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET, METATILE_SecretBase_Ground);
-    }
+    // Grotto layouts contain permanent open floors, with no PC or decorations.
+    // Do not patch a guessed PC position after loading a repaired layout.
 }
 
 void InitSecretBaseDecorationSprites(void)

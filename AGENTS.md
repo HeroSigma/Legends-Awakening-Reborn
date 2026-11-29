@@ -193,3 +193,18 @@ Brawly Z-shop milestone and Rowan's former ring gift. Preserve existing items.
 Do not restore crystal Gym/loose-pickup awards or bypass Totem receipts with
 inventory ownership. Only daily supply bits reset; victory/claim bits persist.
 See docs/features/hidden-grottos/README.md and keep Plate SOS receipts separate.
+
+## Grotto floor repair, Rowan partner and Gym Gems
+
+The 24 grotto layouts now contain permanent normal floors where PCs, scenery
+and holes used to block movement. Do not restore decoration holes or patch a
+guessed PC coordinate at runtime. Preserve connected interiors and reachable
+item placements; validate movement behavior as well as collision bits.
+All enemy Totem forms and active guardian SOS sessions are uncatchable, even
+with Master/Strange Balls. Preserve ordinary wild/SOS capture rules.
+Rowan offers one level-5 Sinnoh starter with confirmation and native PC delivery.
+Reserve FLAG_UNUSED_0x91A as FLAG_LA_ROWAN_STARTER; full storage cannot consume
+the receipt. Route 110 Rowan uses FLAG_TEMP_2, independent of Birch's TEMP_1,
+and appears for completed-scene saves until the gift is taken.
+All eight native Hoenn Gym TM gifts are now five matching Gems, retaining the
+existing one-time receipt flags. Trial quest rewards remain independent.

@@ -10,6 +10,8 @@ Route110_OnResume:
 
 Route110_OnTransition:
 	setflag FLAG_TEMP_1
+	setflag FLAG_TEMP_2
+	call_if_ge VAR_REGISTER_BIRCH_STATE, 2, Route110_EventScript_CheckRowanPartner
 	call_if_eq VAR_CYCLING_CHALLENGE_STATE, 1, Route110_EventScript_SaveCyclingMusic
 	end
 
@@ -627,6 +629,7 @@ Route110_EventScript_BirchScene4::
 Route110_EventScript_BirchScene::
 	addobject LOCALID_ROUTE110_BIRCH
 	clearflag FLAG_TEMP_1
+	clearflag FLAG_TEMP_2
 	addobject LOCALID_ROUTE110_ROWAN
 	applymovement LOCALID_ROUTE110_ROWAN, Route110_Movement_BirchEntrance
 	applymovement LOCALID_ROUTE110_BIRCH, Route110_Movement_BirchEntrance
@@ -716,6 +719,7 @@ Route110_EventScript_RegisterBirch::
 Route110_EventScript_DiscussReadings::
     setspeaker SP_NAME_ROWAN
     msgbox Route110_Text_RowanReadings, MSGBOX_DEFAULT
+    call Route110_EventScript_RowanGift
     closemessage
     setspeaker SP_NAME_NONE
     return
@@ -1132,3 +1136,98 @@ Route110_Text_HyperConstruction_1:
 	.string "Ruins of Decision is\n"
 	.string "under construction.\p"
 	.string "Please check back later!$"
+
+Route110_EventScript_CheckRowanPartner::
+    goto_if_set FLAG_LA_ROWAN_STARTER, Route110_RowanReturn
+    clearflag FLAG_TEMP_2
+Route110_RowanReturn:
+    return
+Route110_EventScript_RowanPartner::
+    lock
+    faceplayer
+    setspeaker SP_NAME_ROWAN
+    goto_if_set FLAG_LA_ROWAN_STARTER, Route110_RowanAfterGift
+    call Route110_EventScript_RowanGift
+    setspeaker SP_NAME_NONE
+    release
+    end
+Route110_RowanAfterGift:
+    msgbox Route110_Text_PartnerAdvice, MSGBOX_DEFAULT
+    setspeaker SP_NAME_NONE
+    release
+    end
+Route110_EventScript_RowanGift::
+    goto_if_set FLAG_LA_ROWAN_STARTER, Route110_RowanReturn
+    setspeaker SP_NAME_ROWAN
+    msgbox Route110_Text_OfferPartner, MSGBOX_DEFAULT
+Route110_RowanChoose:
+    closemessage
+    multichoice 0, 0, MULTI_LA_ROWAN_STARTER, FALSE
+    goto_if_eq VAR_RESULT, 0, Route110_RowanTurtwig
+    goto_if_eq VAR_RESULT, 1, Route110_RowanChimchar
+    goto_if_eq VAR_RESULT, 2, Route110_RowanPiplup
+    msgbox Route110_Text_PartnerLater, MSGBOX_DEFAULT
+    return
+Route110_RowanTurtwig:
+    setvar VAR_0x8007, 0
+    setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_TURTWIG
+    showmonpic SPECIES_TURTWIG, 10, 3
+    goto Route110_RowanConfirm
+Route110_RowanChimchar:
+    setvar VAR_0x8007, 1
+    setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHIMCHAR
+    showmonpic SPECIES_CHIMCHAR, 10, 3
+    goto Route110_RowanConfirm
+Route110_RowanPiplup:
+    setvar VAR_0x8007, 2
+    setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_PIPLUP
+    showmonpic SPECIES_PIPLUP, 10, 3
+Route110_RowanConfirm:
+    bufferspeciesname STR_VAR_1, VAR_TEMP_TRANSFERRED_SPECIES
+    msgbox Route110_Text_ConfirmPartner, MSGBOX_YESNO
+    hidemonpic
+    goto_if_ne VAR_RESULT, YES, Route110_RowanChoose
+    goto_if_eq VAR_0x8007, 0, Route110_RowanGiveTurtwig
+    goto_if_eq VAR_0x8007, 1, Route110_RowanGiveChimchar
+    givemon SPECIES_PIPLUP, 5
+    goto Route110_RowanGiven
+Route110_RowanGiveTurtwig:
+    givemon SPECIES_TURTWIG, 5
+    goto Route110_RowanGiven
+Route110_RowanGiveChimchar:
+    givemon SPECIES_CHIMCHAR, 5
+Route110_RowanGiven:
+    goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Route110_RowanSuccess
+    goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Route110_RowanPC
+    msgbox Route110_Text_PartnerNoRoom, MSGBOX_DEFAULT
+    return
+Route110_RowanPC:
+    msgbox Route110_Text_PartnerToPC, MSGBOX_DEFAULT
+Route110_RowanSuccess:
+    bufferspeciesname STR_VAR_1, VAR_TEMP_TRANSFERRED_SPECIES
+    setflag FLAG_LA_ROWAN_STARTER
+    setspeaker SP_NAME_NONE
+    playfanfare MUS_OBTAIN_ITEM
+    msgbox Route110_Text_PartnerReceived, MSGBOX_DEFAULT
+    waitfanfare
+    setspeaker SP_NAME_PLAYER
+    msgbox Route110_Text_ThankRowan, MSGBOX_DEFAULT
+    setspeaker SP_NAME_ROWAN
+    msgbox Route110_Text_PartnerAdvice, MSGBOX_DEFAULT
+    return
+Route110_Text_OfferPartner:
+    .string "Before you go, choose a partner\nfrom my research group in Sinnoh.\pYou've already helped Barry.\nI'd like to support your journey.$"
+Route110_Text_ConfirmPartner:
+    .string "Will you take {STR_VAR_1}\nas your new partner?$"
+Route110_Text_PartnerLater:
+    .string "Take your time. I'll be here on\nRoute 110 when you're ready.$"
+Route110_Text_PartnerNoRoom:
+    .string "Your party and storage are full.\nMake room and return to Route 110.$"
+Route110_Text_PartnerToPC:
+    .string "Your partner was sent to the PC!$"
+Route110_Text_PartnerReceived:
+    .string "{PLAYER} received {STR_VAR_1}!$"
+Route110_Text_ThankRowan:
+    .string "Thank you, Professor. I'll make\nsure we look after each other.$"
+Route110_Text_PartnerAdvice:
+    .string "Good. Watch how your partner reacts\nto unfamiliar places.\pThere's much we still don't know\nabout the changes we're seeing.$"

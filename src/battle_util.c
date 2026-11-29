@@ -11280,8 +11280,16 @@ void SetValuesOnFaint(enum BattlerId battler)
 
 bool32 IsStoryBattleCaptureBlocked(void)
 {
-    return LegendsSOS_IsGuardian() || ((gBattleTypeFlags & BATTLE_TYPE_FIRST_BATTLE)
-        && (FlagGet(FLAG_LA_BIRCH_RESCUE_BATTLE) || FlagGet(FLAG_LA_MIRAIDON_BATTLE)));
+    if (LegendsSOS_IsGuardian()) return TRUE;
+    for (u32 battler = 0; gMain.inBattle && battler < gBattlersCount; battler++)
+    {
+        u32 species = gBattleMons[battler].species;
+        if (GetBattlerSide(battler) == B_SIDE_OPPONENT && IsBattlerAlive(battler)
+            && species < NUM_SPECIES && gSpeciesInfo[species].isTotem)
+            return TRUE;
+    }
+    return (gBattleTypeFlags & BATTLE_TYPE_FIRST_BATTLE)
+        && (FlagGet(FLAG_LA_BIRCH_RESCUE_BATTLE) || FlagGet(FLAG_LA_MIRAIDON_BATTLE));
 }
 
 bool32 IsVictoryCatch(void)

@@ -1,0 +1,542 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_RedCave1",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_RedCave1",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_RedCave1",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_BrownCave1",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_BrownCave1",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_BrownCave1",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_BlueCave1",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_BlueCave1",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_BlueCave1",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_YellowCave1",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_YellowCave1",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_YellowCave1",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_Tree1",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_Tree1",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_Tree1",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_Shrub1",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_Shrub1",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_Shrub1",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_RedCave2",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_RedCave2",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_RedCave2",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_BrownCave2",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_BrownCave2",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_BrownCave2",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_BlueCave2",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_BlueCave2",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_BlueCave2",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_YellowCave2",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_YellowCave2",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_YellowCave2",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_Tree2",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_Tree2",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_Tree2",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_Shrub2",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_Shrub2",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_Shrub2",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_RedCave3",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_RedCave3",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_RedCave3",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_BrownCave3",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_BrownCave3",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_BrownCave3",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_BlueCave3",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_BlueCave3",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_BlueCave3",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_YellowCave3",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_YellowCave3",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_YellowCave3",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_Tree3",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_Tree3",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_Tree3",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_Shrub3",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_Shrub3",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_Shrub3",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_RedCave4",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_RedCave4",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_RedCave4",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_BrownCave4",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_BrownCave4",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_BrownCave4",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_BlueCave4",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_BlueCave4",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_BlueCave4",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_YellowCave4",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_YellowCave4",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_YellowCave4",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_Tree4",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_Tree4",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_Tree4",
+      "passed": true
+    },
+    {
+      "test": "all_floor_tiles_walkable_SecretBase_Shrub4",
+      "passed": true
+    },
+    {
+      "test": "no_old_holes_or_PC_SecretBase_Shrub4",
+      "passed": true
+    },
+    {
+      "test": "item_inside_room_SecretBase_Shrub4",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "Rowan_catchup_present_SPECIES_TURTWIG",
+      "passed": true
+    },
+    {
+      "test": "cancel_awards_nothing",
+      "passed": true
+    },
+    {
+      "test": "decline_confirmation_keeps_gift",
+      "passed": true
+    },
+    {
+      "test": "correct_starter_SPECIES_TURTWIG",
+      "passed": true
+    },
+    {
+      "test": "starter_level5_SPECIES_TURTWIG",
+      "passed": true
+    },
+    {
+      "test": "receipt_SPECIES_TURTWIG",
+      "passed": true
+    },
+    {
+      "test": "no_duplicate_SPECIES_TURTWIG",
+      "passed": true
+    },
+    {
+      "test": "Rowan_catchup_finishes_SPECIES_TURTWIG",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "Rowan_catchup_present_SPECIES_CHIMCHAR",
+      "passed": true
+    },
+    {
+      "test": "correct_starter_SPECIES_CHIMCHAR",
+      "passed": true
+    },
+    {
+      "test": "starter_level5_SPECIES_CHIMCHAR",
+      "passed": true
+    },
+    {
+      "test": "receipt_SPECIES_CHIMCHAR",
+      "passed": true
+    },
+    {
+      "test": "no_duplicate_SPECIES_CHIMCHAR",
+      "passed": true
+    },
+    {
+      "test": "Rowan_catchup_finishes_SPECIES_CHIMCHAR",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "Rowan_catchup_present_SPECIES_PIPLUP",
+      "passed": true
+    },
+    {
+      "test": "correct_starter_SPECIES_PIPLUP",
+      "passed": true
+    },
+    {
+      "test": "starter_level5_SPECIES_PIPLUP",
+      "passed": true
+    },
+    {
+      "test": "receipt_SPECIES_PIPLUP",
+      "passed": true
+    },
+    {
+      "test": "no_duplicate_SPECIES_PIPLUP",
+      "passed": true
+    },
+    {
+      "test": "Rowan_catchup_finishes_SPECIES_PIPLUP",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "full_PC_keeps_gift_pending",
+      "passed": true
+    },
+    {
+      "test": "full_party_sends_starter_to_PC",
+      "passed": true
+    },
+    {
+      "test": "PC_gift_sets_receipt",
+      "passed": true
+    },
+    {
+      "test": "save_Rowan_gift",
+      "passed": true
+    },
+    {
+      "test": "reload_Rowan_gift",
+      "passed": true
+    },
+    {
+      "test": "Rowan_receipt_persists",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "RustboroCity_Gym_five_Gems",
+      "passed": true
+    },
+    {
+      "test": "RustboroCity_Gym_no_TM",
+      "passed": true
+    },
+    {
+      "test": "RustboroCity_Gym_receipt",
+      "passed": true
+    },
+    {
+      "test": "DewfordTown_Gym_five_Gems",
+      "passed": true
+    },
+    {
+      "test": "DewfordTown_Gym_no_TM",
+      "passed": true
+    },
+    {
+      "test": "DewfordTown_Gym_receipt",
+      "passed": true
+    },
+    {
+      "test": "MauvilleCity_Gym_five_Gems",
+      "passed": true
+    },
+    {
+      "test": "MauvilleCity_Gym_no_TM",
+      "passed": true
+    },
+    {
+      "test": "MauvilleCity_Gym_receipt",
+      "passed": true
+    },
+    {
+      "test": "LavaridgeTown_Gym_1F_five_Gems",
+      "passed": true
+    },
+    {
+      "test": "LavaridgeTown_Gym_1F_no_TM",
+      "passed": true
+    },
+    {
+      "test": "LavaridgeTown_Gym_1F_receipt",
+      "passed": true
+    },
+    {
+      "test": "PetalburgCity_Gym_five_Gems",
+      "passed": true
+    },
+    {
+      "test": "PetalburgCity_Gym_no_TM",
+      "passed": true
+    },
+    {
+      "test": "PetalburgCity_Gym_receipt",
+      "passed": true
+    },
+    {
+      "test": "FortreeCity_Gym_five_Gems",
+      "passed": true
+    },
+    {
+      "test": "FortreeCity_Gym_no_TM",
+      "passed": true
+    },
+    {
+      "test": "FortreeCity_Gym_receipt",
+      "passed": true
+    },
+    {
+      "test": "MossdeepCity_Gym_five_Gems",
+      "passed": true
+    },
+    {
+      "test": "MossdeepCity_Gym_no_TM",
+      "passed": true
+    },
+    {
+      "test": "MossdeepCity_Gym_receipt",
+      "passed": true
+    },
+    {
+      "test": "SootopolisCity_Gym_1F_five_Gems",
+      "passed": true
+    },
+    {
+      "test": "SootopolisCity_Gym_1F_no_TM",
+      "passed": true
+    },
+    {
+      "test": "SootopolisCity_Gym_1F_receipt",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "f6e8a9df6bfa2123a91bbe5395a381f131529ff457376bac744d4c1f33f202d1"
+}

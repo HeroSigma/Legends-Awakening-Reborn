@@ -153,7 +153,7 @@ Archie enters and exchanges dialogue with Barry and the player. He describes the
 
 Birch and Rowan are investigating readings from New Mauville. Rowan approaches the player. When he hears about Barry, he asks where the boy went; the player explains the museum and his search for a phone.
 
-Rowan discusses the unusual generator readings and asks the player to report further rift activity; he no longer gives the Z-Power Ring. Barry replaces the standard rival battle in this part of the journey, with a team based on his established Pokemon families.
+Rowan discusses the unusual generator readings, asks the player to report further rift activity, and offers one level-5 Sinnoh partner: Turtwig, Chimchar or Piplup. He no longer gives the Z-Power Ring. If the gift is deferred or storage is full, he can be found again on Route 110 until it is collected. Barry replaces the standard rival battle in this part of the journey, with a team based on his established Pokemon families.
 
 The Secret Power TM encounter on Route 111, just beyond Route 112, introduces hidden grottos at the former Secret Base entrances. The nearby western tree contains the introductory Normalium Z guardian. Interacting with a guarded crystal starts a Totem SOS battle; the first crystal Totem victory reveals the Z-Power Ring beside its crystal. All 35 crystals have unique grotto sites, and cleared grottos provide daily supplies. Legendary-specific crystals remain League-gated. Existing players retain previously collected rings and crystals. See [the grotto feature](../../features/hidden-grottos/README.md) for placements, revised Gym rewards and progression.
 
