@@ -698,3 +698,6 @@ gSpecials::
 	def_special LegendsGrottos_StartBattle
 	def_special LegendsGrottos_Claim
 	def_special LegendsGrottos_ClaimRing
+
+    def_special LegendsPlates_ReadEngraving
+    def_special LegendsPlates_SenseNext

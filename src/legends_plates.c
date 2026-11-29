@@ -13,6 +13,35 @@
 #include "constants/maps.h"
 #include "constants/event_objects.h"
 
+static const struct { u16 item; const u8 *text; } sEngravings[] = {
+    {ITEM_FLAME_PLATE, COMPOUND_STRING("The power of defeated giants\ninfuses this Plate.")},
+    {ITEM_SPLASH_PLATE, COMPOUND_STRING("The rightful bearer of a Plate\ndraws from the Plate it holds.")},
+    {ITEM_ZAP_PLATE, COMPOUND_STRING("The third being raged, raining\ndown bolts of anger.")},
+    {ITEM_MEADOW_PLATE, COMPOUND_STRING("The powers of Plates are shared\namong Pokémon.")},
+    {ITEM_ICICLE_PLATE, COMPOUND_STRING("Two beings of time and space set\nfree from the Original One.")},
+    {ITEM_FIST_PLATE, COMPOUND_STRING("The rift is born of disorder on\nthe other side of this world.")},
+    {ITEM_TOXIC_PLATE, COMPOUND_STRING("The rules of time and space\nchange within the opposite\pworld.")},
+    {ITEM_EARTH_PLATE, COMPOUND_STRING("When the universe was created,\nits shards became this Plate.")},
+    {ITEM_SKY_PLATE, COMPOUND_STRING("The being poured the remains of\nits power into stone and buried\pit deep.")},
+    {ITEM_MIND_PLATE, COMPOUND_STRING("The Original One breathed alone\nbefore the universe came.")},
+    {ITEM_INSECT_PLATE, COMPOUND_STRING("Where all creation was born,\nthat is the being's place of\porigin.")},
+    {ITEM_STONE_PLATE, COMPOUND_STRING("It gathers power from the\nPlates, listening for the\pflute's song.")},
+    {ITEM_SPOOKY_PLATE, COMPOUND_STRING("The other side of this world was\ngiven by the Original One to its\praging third.")},
+    {ITEM_DRACO_PLATE, COMPOUND_STRING("Three beings were born to bind\ntime and space.")},
+    {ITEM_DREAD_PLATE, COMPOUND_STRING("Two make matter and three make\nspirit, shaping the world.")},
+    {ITEM_IRON_PLATE, COMPOUND_STRING("That which fills the other side\nof the world can shape the rage\pand mold it.")},
+    {ITEM_PIXIE_PLATE, COMPOUND_STRING("The Original One is in all\nthings. The Original One is\pnowhere at all.")},
+    {ITEM_BLANK_PLATE, COMPOUND_STRING("Three beings whose power can\nhold both time and space fixed.")},
+    {ITEM_LEGEND_PLATE, COMPOUND_STRING("From all creations, over all\ncreations, does the Original One\pwatch over all.")},
+};
+
+const u8 *LegendsPlates_GetEngraving(u32 item)
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sEngravings); i++)
+        if (sEngravings[i].item == item) return sEngravings[i].text;
+    return COMPOUND_STRING("");
+}
+
 static const u16 sPlateItems[LEGENDS_PLATE_COUNT] = {
     ITEM_FLAME_PLATE,
     ITEM_SPLASH_PLATE,
@@ -194,12 +223,65 @@ void LegendsPlates_PrepareBirch(void)
 }
 void LegendsPlates_BeginResearch(void) {gSpecialVar_Result = LegendsPlates_StartResearch();}
 void LegendsPlates_Awaken(void) {gSpecialVar_Result = LegendsPlates_TryAwaken();}
+// Only authored, activated leads can supply a destination. Inventory ownership
+// is never a substitute for a guardian receipt or an activation scene.
+const u8 *LegendsPlates_GetSensingClue(void)
+{
+    if (!FlagGet(FLAG_LA_BLANK_PLATE_RECEIVED))
+        return COMPOUND_STRING("I should show this to Birch.");
+    if (FlagGet(FLAG_LA_LEGEND_PLATE_AWAKENED))
+        return COMPOUND_STRING("All the Plates answer as one.");
+    if (LegendsPlates_CountCompleted() == LEGENDS_PLATE_COUNT)
+        return COMPOUND_STRING("They're all answering me.\nI should return to Birch's Lab.");
+    for (u32 i = 0; i < LEGENDS_PLATE_COUNT; i++)
+    {
+        u32 state = LegendsPlates_QuestState(LA_QUEST_PLATE_FIRST + i);
+        if (sPlateQuests[i + 1].map == 0)
+            continue;
+        if (state == QUEST_ACTIVE || state == QUEST_REWARD_READY)
+        {
+            StringCopy(gStringVar1, i == 3
+                ? COMPOUND_STRING("Petalburg Woods,\nnear the western clearing")
+                : sPlateQuests[i + 1].location);
+            StringExpandPlaceholders(gStringVar4,
+                COMPOUND_STRING("I sense another Plate here:\p{STR_VAR_1}."));
+            return gStringVar4;
+        }
+    }
+    return COMPOUND_STRING("Another pulse... too faint to place.\nI'll watch for a new resonance lead.");
+}
+
+void LegendsPlates_ReadEngraving(void)
+{
+    u32 index = gSpecialVar_0x8004;
+    u32 item = index < LEGENDS_PLATE_COUNT ? sPlateItems[index]
+        : index == LEGENDS_PLATE_COUNT ? ITEM_BLANK_PLATE : ITEM_LEGEND_PLATE;
+    StringCopy(gStringVar4, LegendsPlates_GetEngraving(item));
+}
+void LegendsPlates_SenseNext(void)
+{
+    const u8 *clue = LegendsPlates_GetSensingClue();
+    if (clue != gStringVar4) StringCopy(gStringVar4, clue);
+}
 void ItemUseOutOfBattle_LegendsPlate(u8 taskId)
 {
-    ConvertIntToDecimalStringN(gStringVar1, LegendsPlates_CountCompleted(), STR_CONV_MODE_LEFT_ALIGN, 2);
-    StringExpandPlaceholders(gStringVar4, FlagGet(FLAG_LA_LEGEND_PLATE_AWAKENED)
-        ? COMPOUND_STRING("All 17 resonances are awakened.")
-        : COMPOUND_STRING("Resonances awakened: {STR_VAR_1}/17."));
+    StringCopy(gStringVar4, LegendsPlates_GetEngraving(gSpecialVar_ItemId));
+    StringAppend(gStringVar4, COMPOUND_STRING("\p"));
+    // Keep the count on the research Plate; individual Plates retain their
+    // held-item descriptions and battle effects while becoming readable.
+    if (gSpecialVar_ItemId == ITEM_BLANK_PLATE || gSpecialVar_ItemId == ITEM_LEGEND_PLATE)
+    {
+        ConvertIntToDecimalStringN(gStringVar1, LegendsPlates_CountCompleted(), STR_CONV_MODE_LEFT_ALIGN, 2);
+        StringExpandPlaceholders(gStringVar2, COMPOUND_STRING("Resonances awakened: {STR_VAR_1}/17.\p"));
+        StringAppend(gStringVar4, gStringVar2);
+    }
+    // The clue builder uses gStringVar4 for a location substitution. Preserve
+    // the engraving before asking it for the current lead.
+    u8 text[512];
+    StringCopy(text, gStringVar4);
+    const u8 *clue = LegendsPlates_GetSensingClue();
+    StringAppend(text, clue);
+    StringCopy(gStringVar4, text);
     DisplayItemMessage(taskId, FONT_NORMAL, gStringVar4, CloseItemMessage);
 }
 

@@ -15,6 +15,9 @@ LegendsPlates_BirchOffer::
     playfanfare MUS_OBTAIN_ITEM
     msgbox LegendsPlates_Text_Received, MSGBOX_DEFAULT
     waitfanfare
+    setvar VAR_0x8004, 17
+    special LegendsPlates_ReadEngraving
+    msgbox gStringVar4, MSGBOX_DEFAULT
     setspeaker SP_NAME_PLAYER
     msgbox LegendsPlates_Text_Promise, MSGBOX_DEFAULT
     setspeaker SP_NAME_BIRCH
@@ -40,6 +43,9 @@ LegendsPlates_BirchAwakening::
     playfanfare MUS_OBTAIN_ITEM
     msgbox LegendsPlates_Text_Awakened, MSGBOX_DEFAULT
     waitfanfare
+    setvar VAR_0x8004, 18
+    special LegendsPlates_ReadEngraving
+    msgbox gStringVar4, MSGBOX_DEFAULT
     setspeaker SP_NAME_PLAYER
     msgbox LegendsPlates_Text_Answer, MSGBOX_DEFAULT
     setspeaker SP_NAME_BIRCH
@@ -115,11 +121,16 @@ LegendsPlates_MeadowClaim:
     playfanfare MUS_OBTAIN_ITEM
     msgbox LegendsPlates_Text_MeadowReceived, MSGBOX_DEFAULT
     waitfanfare
+    setvar VAR_0x8004, 3
+    special LegendsPlates_ReadEngraving
+    msgbox gStringVar4, MSGBOX_DEFAULT
     closemessage
     setflag FLAG_TEMP_13
     removeobject 17
     setspeaker SP_NAME_PLAYER
     msgbox LegendsPlates_Text_MeadowAnswer, MSGBOX_DEFAULT
+    special LegendsPlates_SenseNext
+    msgbox gStringVar4, MSGBOX_DEFAULT
     goto LegendsPlates_End
 LegendsPlates_MeadowNeedParty:
     setspeaker SP_NAME_NONE
