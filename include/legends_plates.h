@@ -2,6 +2,10 @@
 #define GUARD_LEGENDS_PLATES_H
 #define LEGENDS_PLATE_COUNT 17
 struct LegendsQuest;
+const u8 *LegendsPlates_GetEngraving(u32 item);
+const u8 *LegendsPlates_GetSensingClue(void);
+void LegendsPlates_ReadEngraving(void);
+void LegendsPlates_SenseNext(void);
 u32 LegendsPlates_CountCompleted(void);
 u32 LegendsPlates_QuestState(u32 quest);
 const struct LegendsQuest *LegendsPlates_QuestMetadata(u32 quest);
