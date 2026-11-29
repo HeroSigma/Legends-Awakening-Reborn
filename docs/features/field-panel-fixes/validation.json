@@ -1,0 +1,242 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "window_size_0",
+      "passed": true
+    },
+    {
+      "test": "money_window_closed_0",
+      "passed": true
+    },
+    {
+      "test": "window_size_50",
+      "passed": true
+    },
+    {
+      "test": "money_window_closed_50",
+      "passed": true
+    },
+    {
+      "test": "window_size_283391",
+      "passed": true
+    },
+    {
+      "test": "money_window_closed_283391",
+      "passed": true
+    },
+    {
+      "test": "window_size_999999999",
+      "passed": true
+    },
+    {
+      "test": "money_window_closed_999999999",
+      "passed": true
+    },
+    {
+      "test": "decline_keeps_money",
+      "passed": true
+    },
+    {
+      "test": "decline_cleans_panel",
+      "passed": true
+    },
+    {
+      "test": "entry_fee_once",
+      "passed": true
+    },
+    {
+      "test": "paid_cleans_panel",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "custom_tutorial_0",
+      "passed": true
+    },
+    {
+      "test": "Pokenav_row_0",
+      "passed": true
+    },
+    {
+      "test": "Pokenav_legacy_result_0",
+      "passed": true
+    },
+    {
+      "test": "tutorial_resources_released_0",
+      "passed": true
+    },
+    {
+      "test": "cancel_(0, 0)",
+      "passed": true
+    },
+    {
+      "test": "cancel_(0, 1)",
+      "passed": true
+    },
+    {
+      "test": "cancel_(0, 2)",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "custom_tutorial_1",
+      "passed": true
+    },
+    {
+      "test": "Pokenav_row_1",
+      "passed": true
+    },
+    {
+      "test": "Pokenav_legacy_result_1",
+      "passed": true
+    },
+    {
+      "test": "tutorial_resources_released_1",
+      "passed": true
+    },
+    {
+      "test": "cancel_(1, 0)",
+      "passed": true
+    },
+    {
+      "test": "cancel_(1, 1)",
+      "passed": true
+    },
+    {
+      "test": "cancel_(1, 2)",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "custom_tutorial_2",
+      "passed": true
+    },
+    {
+      "test": "Pokenav_row_2",
+      "passed": true
+    },
+    {
+      "test": "Pokenav_legacy_result_2",
+      "passed": true
+    },
+    {
+      "test": "tutorial_resources_released_2",
+      "passed": true
+    },
+    {
+      "test": "cancel_(2, 0)",
+      "passed": true
+    },
+    {
+      "test": "cancel_(2, 1)",
+      "passed": true
+    },
+    {
+      "test": "cancel_(2, 2)",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "custom_tutorial_3",
+      "passed": true
+    },
+    {
+      "test": "Pokenav_row_3",
+      "passed": true
+    },
+    {
+      "test": "Pokenav_legacy_result_3",
+      "passed": true
+    },
+    {
+      "test": "tutorial_resources_released_3",
+      "passed": true
+    },
+    {
+      "test": "cancel_(3, 0)",
+      "passed": true
+    },
+    {
+      "test": "cancel_(3, 1)",
+      "passed": true
+    },
+    {
+      "test": "cancel_(3, 2)",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "cancel_retries_without_unlocking",
+      "passed": true
+    },
+    {
+      "test": "real_tutorial_opens_Pokenav",
+      "passed": true
+    },
+    {
+      "test": "mandatory_Stone_call_made",
+      "passed": true
+    },
+    {
+      "test": "tutorial_finishes_story_state",
+      "passed": true
+    },
+    {
+      "test": "tutorial_restores_field_controls",
+      "passed": true
+    },
+    {
+      "test": "normal_Start_menu_reopens",
+      "passed": true
+    },
+    {
+      "test": "normal_menu_closes",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "b4cbcf1cad23f5a888c48dcebfe20ba734a2ba5e8ff3507f1c49350dfda50e8d"
+}

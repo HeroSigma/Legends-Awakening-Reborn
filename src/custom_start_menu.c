@@ -116,7 +116,7 @@ bool32 CustomStartMenu_Open(const u8 *icons,u8 count,u8 cursor,const u8 *label,u
     RtcCalcLocalTime();p=ConvertIntToDecimalStringN(time,gLocalTime.hours,STR_CONV_MODE_LEADING_ZEROS,2);*p++=CHAR_COLON;ConvertIntToDecimalStringN(p,gLocalTime.minutes,STR_CONV_MODE_LEADING_ZEROS,2);
     RestoreFooter(sCustomMenu->clock,0);
     AddTextPrinterParameterized4(sCustomMenu->clock,FONT_SMALL,0,1,0,0,sFooterColors,TEXT_SKIP_DRAW,time);
-    AddTextPrinterParameterized4(sCustomMenu->clock,FONT_SMALL,38,1,0,0,sFooterColors,TEXT_SKIP_DRAW,page?COMPOUND_STRING("L/R 2/2"):COMPOUND_STRING("L/R 1/2"));
+    AddTextPrinterParameterized4(sCustomMenu->clock,FONT_SMALL,38,1,0,0,sFooterColors,TEXT_SKIP_DRAW,page==CUSTOM_START_MENU_TUTORIAL_PAGE?COMPOUND_STRING("Choose"):(page?COMPOUND_STRING("L/R 2/2"):COMPOUND_STRING("L/R 1/2")));
     PutWindowTilemap(sCustomMenu->clock);PutWindowTilemap(sCustomMenu->label);CopyWindowToVram(sCustomMenu->clock,COPYWIN_FULL);
     CustomStartMenu_Select(cursor,label);ScheduleBgCopyTilemapToVram(0);return TRUE;
 }

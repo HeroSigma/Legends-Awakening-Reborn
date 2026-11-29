@@ -11,8 +11,10 @@
 #include "strings.h"
 #include "decompress.h"
 #include "tv.h"
+#include "text_window.h"
 
 EWRAM_DATA static u8 sMoneyBoxWindowId = 0;
+EWRAM_DATA static bool8 sMoneyBoxActive = FALSE;
 EWRAM_DATA static u8 sMoneyLabelSpriteId = 0;
 
 #define MONEY_LABEL_TAG 0x2722 | BLEND_IMMUNE_FLAG
@@ -165,9 +167,19 @@ void PrintMoneyAmountInMoneyBoxWithBorder(u8 windowId, u16 tileStart, u8 pallete
     PrintMoneyAmountInMoneyBox(windowId, amount, 0);
 }
 
+static void PrintFieldMoneyBox(int amount)
+{
+    if (!sMoneyBoxActive) return;
+    FillWindowPixelBuffer(sMoneyBoxWindowId, PIXEL_FILL(1));
+    AddTextPrinterParameterized(sMoneyBoxWindowId, FONT_SMALL, COMPOUND_STRING("Money"), 3, 0, TEXT_SKIP_DRAW, NULL);
+    PrintMoneyAmount(sMoneyBoxWindowId, CalculateMoneyTextHorizontalPosition(amount), 14, amount, TEXT_SKIP_DRAW);
+    PutWindowTilemap(sMoneyBoxWindowId);
+    CopyWindowToVram(sMoneyBoxWindowId, COPYWIN_FULL);
+}
+
 void ChangeAmountInMoneyBox(int amount)
 {
-    PrintMoneyAmountInMoneyBox(sMoneyBoxWindowId, amount, 0);
+    PrintFieldMoneyBox(amount);
 }
 
 u32 CalculateMoneyTextHorizontalPosition(u32 amount)
@@ -179,21 +191,25 @@ void DrawMoneyBox(int amount, u8 x, u8 y)
 {
     struct WindowTemplate template;
 
-    SetWindowTemplateFields(&template, 0, x + 1, y + 1, 10, 2, 15, 8);
+    if (sMoneyBoxActive) HideMoneyBox();
+    SetWindowTemplateFields(&template, 0, x + 1, y + 1, 11, 4, 15, 8);
     sMoneyBoxWindowId = AddWindow(&template);
-    FillWindowPixelBuffer(sMoneyBoxWindowId, PIXEL_FILL(0));
-    PutWindowTilemap(sMoneyBoxWindowId);
-    CopyWindowToVram(sMoneyBoxWindowId, COPYWIN_MAP);
-    PrintMoneyAmountInMoneyBoxWithBorder(sMoneyBoxWindowId, 0x214, 14, amount);
-    AddMoneyLabelObject((8 * x) + 19, (8 * y) + 11);
+    if (sMoneyBoxWindowId == WINDOW_NONE) return;
+    sMoneyBoxActive = TRUE;
+    Menu_LoadStdPal();
+    LoadUserWindowBorderGfx(sMoneyBoxWindowId, STD_WINDOW_BASE_TILE_NUM, BG_PLTT_ID(STD_WINDOW_PALETTE_NUM));
+    SetStandardWindowBorderStyle(sMoneyBoxWindowId, FALSE);
+    PrintFieldMoneyBox(amount);
 }
 
 void HideMoneyBox(void)
 {
-    RemoveMoneyLabelObject();
+    if (!sMoneyBoxActive) return;
     ClearStdWindowAndFrameToTransparent(sMoneyBoxWindowId, FALSE);
-    CopyWindowToVram(sMoneyBoxWindowId, COPYWIN_GFX);
+    CopyWindowToVram(sMoneyBoxWindowId, COPYWIN_FULL);
     RemoveWindow(sMoneyBoxWindowId);
+    sMoneyBoxWindowId = WINDOW_NONE;
+    sMoneyBoxActive = FALSE;
 }
 
 void AddMoneyLabelObject(u16 x, u16 y)

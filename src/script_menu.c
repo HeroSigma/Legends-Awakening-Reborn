@@ -1,4 +1,5 @@
 #include "global.h"
+#include "custom_start_menu.h"
 #include "main.h"
 #include "event_data.h"
 #include "field_effect.h"
@@ -1082,9 +1083,45 @@ static void DrawLinkServicesMultichoiceMenu(u8 multichoiceId)
     }
 }
 
+static void Task_HandlePokenavTutorialInput(u8 taskId);
+
+static const u8 *PokenavTutorialLabel(u32 cursor)
+{
+    if (cursor == 4) return gSaveBlock2Ptr->playerName;
+    return MultichoiceList_ForcedStartMenu[cursor].text;
+}
+
+static void Task_HandlePokenavTutorialInput(u8 taskId)
+{
+    if (gPaletteFade.active) return;
+    if (gTasks[taskId].data[1] < 5)
+    {
+        gTasks[taskId].data[1]++;
+        return;
+    }
+    u32 cursor = gTasks[taskId].data[0];
+    if (JOY_NEW(DPAD_UP | DPAD_DOWN))
+    {
+        cursor = (cursor + (JOY_NEW(DPAD_UP) ? 7 : 1)) % 8;
+        gTasks[taskId].data[0] = cursor;
+        PlaySE(SE_SELECT);
+        CustomStartMenu_Select(cursor, PokenavTutorialLabel(cursor));
+    }
+    if (JOY_NEW(A_BUTTON | B_BUTTON | START_BUTTON))
+    {
+        gSpecialVar_Result = JOY_NEW(A_BUTTON) ? cursor : MULTI_B_PRESSED;
+        PlaySE(SE_SELECT);
+        CustomStartMenu_Close();
+        LoadMessageBoxAndBorderGfx();
+        DestroyTask(taskId);
+        ScriptContext_Enable();
+    }
+}
+
 bool16 ScriptMenu_CreateStartMenuForPokenavTutorial(void)
 {
-    if (FuncIsActiveTask(Task_HandleMultichoiceInput) == TRUE)
+    if (FuncIsActiveTask(Task_HandleMultichoiceInput) == TRUE
+        || FuncIsActiveTask(Task_HandlePokenavTutorialInput) == TRUE)
     {
         return FALSE;
     }
@@ -1098,7 +1135,15 @@ bool16 ScriptMenu_CreateStartMenuForPokenavTutorial(void)
 
 static void CreateStartMenuForPokenavTutorial(void)
 {
+    static const u8 icons[] = {1, 2, 3, 0, 4, 5, 6, 14};
+    if (CustomStartMenu_Open(icons, 8, 0, PokenavTutorialLabel(0), CUSTOM_START_MENU_TUTORIAL_PAGE))
+    {
+        CreateTask(Task_HandlePokenavTutorialInput, 80);
+        return;
+    }
+    // Retain the native selector if the custom menu cannot allocate resources.
     u8 windowId = CreateWindowFromRect(21, 0, 7, 18);
+    LoadMessageBoxAndBorderGfx();
     SetStandardWindowBorderStyle(windowId, FALSE);
     AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_MenuOptionPokedex, 8, 9, TEXT_SKIP_DRAW, NULL);
     AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_MenuOptionPokemon, 8, 25, TEXT_SKIP_DRAW, NULL);
