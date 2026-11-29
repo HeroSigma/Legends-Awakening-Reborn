@@ -5,6 +5,9 @@
 #include "event_scripts.h"
 #include "field_control_avatar.h"
 #include "fieldmap.h"
+#include "field_weather.h"
+#include "overworld.h"
+#include "constants/weather.h"
 #include "item.h"
 #include "item_menu.h"
 #include "main.h"
@@ -14,6 +17,7 @@
 #include "string_util.h"
 #include "text.h"
 #include "constants/event_object_movement.h"
+#include "constants/event_objects.h"
 #include "constants/items.h"
 
 static u8 BerryTreeGetNumStagesWatered(struct BerryTree *tree);
@@ -2379,10 +2383,8 @@ struct BerryTree *GetBerryTreeInfo(u8 id)
     return &gSaveBlock1Ptr->berryTrees[id];
 }
 
-bool32 ObjectEventInteractionWaterBerryTree(void)
+static bool32 WaterBerryTree(struct BerryTree *tree)
 {
-    struct BerryTree *tree = GetBerryTreeInfo(GetObjectEventBerryTreeId(gSelectedObjectEvent));
-
     if (OW_BERRY_MOISTURE)
     {
         tree->moistureLevel = 100;
@@ -2413,6 +2415,36 @@ bool32 ObjectEventInteractionWaterBerryTree(void)
         return FALSE;
     }
     return TRUE;
+}
+
+bool32 ObjectEventInteractionWaterBerryTree(void)
+{
+    return WaterBerryTree(GetBerryTreeInfo(GetObjectEventBerryTreeId(gSelectedObjectEvent)));
+}
+
+void WaterBerryTreesInRain(void)
+{
+    u32 i;
+    u32 weather = gWeatherPtr->currWeather;
+
+    if (!IsMapTypeOutdoors(gMapHeader.mapType) || gMapHeader.events == NULL
+        || weather != gWeatherPtr->nextWeather
+        || (weather != WEATHER_RAIN && weather != WEATHER_RAIN_THUNDERSTORM && weather != WEATHER_DOWNPOUR))
+        return;
+
+    // Use map templates so rain also reaches trees beyond the camera.
+    for (i = 0; i < gMapHeader.events->objectEventCount; i++)
+    {
+        const struct ObjectEventTemplate *object = &gMapHeader.events->objectEvents[i];
+        if (object->kind == OBJ_KIND_NORMAL && object->movementType == MOVEMENT_TYPE_BERRY_TREE_GROWTH
+            && object->trainerRange_berryTreeId < BERRY_TREES_COUNT)
+        {
+            struct BerryTree *tree = GetBerryTreeInfo(object->trainerRange_berryTreeId);
+            if (tree->berry != BERRY_ID_NONE && tree->stage != BERRY_STAGE_NO_BERRY
+                && tree->stage != BERRY_STAGE_BERRIES)
+                WaterBerryTree(tree);
+        }
+    }
 }
 
 bool8 IsPlayerFacingEmptyBerryTreePatch(void)
