@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": [
+    "no surf mode 1 behavior 16",
+    "no surf mode 1 behavior 17",
+    "no surf mode 1 behavior 18",
+    "no surf mode 1 behavior 20",
+    "no surf mode 1 behavior 21",
+    "no surf mode 2 behavior 16",
+    "no surf mode 2 behavior 17",
+    "no surf mode 2 behavior 18",
+    "no surf mode 2 behavior 20",
+    "no surf mode 2 behavior 21",
+    "no surf mode 4 behavior 16",
+    "no surf mode 4 behavior 17",
+    "no surf mode 4 behavior 18",
+    "no surf mode 4 behavior 20",
+    "no surf mode 4 behavior 21",
+    "water traversal mode 8 preserves collision",
+    "water traversal mode 16 preserves collision",
+    "walkable behavior 22 preserved",
+    "walkable behavior 23 preserved",
+    "walkable behavior 112 preserved",
+    "walkable behavior 113 preserved",
+    "walkable behavior 120 preserved",
+    "saturated trail returns safely",
+    "failed trail removes its active entry"
+  ]
+}

@@ -35,6 +35,7 @@
 #include "constants/items.h"
 #include "constants/metatile_behaviors.h"
 #include "constants/moves.h"
+#include "constants/map_types.h"
 #include "constants/songs.h"
 #include "constants/trainer_types.h"
 
@@ -972,9 +973,23 @@ static enum Collision CheckForPlayerAvatarStaticCollision(enum Direction directi
     return CheckForObjectEventStaticCollision(playerObjEvent, x, y, direction, MapGridGetMetatileBehaviorAt(x, y));
 }
 
+// Imported maps can contain land or wildcard elevations on deep water.
+// Check the behavior as well as elevation; bridges and shallow water retain
+// their own non-surfable behaviors, and Dive maps remain traversable.
+static bool8 IsUnsurfacedPlayerEnteringWater(struct ObjectEvent *objectEvent, u8 metatileBehavior)
+{
+    return objectEvent == &gObjectEvents[gPlayerAvatar.objectEventId]
+        && !(gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_SURFING | PLAYER_AVATAR_FLAG_UNDERWATER))
+        && gMapHeader.mapType != MAP_TYPE_UNDERWATER
+        && MetatileBehavior_IsSurfableWaterOrUnderwater(metatileBehavior);
+}
+
 enum Collision CheckForObjectEventCollision(struct ObjectEvent *objectEvent, s16 x, s16 y, enum Direction direction, u8 metatileBehavior)
 {
     enum Collision collision = GetCollisionAtCoords(objectEvent, x, y, direction);
+
+    if (IsUnsurfacedPlayerEnteringWater(objectEvent, metatileBehavior))
+        return COLLISION_ELEVATION_MISMATCH;
 
     if (collision == COLLISION_ELEVATION_MISMATCH && CanStopSurfing(x, y, direction))
         return COLLISION_STOP_SURFING;
@@ -1000,6 +1015,9 @@ enum Collision CheckForObjectEventCollision(struct ObjectEvent *objectEvent, s16
 static enum Collision CheckForObjectEventStaticCollision(struct ObjectEvent *objectEvent, s16 x, s16 y, enum Direction direction, u8 metatileBehavior)
 {
     enum Collision collision = GetCollisionAtCoords(objectEvent, x, y, direction);
+
+    if (IsUnsurfacedPlayerEnteringWater(objectEvent, metatileBehavior))
+        return COLLISION_ELEVATION_MISMATCH;
 
     if (collision == COLLISION_NONE)
     {

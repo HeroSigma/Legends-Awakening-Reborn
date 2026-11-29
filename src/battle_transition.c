@@ -1800,7 +1800,15 @@ static bool8 PokeballsTrail_End(struct Task *task)
 
 bool8 FldEff_PokeballTrail(void)
 {
-    u8 spriteId = CreateSpriteAtEnd(&sSpriteTemplate_Pokeball, gFieldEffectArguments[0], gFieldEffectArguments[1], 0);
+    // Weather, followers and wild overworld actors may already occupy every
+    // sprite slot. This transition decoration is optional; remove only this
+    // effect instance so any successfully created trails can still finish.
+    u8 spriteId = CreateSpriteAtEndUnchecked(&sSpriteTemplate_Pokeball, gFieldEffectArguments[0], gFieldEffectArguments[1], 0);
+    if (spriteId == MAX_SPRITES)
+    {
+        FieldEffectActiveListRemove(FLDEFF_POKEBALL_TRAIL);
+        return FALSE;
+    }
     gSprites[spriteId].oam.priority = 0;
     gSprites[spriteId].oam.affineMode = ST_OAM_AFFINE_NORMAL;
     gSprites[spriteId].sSide = gFieldEffectArguments[2];
