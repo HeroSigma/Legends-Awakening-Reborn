@@ -529,6 +529,11 @@ u32 CreateSpriteAt(u32 index, const struct SpriteTemplate *template, s16 x, s16 
     else
     {
         sprite->sheetTileStart = GetSpriteTileStartByTag(template->tileTag);
+        if (sprite->sheetTileStart == TAG_NONE && template->tileTag != 0)
+        {
+            ResetSprite(sprite);
+            return MAX_SPRITES;
+        }
         SetSpriteSheetFrameTileNum(sprite);
     }
 
@@ -652,6 +657,26 @@ void CalcCenterToCornerVec(struct Sprite *sprite, u8 shape, u8 size, u8 affineMo
     sprite->centerToCornerVecY = y;
 }
 
+// Frame uploads are deferred until VBlank. An object/effect may be removed
+// and its tiles reused for a compressed sheet before that upload runs.
+// Discard writes owned by the previous allocation, preserving queue order.
+static void CancelSpriteCopiesToTiles(u16 tileStart, u16 tileCount)
+{
+    u32 start = (u32)OBJ_VRAM0 + tileStart * TILE_SIZE_4BPP;
+    u32 end = start + tileCount * TILE_SIZE_4BPP;
+    u32 read, write = 0;
+
+    for (read = 0; read < sSpriteCopyRequestCount; read++)
+    {
+        u32 dest = (u32)sSpriteCopyRequests[read].dest;
+        u32 copyEnd = dest + sSpriteCopyRequests[read].size;
+        if (dest < end && copyEnd > start)
+            continue;
+        sSpriteCopyRequests[write++] = sSpriteCopyRequests[read];
+    }
+    sSpriteCopyRequestCount = write;
+}
+
 s16 AllocSpriteTiles(u16 tileCount)
 {
     u16 i;
@@ -698,6 +723,8 @@ s16 AllocSpriteTiles(u16 tileCount)
         if (numTilesFound == tileCount)
             break;
     }
+
+    CancelSpriteCopiesToTiles(start, tileCount);
 
     for (i = start; i < tileCount + start; i++)
         ALLOC_SPRITE_TILE(i);
