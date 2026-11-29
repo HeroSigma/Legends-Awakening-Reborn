@@ -271,6 +271,9 @@ static void CloseQuest(u8 taskId, bool32 script)
         Free(sQuestPaletteBackup);
         sQuestPaletteBackup = NULL;
     }
+    // The full-screen overlay overwrites field dialogue frame tiles.
+    // Restore them before returning to NPC text or a reward script.
+    LoadMessageBoxAndBorderGfx();
     DestroyTask(taskId);
     if (!script) {
         ScriptUnfreezeObjectEvents();
@@ -346,9 +349,10 @@ static void DrawQuest(u8 taskId)
         QuestPrint(win, objectives, 42, 116, 1);
         QuestPrint(win, COMPOUND_STRING("Reward:"), 42, 144, 1);
         FitText(win, q ? q->reward : COMPOUND_STRING("Individual passage permit"), 82, 144, 152, 1);
-        d[2] = CreateObjectGraphicsSpriteWithTag(q ? q->graphics : OBJ_EVENT_GFX_LA_ROSTER_BIRCH,
+        d[2] = TryCreateObjectGraphicsSpriteWithTag(q ? q->graphics : OBJ_EVENT_GFX_LA_ROSTER_BIRCH,
             SpriteCallbackDummy, 20, 128, 0, 0xFFFF);
         if (d[2] != MAX_SPRITES) gSprites[d[2]].oam.priority = 0;
+        else QuestPrint(win, COMPOUND_STRING("NPC"), 6, 123, 1);
     }
     CopyWindowToVram(win, COPYWIN_FULL);
 }
