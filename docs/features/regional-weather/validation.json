@@ -1,0 +1,94 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "climate_0_only_sensible_conditions",
+      "passed": true
+    },
+    {
+      "test": "climate_1_only_sensible_conditions",
+      "passed": true
+    },
+    {
+      "test": "climate_2_only_sensible_conditions",
+      "passed": true
+    },
+    {
+      "test": "climate_3_only_sensible_conditions",
+      "passed": true
+    },
+    {
+      "test": "climate_4_only_sensible_conditions",
+      "passed": true
+    },
+    {
+      "test": "forecasts_repeat_without_RNG_reroll",
+      "passed": true
+    },
+    {
+      "test": "eligible_route_gets_forecast_rain",
+      "passed": true
+    },
+    {
+      "test": "neighboring_town_shares_front",
+      "passed": true
+    },
+    {
+      "test": "indoors_stays_dry",
+      "passed": true
+    },
+    {
+      "test": "entering_building_does_not_reroll_forecast",
+      "passed": true
+    },
+    {
+      "test": "explicit_script_weather_is_not_overwritten",
+      "passed": true
+    },
+    {
+      "test": "idle_tick_refreshes_forecast_slot",
+      "passed": true
+    },
+    {
+      "test": "forecast_waits_during_locked_scene",
+      "passed": true
+    },
+    {
+      "test": "changed_map_header_weather_takes_priority",
+      "passed": true
+    },
+    {
+      "test": "native_story_header_preserves_special_weather",
+      "passed": true
+    },
+    {
+      "test": "forest_never_gets_snow_sand_or_drought",
+      "passed": true
+    },
+    {
+      "test": "forest_fog_effect_finishes_transition",
+      "passed": true
+    },
+    {
+      "test": "cold_area_snow_effect_finishes_transition",
+      "passed": true
+    },
+    {
+      "test": "desert_route_keeps_its_authored_weather_zones",
+      "passed": true
+    },
+    {
+      "test": "rain_is_inherited_by_battle",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "599db9e9d95d08ac3146a7d82ca943dd201b30147f7b6b734dced3f34331f913"
+}

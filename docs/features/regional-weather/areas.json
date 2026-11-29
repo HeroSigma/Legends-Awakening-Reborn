@@ -1,0 +1,1864 @@
+[
+  {
+    "map": "CeladonCity_Frlg",
+    "id": "MAP_CELADON_CITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "CeruleanCity_Frlg",
+    "id": "MAP_CERULEAN_CITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "CinnabarIsland_Frlg",
+    "id": "MAP_CINNABAR_ISLAND",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "DewfordTown",
+    "id": "MAP_DEWFORD_TOWN",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "EverGrandeCity",
+    "id": "MAP_EVER_GRANDE_CITY",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "FallarborTown",
+    "id": "MAP_FALLARBOR_TOWN",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "FortreeCity",
+    "id": "MAP_FORTREE_CITY",
+    "region": 1,
+    "climate": "FOREST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "FuchsiaCity_Frlg",
+    "id": "MAP_FUCHSIA_CITY",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Galar_10_20_Route_6",
+    "id": "MAP_GALAR_10_20_ROUTE_6",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_12_9_Route_8",
+    "id": "MAP_GALAR_12_9_ROUTE_8",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_1_0_Slumbering_area",
+    "id": "MAP_GALAR_1_0_SLUMBERING_AREA",
+    "region": 4,
+    "climate": "FOREST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_3_0_Postwick",
+    "id": "MAP_GALAR_3_0_POSTWICK",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_3_19_Route_1",
+    "id": "MAP_GALAR_3_19_ROUTE_1",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_3_9_Wyndon",
+    "id": "MAP_GALAR_3_9_WYNDON",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_42_12_Wild_Area",
+    "id": "MAP_GALAR_42_12_WILD_AREA",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_42_13_Wild_Area",
+    "id": "MAP_GALAR_42_13_WILD_AREA",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_42_14_Wild_Area",
+    "id": "MAP_GALAR_42_14_WILD_AREA",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_42_15_Wild_Area",
+    "id": "MAP_GALAR_42_15_WILD_AREA",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_42_4_Wild_Area",
+    "id": "MAP_GALAR_42_4_WILD_AREA",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_42_6_Wild_Area",
+    "id": "MAP_GALAR_42_6_WILD_AREA",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_42_7_Wild_Area",
+    "id": "MAP_GALAR_42_7_WILD_AREA",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_4_10_Postwick",
+    "id": "MAP_GALAR_4_10_POSTWICK",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_4_11_Postwick",
+    "id": "MAP_GALAR_4_11_POSTWICK",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_5_12_Route_2",
+    "id": "MAP_GALAR_5_12_ROUTE_2",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_6_10_Motostoke",
+    "id": "MAP_GALAR_6_10_MOTOSTOKE",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_6_17_Route_3",
+    "id": "MAP_GALAR_6_17_ROUTE_3",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_6_30_Wild_Area",
+    "id": "MAP_GALAR_6_30_WILD_AREA",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_6_31_Wild_Area",
+    "id": "MAP_GALAR_6_31_WILD_AREA",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_7_11_Turffield",
+    "id": "MAP_GALAR_7_11_TURFFIELD",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_7_17_Route_4",
+    "id": "MAP_GALAR_7_17_ROUTE_4",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_8_6_Route_5",
+    "id": "MAP_GALAR_8_6_ROUTE_5",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_9_10_Hammerlocke",
+    "id": "MAP_GALAR_9_10_HAMMERLOCKE",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Galar_9_13_Route_7",
+    "id": "MAP_GALAR_9_13_ROUTE_7",
+    "region": 4,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_CeladonCity",
+    "id": "MAP_HNS_REGION_CELADONCITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_CeruleanCity",
+    "id": "MAP_HNS_REGION_CERULEANCITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_CinnabarIsland",
+    "id": "MAP_HNS_REGION_CINNABARISLAND",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_FuchsiaCity",
+    "id": "MAP_HNS_REGION_FUCHSIACITY",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_IndigoPlateau",
+    "id": "MAP_HNS_REGION_INDIGOPLATEAU",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_LavenderTown",
+    "id": "MAP_HNS_REGION_LAVENDERTOWN",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_PalletTown",
+    "id": "MAP_HNS_REGION_PALLETTOWN",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_PewterCity",
+    "id": "MAP_HNS_REGION_PEWTERCITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route1",
+    "id": "MAP_HNS_REGION_ROUTE1",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route10",
+    "id": "MAP_HNS_REGION_ROUTE10",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route11",
+    "id": "MAP_HNS_REGION_ROUTE11",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route12",
+    "id": "MAP_HNS_REGION_ROUTE12",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route13",
+    "id": "MAP_HNS_REGION_ROUTE13",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route14",
+    "id": "MAP_HNS_REGION_ROUTE14",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route15",
+    "id": "MAP_HNS_REGION_ROUTE15",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route16",
+    "id": "MAP_HNS_REGION_ROUTE16",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route18",
+    "id": "MAP_HNS_REGION_ROUTE18",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route19",
+    "id": "MAP_HNS_REGION_ROUTE19",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route2",
+    "id": "MAP_HNS_REGION_ROUTE2",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route20",
+    "id": "MAP_HNS_REGION_ROUTE20",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route21",
+    "id": "MAP_HNS_REGION_ROUTE21",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route22",
+    "id": "MAP_HNS_REGION_ROUTE22",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route23",
+    "id": "MAP_HNS_REGION_ROUTE23",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route24",
+    "id": "MAP_HNS_REGION_ROUTE24",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route25",
+    "id": "MAP_HNS_REGION_ROUTE25",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route26",
+    "id": "MAP_HNS_REGION_ROUTE26",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route27",
+    "id": "MAP_HNS_REGION_ROUTE27",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route28",
+    "id": "MAP_HNS_REGION_ROUTE28",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route3",
+    "id": "MAP_HNS_REGION_ROUTE3",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route4",
+    "id": "MAP_HNS_REGION_ROUTE4",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route5",
+    "id": "MAP_HNS_REGION_ROUTE5",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route6",
+    "id": "MAP_HNS_REGION_ROUTE6",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route7",
+    "id": "MAP_HNS_REGION_ROUTE7",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route8",
+    "id": "MAP_HNS_REGION_ROUTE8",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_Route9",
+    "id": "MAP_HNS_REGION_ROUTE9",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_SaffronCity",
+    "id": "MAP_HNS_REGION_SAFFRONCITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_VermilionCity",
+    "id": "MAP_HNS_REGION_VERMILIONCITY",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_ViridianCity",
+    "id": "MAP_HNS_REGION_VIRIDIANCITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "HnS_ViridianForest",
+    "id": "MAP_HNS_REGION_VIRIDIANFOREST",
+    "region": 2,
+    "climate": "FOREST",
+    "base": "WEATHER_SHADE"
+  },
+  {
+    "map": "Johto_Azalea_Town",
+    "id": "MAP_GSJOHTO_3_3_AZALEA_TOWN",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Blackthorn_City",
+    "id": "MAP_GSJOHTO_3_10_BLACKTHORN_CITY",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Cherrygrove_City",
+    "id": "MAP_GSJOHTO_3_1_CHERRYGROVE_CITY",
+    "region": 3,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Cianwood_City_Section_01",
+    "id": "MAP_GSJOHTO_3_8_CIANWOOD_CITY",
+    "region": 3,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Ecruteak_City",
+    "id": "MAP_GSJOHTO_3_6_ECRUTEAK_CITY",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Ecruteak_City_Section_01",
+    "id": "MAP_GSJOHTO_10_14_ECRUTEAK_CITY",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Goldenrod_City_Section_01",
+    "id": "MAP_GSJOHTO_3_5_GOLDENROD_CITY",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Goldenrod_City_Section_02",
+    "id": "MAP_GSJOHTO_3_66_GOLDENROD_CITY",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Mahogany_Town",
+    "id": "MAP_GSJOHTO_3_4_MAHOGANY_TOWN",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_New_Bark_Town_Section_01",
+    "id": "MAP_GSJOHTO_3_0_NEW_BARK_TOWN",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Olivine_City_Section_01",
+    "id": "MAP_GSJOHTO_3_7_OLIVINE_CITY",
+    "region": 3,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_27",
+    "id": "MAP_GSJOHTO_3_39_ROUTE_27",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_27_Section_01",
+    "id": "MAP_GSJOHTO_3_40_ROUTE_27",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_28",
+    "id": "MAP_GSJOHTO_3_42_ROUTE_28",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_29",
+    "id": "MAP_GSJOHTO_1_98_ROUTE_29",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_29_Section_01",
+    "id": "MAP_GSJOHTO_3_19_ROUTE_29",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_30",
+    "id": "MAP_GSJOHTO_3_20_ROUTE_30",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_31",
+    "id": "MAP_GSJOHTO_3_21_ROUTE_31",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_32",
+    "id": "MAP_GSJOHTO_3_22_ROUTE_32",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_33",
+    "id": "MAP_GSJOHTO_3_23_ROUTE_33",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_34",
+    "id": "MAP_GSJOHTO_3_24_ROUTE_34",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_35",
+    "id": "MAP_GSJOHTO_3_25_ROUTE_35",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_36",
+    "id": "MAP_GSJOHTO_1_36_ROUTE_36",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_36_Section_01",
+    "id": "MAP_GSJOHTO_3_26_ROUTE_36",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_37",
+    "id": "MAP_GSJOHTO_3_27_ROUTE_37",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_38",
+    "id": "MAP_GSJOHTO_3_28_ROUTE_38",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_39",
+    "id": "MAP_GSJOHTO_3_29_ROUTE_39",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_40",
+    "id": "MAP_GSJOHTO_3_30_ROUTE_40",
+    "region": 3,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_41",
+    "id": "MAP_GSJOHTO_3_31_ROUTE_41",
+    "region": 3,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_42",
+    "id": "MAP_GSJOHTO_3_32_ROUTE_42",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_42_Section_01",
+    "id": "MAP_GSJOHTO_12_1_ROUTE_42",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_43",
+    "id": "MAP_GSJOHTO_3_33_ROUTE_43",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_44",
+    "id": "MAP_GSJOHTO_3_34_ROUTE_44",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_45",
+    "id": "MAP_GSJOHTO_3_35_ROUTE_45",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_46",
+    "id": "MAP_GSJOHTO_3_36_ROUTE_46",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_47",
+    "id": "MAP_GSJOHTO_3_37_ROUTE_47",
+    "region": 3,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_48",
+    "id": "MAP_GSJOHTO_3_38_ROUTE_48",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Route_48_Section_01",
+    "id": "MAP_GSJOHTO_28_0_ROUTE_48",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Johto_Violet_City",
+    "id": "MAP_GSJOHTO_3_2_VIOLET_CITY",
+    "region": 3,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_CeladonCity",
+    "id": "MAP_KANTOAR_3_6_CELADONCITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_CeruleanCity",
+    "id": "MAP_KANTOAR_3_3_CERULEANCITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_CinnabarIsland",
+    "id": "MAP_KANTOAR_3_8_CINNABARISLAND",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_FuchsiaCity",
+    "id": "MAP_KANTOAR_3_7_FUCHSIACITY",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_LavenderTown",
+    "id": "MAP_KANTOAR_3_4_LAVENDERTOWN",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_PalletTown",
+    "id": "MAP_KANTOAR_3_0_PALLETTOWN",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_PewterCity",
+    "id": "MAP_KANTOAR_3_2_PEWTERCITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route1",
+    "id": "MAP_KANTOAR_3_19_ROUTE1",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route10",
+    "id": "MAP_KANTOAR_3_28_ROUTE10",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route11",
+    "id": "MAP_KANTOAR_3_29_ROUTE11",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route12",
+    "id": "MAP_KANTOAR_3_30_ROUTE12",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route13",
+    "id": "MAP_KANTOAR_3_31_ROUTE13",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route14",
+    "id": "MAP_KANTOAR_3_32_ROUTE14",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route15",
+    "id": "MAP_KANTOAR_3_33_ROUTE15",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route16",
+    "id": "MAP_KANTOAR_3_34_ROUTE16",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route17",
+    "id": "MAP_KANTOAR_3_35_ROUTE17",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route18",
+    "id": "MAP_KANTOAR_3_36_ROUTE18",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route19",
+    "id": "MAP_KANTOAR_3_37_ROUTE19",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route2",
+    "id": "MAP_KANTOAR_3_20_ROUTE2",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route20",
+    "id": "MAP_KANTOAR_3_38_ROUTE20",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route21_North",
+    "id": "MAP_KANTOAR_3_39_ROUTE21_NORTH",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route21_South",
+    "id": "MAP_KANTOAR_3_40_ROUTE21_SOUTH",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route22",
+    "id": "MAP_KANTOAR_3_41_ROUTE22",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route23",
+    "id": "MAP_KANTOAR_3_42_ROUTE23",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route24",
+    "id": "MAP_KANTOAR_3_43_ROUTE24",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route25",
+    "id": "MAP_KANTOAR_3_44_ROUTE25",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route3",
+    "id": "MAP_KANTOAR_3_21_ROUTE3",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route4",
+    "id": "MAP_KANTOAR_3_22_ROUTE4",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route5",
+    "id": "MAP_KANTOAR_3_23_ROUTE5",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route6",
+    "id": "MAP_KANTOAR_3_24_ROUTE6",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route7",
+    "id": "MAP_KANTOAR_3_25_ROUTE7",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route8",
+    "id": "MAP_KANTOAR_3_26_ROUTE8",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_Route9",
+    "id": "MAP_KANTOAR_3_27_ROUTE9",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_SaffronCity",
+    "id": "MAP_KANTOAR_3_10_SAFFRONCITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_VermilionCity",
+    "id": "MAP_KANTOAR_3_5_VERMILIONCITY",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_ViridianCity",
+    "id": "MAP_KANTOAR_3_1_VIRIDIANCITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Kanto_ViridianForest",
+    "id": "MAP_KANTOAR_1_0_VIRIDIANFOREST",
+    "region": 2,
+    "climate": "FOREST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "LavenderTown_Frlg",
+    "id": "MAP_LAVENDER_TOWN",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "LilycoveCity",
+    "id": "MAP_LILYCOVE_CITY",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "LittlerootTown",
+    "id": "MAP_LITTLEROOT_TOWN",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "MauvilleCity",
+    "id": "MAP_MAUVILLE_CITY",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "MossdeepCity",
+    "id": "MAP_MOSSDEEP_CITY",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "OldaleTown",
+    "id": "MAP_OLDALE_TOWN",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "PacifidlogTown",
+    "id": "MAP_PACIFIDLOG_TOWN",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "PalletTown_Frlg",
+    "id": "MAP_PALLET_TOWN",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "PetalburgCity",
+    "id": "MAP_PETALBURG_CITY",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "PetalburgWoods",
+    "id": "MAP_PETALBURG_WOODS",
+    "region": 1,
+    "climate": "FOREST",
+    "base": "WEATHER_SHADE"
+  },
+  {
+    "map": "PewterCity_Frlg",
+    "id": "MAP_PEWTER_CITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route101",
+    "id": "MAP_ROUTE101",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route102",
+    "id": "MAP_ROUTE102",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route103",
+    "id": "MAP_ROUTE103",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route104",
+    "id": "MAP_ROUTE104",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route105",
+    "id": "MAP_ROUTE105",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route106",
+    "id": "MAP_ROUTE106",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route107",
+    "id": "MAP_ROUTE107",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route108",
+    "id": "MAP_ROUTE108",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route109",
+    "id": "MAP_ROUTE109",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route10_Frlg",
+    "id": "MAP_ROUTE10",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route110",
+    "id": "MAP_ROUTE110",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route112",
+    "id": "MAP_ROUTE112",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route113",
+    "id": "MAP_ROUTE113",
+    "region": 1,
+    "climate": "ASH",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route114",
+    "id": "MAP_ROUTE114",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route115",
+    "id": "MAP_ROUTE115",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route116",
+    "id": "MAP_ROUTE116",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route117",
+    "id": "MAP_ROUTE117",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route118",
+    "id": "MAP_ROUTE118",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route11_Frlg",
+    "id": "MAP_ROUTE11",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route121",
+    "id": "MAP_ROUTE121",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route122",
+    "id": "MAP_ROUTE122",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route124",
+    "id": "MAP_ROUTE124",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route125",
+    "id": "MAP_ROUTE125",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route126",
+    "id": "MAP_ROUTE126",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route127",
+    "id": "MAP_ROUTE127",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route128",
+    "id": "MAP_ROUTE128",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route129",
+    "id": "MAP_ROUTE129",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route12_Frlg",
+    "id": "MAP_ROUTE12",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route130",
+    "id": "MAP_ROUTE130",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route131",
+    "id": "MAP_ROUTE131",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route132",
+    "id": "MAP_ROUTE132",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route133",
+    "id": "MAP_ROUTE133",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route134",
+    "id": "MAP_ROUTE134",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route13_Frlg",
+    "id": "MAP_ROUTE13",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route14_Frlg",
+    "id": "MAP_ROUTE14",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route15_Frlg",
+    "id": "MAP_ROUTE15",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route16_Frlg",
+    "id": "MAP_ROUTE16",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route17_Frlg",
+    "id": "MAP_ROUTE17",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route18_Frlg",
+    "id": "MAP_ROUTE18",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route19_Frlg",
+    "id": "MAP_ROUTE19",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route1_Frlg",
+    "id": "MAP_ROUTE1",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route20_Frlg",
+    "id": "MAP_ROUTE20",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route21_North_Frlg",
+    "id": "MAP_ROUTE21_NORTH",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route21_South_Frlg",
+    "id": "MAP_ROUTE21_SOUTH",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route22_Frlg",
+    "id": "MAP_ROUTE22",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route23_Frlg",
+    "id": "MAP_ROUTE23",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route24_Frlg",
+    "id": "MAP_ROUTE24",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route25_Frlg",
+    "id": "MAP_ROUTE25",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route2_Frlg",
+    "id": "MAP_ROUTE2",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route3_Frlg",
+    "id": "MAP_ROUTE3",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route4_Frlg",
+    "id": "MAP_ROUTE4",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route5_Frlg",
+    "id": "MAP_ROUTE5",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route6_Frlg",
+    "id": "MAP_ROUTE6",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route7_Frlg",
+    "id": "MAP_ROUTE7",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route8_Frlg",
+    "id": "MAP_ROUTE8",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Route9_Frlg",
+    "id": "MAP_ROUTE9",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "RustboroCity",
+    "id": "MAP_RUSTBORO_CITY",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "SaffronCity_Frlg",
+    "id": "MAP_SAFFRON_CITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "Sinnoh_Canalave_City_Section_01",
+    "id": "MAP_HYPERSINNOH_36_11_CANALAVE_CITY",
+    "region": 5,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Celestic_Town",
+    "id": "MAP_HYPERSINNOH_36_10_CELESTIC_TOWN",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Eterna_City",
+    "id": "MAP_HYPERSINNOH_36_6_ETERNA_CITY",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Floaroma_Town",
+    "id": "MAP_HYPERSINNOH_36_4_FLOAROMA_TOWN",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Floaroma_Town_Section_01",
+    "id": "MAP_HYPERSINNOH_36_5_FLOAROMA_TOWN",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Hearthome_City",
+    "id": "MAP_HYPERSINNOH_36_7_HEARTHOME_CITY",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Jubilife_City",
+    "id": "MAP_HYPERSINNOH_36_2_JUBILIFE_CITY",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Oreburgh_City",
+    "id": "MAP_HYPERSINNOH_36_3_OREBURGH_CITY",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Oreburgh_City_Section_01",
+    "id": "MAP_HYPERSINNOH_36_60_OREBURGH_CITY",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Pastoria_City",
+    "id": "MAP_HYPERSINNOH_36_62_PASTORIA_CITY",
+    "region": 5,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_201",
+    "id": "MAP_HYPERSINNOH_36_15_ROUTE_201",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_202",
+    "id": "MAP_HYPERSINNOH_36_17_ROUTE_202",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_203",
+    "id": "MAP_HYPERSINNOH_36_18_ROUTE_203",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_204",
+    "id": "MAP_HYPERSINNOH_36_19_ROUTE_204",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_205",
+    "id": "MAP_HYPERSINNOH_36_20_ROUTE_205",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_205_Section_01",
+    "id": "MAP_HYPERSINNOH_36_21_ROUTE_205",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_206",
+    "id": "MAP_HYPERSINNOH_36_22_ROUTE_206",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_207",
+    "id": "MAP_HYPERSINNOH_36_23_ROUTE_207",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_208",
+    "id": "MAP_HYPERSINNOH_36_24_ROUTE_208",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_209",
+    "id": "MAP_HYPERSINNOH_36_25_ROUTE_209",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_210_Section_01",
+    "id": "MAP_HYPERSINNOH_36_26_ROUTE_210",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_210_Section_02",
+    "id": "MAP_HYPERSINNOH_36_27_ROUTE_210",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_211",
+    "id": "MAP_HYPERSINNOH_36_28_ROUTE_211",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_212",
+    "id": "MAP_HYPERSINNOH_36_29_ROUTE_212",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_212_Section_01",
+    "id": "MAP_HYPERSINNOH_36_30_ROUTE_212",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_213",
+    "id": "MAP_HYPERSINNOH_36_31_ROUTE_213",
+    "region": 5,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_213_Section_01",
+    "id": "MAP_HYPERSINNOH_36_32_ROUTE_213",
+    "region": 5,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_214",
+    "id": "MAP_HYPERSINNOH_36_33_ROUTE_214",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_215",
+    "id": "MAP_HYPERSINNOH_36_34_ROUTE_215",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_216",
+    "id": "MAP_HYPERSINNOH_36_35_ROUTE_216",
+    "region": 5,
+    "climate": "COLD",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_217",
+    "id": "MAP_HYPERSINNOH_36_36_ROUTE_217",
+    "region": 5,
+    "climate": "COLD",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_218",
+    "id": "MAP_HYPERSINNOH_36_37_ROUTE_218",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_219",
+    "id": "MAP_HYPERSINNOH_36_38_ROUTE_219",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_220",
+    "id": "MAP_HYPERSINNOH_36_39_ROUTE_220",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_221",
+    "id": "MAP_HYPERSINNOH_36_40_ROUTE_221",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_222",
+    "id": "MAP_HYPERSINNOH_36_41_ROUTE_222",
+    "region": 5,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Route_223",
+    "id": "MAP_HYPERSINNOH_36_42_ROUTE_223",
+    "region": 5,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Sandgem_Town",
+    "id": "MAP_HYPERSINNOH_36_1_SANDGEM_TOWN",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Snowpoint_City",
+    "id": "MAP_HYPERSINNOH_36_12_SNOWPOINT_CITY",
+    "region": 5,
+    "climate": "COLD",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Solaceon_Town",
+    "id": "MAP_HYPERSINNOH_36_8_SOLACEON_TOWN",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Sunyshore_City",
+    "id": "MAP_HYPERSINNOH_36_13_SUNYSHORE_CITY",
+    "region": 5,
+    "climate": "COAST",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Twinleaf_Town",
+    "id": "MAP_HYPERSINNOH_36_0_TWINLEAF_TOWN",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "Sinnoh_Veilstone_City",
+    "id": "MAP_HYPERSINNOH_36_9_VEILSTONE_CITY",
+    "region": 5,
+    "climate": "INLAND",
+    "base": "WEATHER_NONE"
+  },
+  {
+    "map": "SlateportCity",
+    "id": "MAP_SLATEPORT_CITY",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "SootopolisCity",
+    "id": "MAP_SOOTOPOLIS_CITY",
+    "region": 1,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "VerdanturfTown",
+    "id": "MAP_VERDANTURF_TOWN",
+    "region": 1,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "VermilionCity_Frlg",
+    "id": "MAP_VERMILION_CITY",
+    "region": 2,
+    "climate": "COAST",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "ViridianCity_Frlg",
+    "id": "MAP_VIRIDIAN_CITY",
+    "region": 2,
+    "climate": "INLAND",
+    "base": "WEATHER_SUNNY"
+  },
+  {
+    "map": "ViridianForest_Frlg",
+    "id": "MAP_VIRIDIAN_FOREST",
+    "region": 2,
+    "climate": "FOREST",
+    "base": "WEATHER_SHADE"
+  }
+]

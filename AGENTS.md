@@ -168,3 +168,7 @@ The first playable guardian is Meadow/Breloom in Petalburg Woods at (17,19), loc
 ## Random wild SOS
 
 Ordinary wild encounters and the dedicated DexNav battle script can enable SOS at a 1-in-8 rate with two ready player Pok?mon. Preserve the current player-controlled doubles format and same-species/form helpers. Calls are 25/50/75 percent by remaining HP, with one helper at a time and two arrivals maximum. Ordinary SOS remains catchable with one foe left and must never award Plate receipts. Keep trainer/story/Legendary/Mythical encounters excluded; the dedicated DexNav entry must not broaden random SOS to generic scripted battles. See docs/features/random-wild-sos/README.md.
+
+## Regional weather forecasts
+
+Use the reviewed climate policy in src/data/legends_weather.h and docs/features/regional-weather/areas.json. Never assign arbitrary weather to every outdoor or donor map. Forecasts share a regional half-hour clock front and must preserve indoor, special-area and script-controlled conditions. Explicit SetWeather/SetSavedWeather relinquishes forecast ownership; locked scenes/fades defer live updates. Keep desert coordinate-weather zones intact. Do not add save fields, seasons or movement penalties implicitly.
