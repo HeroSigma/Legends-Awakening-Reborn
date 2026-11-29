@@ -2082,7 +2082,7 @@ static u32 LoadDynamicFollowerPaletteFromGraphicsId(u16 graphicsId, struct Sprit
 }
 
 // Used to create a sprite using a graphicsId associated with object events.
-u8 CreateObjectGraphicsSpriteWithTag(u16 graphicsId, void (*callback)(struct Sprite *), s16 x, s16 y, u8 subpriority, u16 paletteTag)
+static u8 CreateObjectGraphicsSpriteInternal(u16 graphicsId, void (*callback)(struct Sprite *), s16 x, s16 y, u8 subpriority, u16 paletteTag, bool32 optional)
 {
     struct SpriteTemplate *spriteTemplate;
     const struct SubspriteTable *subspriteTables;
@@ -2090,9 +2090,26 @@ u8 CreateObjectGraphicsSpriteWithTag(u16 graphicsId, void (*callback)(struct Spr
     struct Sprite *sprite;
     u8 spriteId;
 
+    if (optional)
+    {
+        if (graphicsInfo == NULL) return MAX_SPRITES;
+        u32 i;
+        for (i = 0; i < MAX_SPRITES && gSprites[i].inUse; i++);
+        if (i == MAX_SPRITES) return MAX_SPRITES;
+    }
     spriteTemplate = Alloc(sizeof(struct SpriteTemplate));
+    if (spriteTemplate == NULL) return MAX_SPRITES;
     CopyObjectGraphicsInfoToSpriteTemplate(graphicsId, callback, spriteTemplate, &subspriteTables);
 
+
+    if (optional && spriteTemplate->paletteTag != TAG_NONE
+        && spriteTemplate->paletteTag != OBJ_EVENT_PAL_TAG_DYNAMIC
+        && IndexOfSpritePaletteTag(spriteTemplate->paletteTag) == 0xFF
+        && CountFreePaletteSlots() == 0)
+    {
+        Free(spriteTemplate);
+        return MAX_SPRITES;
+    }
 
     if (OW_GFX_COMPRESS)
     {
@@ -2111,7 +2128,19 @@ u8 CreateObjectGraphicsSpriteWithTag(u16 graphicsId, void (*callback)(struct Spr
         LoadObjectEventPalette(spriteTemplate->paletteTag);
     }
 
-    spriteId = CreateSprite(spriteTemplate, x, y, subpriority);
+    if (optional)
+    {
+        spriteId = CreateSpriteUnchecked(spriteTemplate, x, y, subpriority);
+        if (spriteId == MAX_SPRITES)
+        {
+            u16 tileStart = GetSpriteTileStartByTag(spriteTemplate->tileTag);
+            if (spriteTemplate->tileTag != TAG_NONE && tileStart != TAG_NONE) FieldEffectFreeTilesIfUnused(tileStart);
+            u32 paletteNum = IndexOfSpritePaletteTag(spriteTemplate->paletteTag);
+            if (paletteNum != 0xFF) FieldEffectFreePaletteIfUnused(paletteNum);
+        }
+    }
+    else
+        spriteId = CreateSprite(spriteTemplate, x, y, subpriority);
 
     Free(spriteTemplate);
 
@@ -2124,6 +2153,17 @@ u8 CreateObjectGraphicsSpriteWithTag(u16 graphicsId, void (*callback)(struct Spr
         sprite->subspriteMode = SUBSPRITES_IGNORE_PRIORITY;
     }
     return spriteId;
+}
+
+u8 CreateObjectGraphicsSpriteWithTag(u16 graphicsId, void (*callback)(struct Sprite *), s16 x, s16 y, u8 subpriority, u16 paletteTag)
+{
+    return CreateObjectGraphicsSpriteInternal(graphicsId, callback, x, y, subpriority, paletteTag, FALSE);
+}
+
+// UI previews are optional when the active map already fills object VRAM.
+u8 TryCreateObjectGraphicsSpriteWithTag(u16 graphicsId, void (*callback)(struct Sprite *), s16 x, s16 y, u8 subpriority, u16 paletteTag)
+{
+    return CreateObjectGraphicsSpriteInternal(graphicsId, callback, x, y, subpriority, paletteTag, TRUE);
 }
 
 u8 CreateObjectGraphicsSprite(u16 graphicsId, void (*callback)(struct Sprite *), s16 x, s16 y, u8 subpriority)
