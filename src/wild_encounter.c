@@ -1,4 +1,5 @@
 #include "global.h"
+#include "legends_news.h"
 #include "dexnav.h"
 #include "wild_progression.h"
 #include "dynamic_encounters.h"
@@ -584,6 +585,7 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         break;
     }
 
+    LegendsNews_TryOutbreak(wildMonInfo, area, &wildMonIndex);
     level = ChooseWildMonLevel(wildMonInfo->wildPokemon, wildMonIndex, area);
     if (flags & WILD_CHECK_REPEL && !IsWildLevelAllowedByRepel(level))
         return FALSE;

@@ -12,7 +12,7 @@ Each region has a stable half-hour weather front based on its saved daily seed a
 | Cold | 30% clear, 20% overcast | None | 50% snow |
 | Ash country | 20% clear | None | 80% volcanic ash |
 
-Existing desert coordinate-weather zones, Lavaridge, Route 119/120/123 weather, authored rain, abnormal weather and other unlisted special conditions stay under the native map/script system. No snow or sandstorm is rolled in ordinary towns or tropical routes.
+Existing desert coordinate-weather zones, Lavaridge, Route 119/120/123 weather, authored rain, abnormal weather and other unlisted special conditions stay under the native map/script system. Ordinary climate rolls never add snow or sandstorms to tropical towns/routes. The later TV advisory feature adds explicitly identified, tracker-gated rift anomalies on a small rotating selection; see ../tv-weather-outbreaks/README.md.
 
 Forecasts can transition while standing outdoors. The weather task checks roughly every four seconds and waits during scripts, locked scenes, fades and unfinished weather transitions. Explicit SetWeather/SetSavedWeather calls relinquish forecast control until a new map forecast is initialized. This protects authored weather even when it matches the current forecast.
 

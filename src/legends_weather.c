@@ -2,11 +2,11 @@
 #include "legends_weather.h"
 #include "field_weather.h"
 #include "rtc.h"
+#include "legends_news.h"
 #include "script.h"
 #include "constants/maps.h"
 #include "constants/map_types.h"
 enum Climate {CLIMATE_INLAND, CLIMATE_COAST, CLIMATE_FOREST, CLIMATE_COLD, CLIMATE_ASH};
-struct ClimateArea {u16 map; u8 region, climate, baseWeather;};
 #include "data/legends_weather.h"
 static EWRAM_DATA struct {
     u32 slot;
@@ -39,10 +39,15 @@ u32 LegendsWeather_Forecast(u32 region, u32 climate, u32 slot, u32 seed)
             : roll < 98 ? WEATHER_RAIN : WEATHER_RAIN_THUNDERSTORM;
     }
 }
-static u32 ForecastSlot(void)
+u32 LegendsWeather_GetSlot(void)
 {
     RtcCalcLocalTime();
     return (u32)(u16)gLocalTime.days * 48 + gLocalTime.hours * 2 + gLocalTime.minutes / 30;
+}
+const struct ClimateArea *LegendsWeather_GetAreas(u32 *count)
+{
+    *count = ARRAY_COUNT(sClimateAreas);
+    return sClimateAreas;
 }
 void LegendsWeather_Cancel(void) {sClimate.owned = FALSE;}
 u32 LegendsWeather_ResolveMap(u32 baseWeather)
@@ -63,9 +68,10 @@ u32 LegendsWeather_ResolveMap(u32 baseWeather)
         sClimate.map = map;
         sClimate.region = sClimateAreas[i].region;
         sClimate.climate = sClimateAreas[i].climate;
-        sClimate.slot = ForecastSlot();
+        sClimate.slot = LegendsWeather_GetSlot();
         sClimate.lastWeather = LegendsWeather_Forecast(sClimate.region, sClimate.climate,
             sClimate.slot, gSaveBlock1Ptr->dailySeed);
+        sClimate.lastWeather = LegendsNews_WeatherOverride(map, sClimate.lastWeather);
         sClimate.owned = TRUE;
         return sClimate.lastWeather;
     }
@@ -83,11 +89,12 @@ void LegendsWeather_Tick(void)
         sClimate.owned = FALSE;
         return;
     }
-    u32 slot = ForecastSlot();
+    u32 slot = LegendsWeather_GetSlot();
     if (slot == sClimate.slot) return;
     sClimate.slot = slot;
     u32 weather = LegendsWeather_Forecast(sClimate.region, sClimate.climate,
         slot, gSaveBlock1Ptr->dailySeed);
+    weather = LegendsNews_WeatherOverride(map, weather);
     if (weather == sClimate.lastWeather) return;
     // Use the normal native transition and rain counter, then restore ownership
     // which explicit SetWeather calls intentionally cancel.

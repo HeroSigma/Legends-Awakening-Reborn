@@ -3,8 +3,14 @@ EventScript_TV::
 	incrementgamestat GAME_STAT_WATCHED_TV
 	special ResetTVShowState
 	specialvar VAR_RESULT, CheckForPlayersHouseNews
-	goto_if_eq VAR_RESULT, PLAYERS_HOUSE_TV_MOVIE, EventScript_PlayersHouseMovie
 	goto_if_eq VAR_RESULT, PLAYERS_HOUSE_TV_LATI, EventScript_PlayersHouseLatiNewsFlash
+	goto_if_unset FLAG_SYS_POKEDEX_GET, LegendsNews_TVNormal
+	setspeaker SP_NAME_NONE
+	msgbox LegendsNews_Text_TuneIn, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, LegendsNews_TVBulletin
+LegendsNews_TVNormal:
+	specialvar VAR_RESULT, CheckForPlayersHouseNews
+	goto_if_eq VAR_RESULT, PLAYERS_HOUSE_TV_MOVIE, EventScript_PlayersHouseMovie
 	goto_if_unset FLAG_SYS_TV_START, EventScript_MomDadMightLikeThis1
 	goto_if_set FLAG_SYS_TV_WATCH, EventScript_MomDadMightLikeThis1
 	specialvar VAR_RESULT, IsGabbyAndTyShowOnTheAir
@@ -80,3 +86,15 @@ EventScript_DoInSearchOfTrainers::
 	goto_if_eq VAR_RESULT, 0, EventScript_DoInSearchOfTrainers
 	goto EventScript_TurnOffTV
 	end
+
+LegendsNews_TVBulletin:
+    special LegendsNews_WeatherReport
+    msgbox gStringVar4, MSGBOX_DEFAULT
+    special LegendsNews_OutbreakReport
+    msgbox gStringVar4, MSGBOX_DEFAULT
+    special TurnOffTVScreen
+    setspeaker SP_NAME_NONE
+    releaseall
+    end
+LegendsNews_Text_TuneIn:
+    .string "Tune in to the weather and\nmass outbreak bulletin?$"

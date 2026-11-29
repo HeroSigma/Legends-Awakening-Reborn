@@ -1,0 +1,95 @@
+"""Native TV bulletins, local outbreak weighting, DexNav priority and rift weather."""
+from pathlib import Path
+R=Path.cwd()
+source=(R/'tools/la_world/storage/test_regional_weather.py').read_text().split('checks=[]')[0]
+source=source.replace("names=[","names=['VAR_LA_RIFT_TRACKER','FLAG_SYS_POKEDEX_GET','FLAG_SYS_TV_HOME','DN_FLAG_SEARCHING','MON_DATA_SPECIES','MON_DATA_LEVEL','WILD_AREA_LAND','WILD_AREA_WATER',")
+source=source.replace('#include "global.h"','#include "global.h"'+chr(92)+'n#include "pokemon.h"'+chr(92)+'n#include "dexnav.h"'+chr(92)+'n#include "constants/vars.h"'+chr(92)+'n#include "constants/flags.h"'+chr(92)+'n#include "constants/wild_encounter.h"')
+source=source.replace('#include "global.h"','#include "global.h"'+chr(92)+'n#include "wild_encounter.h"')
+exec(compile(source,'weather_helpers','exec'))
+D=R/'docs/features/tv-weather-outbreaks';D.mkdir(parents=True,exist_ok=True)
+checks=[]
+def check(n,v):checks.append(dict(test=n,passed=bool(v)));assert v,n
+def until(p,limit=18000,press=False):
+ for i in range(limit):
+  if p():return
+  frames(1,1 if press and i%18==0 else 0)
+ shutil.copy2(shot('news_failure'),D/'failure.png')
+ raise AssertionError(('timeout',hex(rd(symbols['gMain']+4))))
+mg=json.loads((R/'data/maps/map_groups.json').read_text())
+def go_map(map,x=1,y=1):warp(map>>8,map&255,x,y)
+def named_map(name):
+ for group,gn in enumerate(mg['group_order']):
+  if name in mg[gn]:return (group<<8)|mg[gn].index(name)
+ raise AssertionError(name)
+A=0x03007400
+start(0)
+check('no_anomaly_before_tracker',invoke('LegendsNews_GetAnomaly',1,A,A+4)==0)
+invoke('VarSet',c['VAR_LA_RIFT_TRACKER'],2)
+check('tracker_enables_advisory',invoke('LegendsNews_GetAnomaly',1,A,A+4)==1)
+anomaly=rd(A,2);weather=rd(A+4,1)
+check('anomaly_is_snow_or_mist',weather in [c['WEATHER_SNOW'],c['WEATHER_FOG_HORIZONTAL']])
+go_map(anomaly)
+invoke('SetSavedWeatherFromCurrMapHeader');invoke('DoCurrentWeather');frames(600)
+check('reported_anomaly_occurs_on_actual_map',invoke('GetCurrentWeather')==weather)
+invoke('SetWeather',c['WEATHER_DROUGHT']);frames(400)
+for i in range(300):invoke('LegendsWeather_Tick')
+check('story_weather_still_overrides_anomaly',invoke('GetSavedWeather')==c['WEATHER_DROUGHT'])
+check('regional_outbreak_exists',invoke('LegendsNews_GetOutbreak',1,A)==1)
+map=rd(A,2);species=rd(A+2,2);lo=rd(A+4,1);hi=rd(A+5,1)
+check('outbreak_has_valid_levels',1<=lo<=hi<=100)
+snapshot=bytes(rd(A+i,1) for i in range(6))
+for i in range(10):invoke('LegendsNews_GetOutbreak',1,A)
+check('rechecking_does_not_reroll_outbreak',bytes(rd(A+i,1) for i in range(6))==snapshot)
+go_map(map)
+invoke('LegendsNews_GetOutbreak',1,A);species=rd(A+2,2)
+header=invoke('GetCurrentMapWildMonHeaderId')
+time=invoke('GetTimeOfDayForEncounters',header,c['WILD_AREA_LAND'])
+types=invoke('GetEffectiveWildEncounterTypes',header,time);info=rd(types)
+check('target_map_has_real_land_encounters',info!=0)
+hits=0;other=set()
+for i in range(500):
+ check_return=invoke('TryGenerateWildMon',info,c['WILD_AREA_LAND'],0)
+ assert check_return
+ s=invoke('GetMonData3',symbols['gParties']+600,c['MON_DATA_SPECIES'],0)
+ if s==species:hits+=1
+ else:other.add(s)
+check('outbreak_species_is_prominent',hits>=260)
+check('other_local_species_remain',len(other)>0)
+for area in ['WILD_AREA_WATER']:
+ check('water_encounters_not_replaced',all(invoke('LegendsNews_TryOutbreak',info,c[area],A+20)==0 for i in range(20)))
+wr(symbols['gDexNavSpecies'],species,2)
+check('DexNav_target_has_priority',all(invoke('LegendsNews_TryOutbreak',info,c['WILD_AREA_LAND'],A+20)==0 for i in range(30)))
+wr(symbols['gDexNavSpecies'],0,2);invoke('FlagSet',c['DN_FLAG_SEARCHING'])
+check('active_DexNav_search_has_priority',all(invoke('LegendsNews_TryOutbreak',info,c['WILD_AREA_LAND'],A+20)==0 for i in range(30)))
+invoke('FlagClear',c['DN_FLAG_SEARCHING'])
+go_map(named_map('LittlerootTown_ProfessorBirchsLab'),6,5)
+check('unrelated_indoor_map_has_no_outbreak_weight',invoke('LegendsNews_TryOutbreak',info,c['WILD_AREA_LAND'],A+20)==0)
+# Weather report fallback names must also work for vanilla maps with no override.
+invoke('LegendsNews_WeatherReport')
+check('weather_report_text_is_populated',rd(symbols['gStringVar4'],1)!=255)
+invoke('LegendsNews_OutbreakReport')
+check('outbreak_report_text_is_populated',rd(symbols['gStringVar4'],1)!=255)
+# Real TV path, including the normal-program opt-out.
+go_map(named_map('OldaleTown_PokemonCenter_1F'),3,6)
+invoke('FlagSet',c['FLAG_SYS_POKEDEX_GET'])
+invoke('ScriptContext_SetupScript',symbols['EventScript_TV'])
+until(lambda:active('Task_HandleYesNoInput') is not None);frames(30)
+shutil.copy2(shot('news_tv_choice'),D/'tv_choice.png')
+tap(1)
+until(lambda:rd(symbols['sGlobalScriptContextStatus'],1)==2,press=True);frames(60)
+check('TV_bulletin_returns_control',invoke('ArePlayerFieldControlsLocked')==0)
+# First home-TV movie remains available on No; news is accessible on Yes.
+go_map(named_map('LittlerootTown_BrendansHouse_1F'),5,6)
+invoke('FlagSet',c['FLAG_SYS_TV_HOME'])
+invoke('ScriptContext_SetupScript',symbols['EventScript_TV'])
+until(lambda:active('Task_HandleYesNoInput') is not None);frames(30);tap(128);tap(1)
+until(lambda:rd(symbols['sGlobalScriptContextStatus'],1)==2,press=True)
+check('home_TV_regular_program_still_returns',invoke('ArePlayerFieldControlsLocked')==0)
+invoke('ScriptContext_SetupScript',symbols['EventScript_TV'])
+until(lambda:active('Task_HandleYesNoInput') is not None);frames(30);tap(1)
+until(lambda:rd(symbols['sGlobalScriptContextStatus'],1)==2,press=True)
+check('home_TV_can_also_show_bulletin',invoke('ArePlayerFieldControlsLocked')==0)
+check('watching_news_preserves_home_program',invoke('FlagGet',c['FLAG_SYS_TV_HOME'])==1)
+lib.shutdown()
+(D/'validation.json').write_text(json.dumps(dict(checks=checks,outbreak_sample_hits=hits,outbreak_samples=500,user_save_loaded=False,rom_sha256=hashlib.sha256((R/'pokeemerald.gba').read_bytes()).hexdigest()),indent=2)+'\n')
+print('PASS',len(checks),'TV/weather/outbreak checks; outbreak',hits,'/500',flush=True)

@@ -172,3 +172,7 @@ Ordinary wild encounters and the dedicated DexNav battle script can enable SOS a
 ## Regional weather forecasts
 
 Use the reviewed climate policy in src/data/legends_weather.h and docs/features/regional-weather/areas.json. Never assign arbitrary weather to every outdoor or donor map. Forecasts share a regional half-hour clock front and must preserve indoor, special-area and script-controlled conditions. Explicit SetWeather/SetSavedWeather relinquishes forecast ownership; locked scenes/fades defer live updates. Keep desert coordinate-weather zones intact. Do not add save fields, seasons or movement penalties implicitly.
+
+## TV weather and outbreaks
+
+The standard TV script offers regional weather/outbreak bulletins after the Pokedex, preserving normal programs and Lati emergency priority. Tracker-gated rift advisories intentionally allow unusual snow/mist on one reviewed ordinary map per region per hour; TV and field weather must use the same selection. Scripted weather always wins. Outbreaks rotate every six hours and prefer one species from a map's effective local land table at 60 percent. Do not inject foreign species, raise object counts, replace DexNav targets, or retain pointers to remote progression-cache views across wild generation. No persistent save state is added. See docs/features/tv-weather-outbreaks/README.md.

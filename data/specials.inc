@@ -688,3 +688,6 @@ gSpecials::
 	def_special BattleSetup_StartDexNavBattle
 
 	def_special BufferOtherHoennRivalName
+
+	def_special LegendsNews_WeatherReport
+	def_special LegendsNews_OutbreakReport

@@ -1,0 +1,100 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "no_anomaly_before_tracker",
+      "passed": true
+    },
+    {
+      "test": "tracker_enables_advisory",
+      "passed": true
+    },
+    {
+      "test": "anomaly_is_snow_or_mist",
+      "passed": true
+    },
+    {
+      "test": "reported_anomaly_occurs_on_actual_map",
+      "passed": true
+    },
+    {
+      "test": "story_weather_still_overrides_anomaly",
+      "passed": true
+    },
+    {
+      "test": "regional_outbreak_exists",
+      "passed": true
+    },
+    {
+      "test": "outbreak_has_valid_levels",
+      "passed": true
+    },
+    {
+      "test": "rechecking_does_not_reroll_outbreak",
+      "passed": true
+    },
+    {
+      "test": "target_map_has_real_land_encounters",
+      "passed": true
+    },
+    {
+      "test": "outbreak_species_is_prominent",
+      "passed": true
+    },
+    {
+      "test": "other_local_species_remain",
+      "passed": true
+    },
+    {
+      "test": "water_encounters_not_replaced",
+      "passed": true
+    },
+    {
+      "test": "DexNav_target_has_priority",
+      "passed": true
+    },
+    {
+      "test": "active_DexNav_search_has_priority",
+      "passed": true
+    },
+    {
+      "test": "unrelated_indoor_map_has_no_outbreak_weight",
+      "passed": true
+    },
+    {
+      "test": "weather_report_text_is_populated",
+      "passed": true
+    },
+    {
+      "test": "outbreak_report_text_is_populated",
+      "passed": true
+    },
+    {
+      "test": "TV_bulletin_returns_control",
+      "passed": true
+    },
+    {
+      "test": "home_TV_regular_program_still_returns",
+      "passed": true
+    },
+    {
+      "test": "home_TV_can_also_show_bulletin",
+      "passed": true
+    },
+    {
+      "test": "watching_news_preserves_home_program",
+      "passed": true
+    }
+  ],
+  "outbreak_sample_hits": 311,
+  "outbreak_samples": 500,
+  "user_save_loaded": false,
+  "rom_sha256": "efc54a034d978a2d01a8aa0bbc18c6fa4f118a6b1511d27c9ac77773b5b581c6"
+}
