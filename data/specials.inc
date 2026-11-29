@@ -686,3 +686,5 @@ gSpecials::
 	def_special LegendsSOS_CheckMeadow
 
 	def_special BattleSetup_StartDexNavBattle
+
+	def_special BufferOtherHoennRivalName

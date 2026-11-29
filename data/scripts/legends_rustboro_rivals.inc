@@ -106,6 +106,7 @@ LegendsRustboro_SilverBattle:
     setspeaker SP_NAME_PLAYER
     msgbox LegendsRustboroRivals_Text_Report, MSGBOX_DEFAULT
     setspeaker SP_NAME_MAY
+    special BufferOtherHoennRivalName
     msgbox LegendsRustboroRivals_Text_Briney, MSGBOX_DEFAULT
     setspeaker SP_NAME_PLAYER
     msgbox LegendsRustboroRivals_Text_Farewell, MSGBOX_DEFAULT
@@ -194,6 +195,6 @@ LegendsRustboroRivals_Text_After:
 LegendsRustboroRivals_Text_Report:
     .string "Another traveler from a rift…\nI'll tell the Professor about him.$"
 LegendsRustboroRivals_Text_Briney:
-    .string "I'll let Dad know too.\pI passed Mr. Briney in the woods.\nHe was heading home to his cottage.\pIf you need to get across the sea,\nhe's the person to ask.$"
+    .string "I'll let {STR_VAR_1} know too.\pI passed Mr. Briney in the woods.\nHe was heading home to his cottage.\pIf you need to get across the sea,\nhe's the person to ask.$"
 LegendsRustboroRivals_Text_Farewell:
     .string "Then that's my next stop.\nTake care, May.$"

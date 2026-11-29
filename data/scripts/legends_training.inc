@@ -143,7 +143,7 @@ ProgressionUnlocks_Stone::
     msgbox ProgressionUnlocks_Text_Stone, MSGBOX_DEFAULT
     return
 ProgressionUnlocks_Text_Stone:
-    .string "TRAINING UNLOCKED!\nThe Pok?mon Center scientist now\poffers level and friendship training.\nHe also teaches Egg Moves.\pNew Store stock: EV supplies,\nMacho Brace and small EXP Candy.$"
+    .string "TRAINING UNLOCKED!\nThe Pokémon Center scientist now\poffers level and friendship training.\nHe also teaches Egg Moves.\pNew Store stock: EV supplies,\nMacho Brace and small EXP Candy.$"
 
 ProgressionUnlocks_Knuckle::
     setspeaker SP_NAME_NONE

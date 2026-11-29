@@ -144,6 +144,6 @@ LegendsPlates_Text_MeadowReceived:
 LegendsPlates_Text_MeadowAnswer:
     .string "That wasn't just a feeling...\nFor a moment, I understood it.\pOne pattern is awake.\nThere are still sixteen more.$"
 LegendsPlates_Text_MeadowTwo:
-    .string "Bring at least two battle-ready\nPok?mon before challenging it.$"
+    .string "Bring at least two battle-ready\nPokémon before challenging it.$"
 LegendsPlates_Text_MeadowRoom:
     .string "Make room for the Meadow Plate.\nThe guardian will wait here.$"

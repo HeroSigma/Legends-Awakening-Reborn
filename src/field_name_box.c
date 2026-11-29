@@ -411,3 +411,10 @@ void ApplySpeakerDialogueColor(void)
     gStringVar4[1] = EXT_CTRL_CODE_COLOR;
     gStringVar4[2] = color;
 }
+
+// Name the other Birch child, using the actual speaker rather than player gender.
+void BufferOtherHoennRivalName(void)
+{
+    StringCopy(gStringVar1, gSpeakerName == gSpeakerNamesTable[SP_NAME_BRENDAN]
+        ? COMPOUND_STRING("May") : COMPOUND_STRING("Brendan"));
+}

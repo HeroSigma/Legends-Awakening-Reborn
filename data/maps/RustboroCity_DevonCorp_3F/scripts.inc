@@ -268,7 +268,7 @@ RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter:
 RustboroCity_DevonCorp_3F_Text_PlayerCharmQuestion:
     .string "A charm? Was it part of the stone?$"
 RustboroCity_DevonCorp_3F_Text_ExplainShinyCharm:
-    .string "It was lying beside it. We still\ndon't understand the connection.\pThe researchers carrying it kept\nspotting unusually colored Pok?mon.\pPerhaps you'll have better luck\nstudying it out in the field!$"
+    .string "It was lying beside it. We still\ndon't understand the connection.\pThe researchers carrying it kept\nspotting unusually colored Pokémon.\pPerhaps you'll have better luck\nstudying it out in the field!$"
 RustboroCity_DevonCorp_3F_Text_PlayerCharmPromise:
     .string "I'll keep it with me. If it leads\nto anything, I'll let you know.$"
 RustboroCity_DevonCorp_3F_Text_StoneCharmReply:

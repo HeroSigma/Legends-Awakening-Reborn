@@ -13221,7 +13221,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("TM64"),
         .price = 10000,
-        .description = COMPOUND_STRING("A massive explosion.\nThe user faints and\nhits nearby Pok?mon."),
+        .description = COMPOUND_STRING("A massive explosion.\nThe user faints and\nhits nearby Pokémon."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13496,7 +13496,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("TM89"),
         .price = 12000,
-        .description = COMPOUND_STRING("Creates a space\nwhere slower Pok?mon\nmove first for 5 turns."),
+        .description = COMPOUND_STRING("Creates a space\nwhere slower Pokémon\nmove first for 5 turns."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13518,7 +13518,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("TM91"),
         .price = 8000,
-        .description = COMPOUND_STRING("A dazzling light\nthat damages\nopposing Pok?mon."),
+        .description = COMPOUND_STRING("A dazzling light\nthat damages\nopposing Pokémon."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
