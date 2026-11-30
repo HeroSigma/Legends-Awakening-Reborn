@@ -226,35 +226,34 @@ void LegendsRaid_UpdateHud(void)
     if (sHud == WINDOW_NONE || GetWindowAttribute(sHud, WINDOW_TILE_DATA) == 0
         || GetWindowAttribute(sHud, WINDOW_BASE_BLOCK) != 0x3e0)
     {
-        const struct WindowTemplate w = {.bg=0,.tilemapLeft=1,.tilemapTop=6,.width=12,.height=2,.paletteNum=0,.baseBlock=0x3e0};
+        // A compact segmented bar immediately below the boss HP display.
+        // Use BG tiles so the indicator consumes no scarce object slots.
+        const struct WindowTemplate w = {.bg=0,.tilemapLeft=5,.tilemapTop=5,.width=8,.height=1,.paletteNum=5,.baseBlock=0x3e0};
         sHud = AddWindow(&w);
         sHudValue = 0xFFFF;
     }
     if (sHud == WINDOW_NONE) return;
-    // Battle command/move menus scroll BG0 to alternate tilemap pages.
-    // Keep the boss HUD in the same screen position on every page.
-    u32 top = ((GetGpuReg(REG_OFFSET_BG0VOFS) / 8) + 6) & 63;
+    u32 top = ((GetGpuReg(REG_OFFSET_BG0VOFS) / 8) + 5) & 63;
     if (GetWindowAttribute(sHud, WINDOW_TILEMAP_TOP) != top)
     {
         ClearWindowTilemap(sHud);
         SetWindowAttribute(sHud, WINDOW_TILEMAP_TOP, top);
     }
-    u16 value = sShields | (sPhases << 4);
-    if (value == sHudValue)
+    u16 value = sShields;
+    if (value != sHudValue)
     {
-        PutWindowTilemap(sHud);
-        CopyWindowToVram(sHud, COPYWIN_MAP);
-        return;
+        sHudValue = value;
+        FillWindowPixelBuffer(sHud, PIXEL_FILL(0));
+        // Red shield segments with a dark frame; broken segments are empty.
+        for (u32 i = 0; i < 3; i++)
+        {
+            FillWindowPixelRect(sHud, PIXEL_FILL(12), i * 21, 0, 20, 6);
+            FillWindowPixelRect(sHud, PIXEL_FILL(i < sShields ? 1 : 15), i * 21 + 1, 1, 18, 4);
+        }
+        CopyWindowToVram(sHud, COPYWIN_GFX);
     }
-    sHudValue = value;
-    FillWindowPixelBuffer(sHud, PIXEL_FILL(0));
-    const u8 colors[] = {0, 1, 2};
-    AddTextPrinterParameterized3(sHud, FONT_SMALL, 0, 0, colors, TEXT_SKIP_DRAW,
-        sShields ? COMPOUND_STRING("BARRIER") : COMPOUND_STRING("RAID BOSS"));
-    for (u32 i=0; i<sShields; i++)
-        FillWindowPixelRect(sHud, PIXEL_FILL(1), i*10, 11, 7, 4);
     PutWindowTilemap(sHud);
-    CopyWindowToVram(sHud, COPYWIN_FULL);
+    CopyWindowToVram(sHud, COPYWIN_MAP);
 }
 
 void LegendsRaid_AfterChip(void)

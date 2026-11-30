@@ -16,7 +16,7 @@ Drednaw raises three segments at two-thirds and one-third HP. Incoming damage st
 
 Shielded status moves and secondary effects targeting the boss are blocked, including the final breaking hit. Self effects remain usable. A broken shield lowers Defense and Special Defense two stages and deals separate ten-percent maximum-HP chip damage, stopping at the next unused threshold. A raised barrier cleanses the boss's nonvolatile status and negative stat changes, resets allied stat stages, and suppresses breakable allied abilities for that turn (preserving unsuppressable abilities and Ability Shield).
 
-The small background HUD uses no object sprites; barrier messages and segment pips identify the current state.
+The shield indicator is a text-free, three-segment bar directly beneath the boss HP display. Filled red segments disappear as shields break; empty segments use gray. It uses the battle text palette and background tiles, consumes no object sprites, and follows the scrolling command/move pages. The initial raid introduction identifies the boss instead of calling it an ordinary wild encounter. Native messages still explain shield raising/breaking and shock waves.
 
 ## Validation
 
@@ -27,3 +27,7 @@ Tests: tools/la_world/storage/test_raid_dynamax.py (player / red), test_raid_bar
 ## Remaining raid work
 
 This is not the complete PR #2869 feature list. Partner/rank selection UI, extra boss actions, complete rank tuning, post-victory capture, loot, faint/turn limits and cheering remain future work. The practice battle intentionally gives no capture, EXP or loot. Do not enable the unfinished BATTLE_TYPE_RAID capture path merely to identify this trial.
+
+## Shield display follow-up
+
+Replaced the floating RAID BOSS/BARRIER labels after user feedback. The old labels used dialogue palette indices that made the letters look broken. The segmented bar is visually checked in both phases and tested against its actual tile pixels at different remaining counts. A complete combat test also confirms that Pikachu fainting while Slowbro survives does not prematurely end the raid. Completed Plate text from main is included in this test build; raid work remains off main.
