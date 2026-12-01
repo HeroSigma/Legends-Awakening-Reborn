@@ -1,0 +1,726 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "Meadow hidden before research",
+      "passed": true
+    },
+    {
+      "test": "research accepted",
+      "passed": true
+    },
+    {
+      "test": "research alone keeps first lead gated by Birch",
+      "passed": true
+    },
+    {
+      "test": "first lead reveals Meadow",
+      "passed": true
+    },
+    {
+      "test": "decline leaves guardian and active receipt",
+      "passed": true
+    },
+    {
+      "test": "two ready Pokemon required in actual field interaction",
+      "passed": true
+    },
+    {
+      "test": "native escape works",
+      "passed": true
+    },
+    {
+      "test": "escape preserves retryable guardian",
+      "passed": true
+    },
+    {
+      "test": "Meadow actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Meadow site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Meadow actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Meadow capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Meadow reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Meadow actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Meadow count advances",
+      "passed": true
+    },
+    {
+      "test": "Meadow reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Meadow stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Fist actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Fist site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Fist actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Fist capture blocked",
+      "passed": true
+    },
+    {
+      "test": "full Bag leaves Fist reward pending and guardian present",
+      "passed": true
+    },
+    {
+      "test": "pending reward retry starts no new SOS battle",
+      "passed": true
+    },
+    {
+      "test": "Fist reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Fist actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Fist count advances",
+      "passed": true
+    },
+    {
+      "test": "Fist reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Fist stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Flame actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Flame site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Flame actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Flame capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Flame reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Flame actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Flame count advances",
+      "passed": true
+    },
+    {
+      "test": "Flame reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Flame stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Zap actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Zap site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Zap actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Zap capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Zap reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Zap actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Zap count advances",
+      "passed": true
+    },
+    {
+      "test": "Zap reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Zap stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Toxic actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Toxic site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Toxic actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Toxic capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Toxic reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Toxic actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Toxic count advances",
+      "passed": true
+    },
+    {
+      "test": "Toxic reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Toxic stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Earth actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Earth site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Earth actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Earth capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Earth reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Earth actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Earth count advances",
+      "passed": true
+    },
+    {
+      "test": "Earth reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Earth stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Splash actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Splash site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Splash actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Splash capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Splash reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Splash actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Splash count advances",
+      "passed": true
+    },
+    {
+      "test": "Splash reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Splash stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Sky actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Sky site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Sky actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Sky capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Sky reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Sky actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Sky count advances",
+      "passed": true
+    },
+    {
+      "test": "Sky reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Sky stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Stone actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Stone site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Stone actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Stone capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Stone reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Stone actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Stone count advances",
+      "passed": true
+    },
+    {
+      "test": "Stone reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Stone stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Spooky actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Spooky site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Spooky actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Spooky capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Spooky reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Spooky actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Spooky count advances",
+      "passed": true
+    },
+    {
+      "test": "Spooky reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Spooky stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Dread actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Dread site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Dread actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Dread capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Dread reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Dread actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Dread count advances",
+      "passed": true
+    },
+    {
+      "test": "Dread reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Dread stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Icicle actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Icicle site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Icicle actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Icicle capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Icicle reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Icicle actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Icicle count advances",
+      "passed": true
+    },
+    {
+      "test": "Icicle reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Icicle stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Pixie actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Pixie site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Pixie actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Pixie capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Pixie reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Pixie actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Pixie count advances",
+      "passed": true
+    },
+    {
+      "test": "Pixie reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Pixie stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Sinnoh guardian hidden before League",
+      "passed": true
+    },
+    {
+      "test": "Insect actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Insect site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Insect actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Insect capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Insect reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Insect actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Insect count advances",
+      "passed": true
+    },
+    {
+      "test": "Insect reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Insect stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Iron actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Iron site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Iron actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Iron capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Iron reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Iron actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Iron count advances",
+      "passed": true
+    },
+    {
+      "test": "Iron reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Iron stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Mind actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Mind site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Mind actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Mind capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Mind reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Mind actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Mind count advances",
+      "passed": true
+    },
+    {
+      "test": "Mind reveals next lead",
+      "passed": true
+    },
+    {
+      "test": "Mind stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "Draco actor visible for its lead",
+      "passed": true
+    },
+    {
+      "test": "Draco site and southern approach walkable",
+      "passed": true
+    },
+    {
+      "test": "Draco actual battle species",
+      "passed": true
+    },
+    {
+      "test": "Draco capture blocked",
+      "passed": true
+    },
+    {
+      "test": "Draco reward delivered exactly once",
+      "passed": true
+    },
+    {
+      "test": "Draco actor removed after collection",
+      "passed": true
+    },
+    {
+      "test": "Draco count advances",
+      "passed": true
+    },
+    {
+      "test": "all receipts request Birch awakening",
+      "passed": true
+    },
+    {
+      "test": "Draco stays hidden after return",
+      "passed": true
+    },
+    {
+      "test": "all seventeen guardian receipts completed",
+      "passed": true
+    },
+    {
+      "test": "Birch replaces Blank with Legend Plate",
+      "passed": true
+    },
+    {
+      "test": "awakening does not skip Arceus audience",
+      "passed": true
+    },
+    {
+      "test": "audience enabled after awakening",
+      "passed": true
+    },
+    {
+      "test": "Arceus appears on the dais",
+      "passed": true
+    },
+    {
+      "test": "Arceus is a conversation, not a battle",
+      "passed": true
+    },
+    {
+      "test": "audience recorded separately",
+      "passed": true
+    },
+    {
+      "test": "Arceus disappears",
+      "passed": true
+    },
+    {
+      "test": "Plate chapter complete after audience",
+      "passed": true
+    },
+    {
+      "test": "control restored after final scene",
+      "passed": true
+    },
+    {
+      "test": "audience does not replay on return",
+      "passed": true
+    },
+    {
+      "test": "native save succeeds",
+      "passed": true
+    },
+    {
+      "test": "native reload restores completed audience",
+      "passed": true
+    },
+    {
+      "test": "native reload preserves seventeen receipts",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "346bbb80d3c007069eff2f8425ebf4f99ad128c25a1138da13c097d0864280ef"
+}

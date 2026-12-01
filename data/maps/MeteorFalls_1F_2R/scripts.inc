@@ -1,4 +1,5 @@
 MeteorFalls_1F_2R_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, LegendsPlates_Load_MeteorFalls_1F_2R
 	.byte 0
 
 MeteorFalls_1F_2R_EventScript_Nicolas::
@@ -193,3 +194,7 @@ MeteorFalls_1F_2R_EventScript_HyperConstruction_Registered1::
 MeteorFalls_1F_2R_Text_HyperConstruction_Registered1:
 	.string "This area is under construction.\p"
 	.string "Please check back later!$"
+
+LegendsPlates_Load_MeteorFalls_1F_2R:
+	special LegendsPlates_PrepareMap
+	end

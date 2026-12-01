@@ -2477,6 +2477,10 @@
 #endif // TESTING
 
 
+
+// Plate chapter epilogue; independent from the Legend Plate upgrade receipt.
+#define FLAG_LA_MET_ARCEUS FLAG_UNUSED_0x91B
+
 #endif // GUARD_CONSTANTS_FLAGS_H
 
 /* HNS_REGION_GENERATED: visual assets only. */

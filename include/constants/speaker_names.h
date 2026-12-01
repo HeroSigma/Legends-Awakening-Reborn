@@ -126,6 +126,7 @@ enum SpeakerNames {
     SP_NAME_COZMO,
     SP_NAME_PAST_GIOVANNI,
     SP_NAME_FLANNERY,
+    SP_NAME_ARCEUS,
     SP_NAME_COUNT
 };
 

@@ -45,7 +45,7 @@
       "passed": true
     },
     {
-      "test": "awakening_not_replayed",
+      "test": "awakening_not_replayed_final_lead_available",
       "passed": true
     },
     {
@@ -82,5 +82,5 @@
     }
   ],
   "user_save_loaded": false,
-  "rom_sha256": "ce7eac6261f09c546ee6f261a2a83cebd13793a325c67da5912cc2d93c5d73b3"
+  "rom_sha256": "346bbb80d3c007069eff2f8425ebf4f99ad128c25a1138da13c097d0864280ef"
 }

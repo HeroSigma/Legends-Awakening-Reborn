@@ -36,7 +36,7 @@ for i in range(17):
 check('actual_Birch_awakening_has_no_second_offer',not run_script('LittlerootTown_ProfessorBirchsLab_EventScript_Birch'))
 check('scene_upgrades_in_place',qty('ITEM_BLANK_PLATE')==0 and qty('ITEM_LEGEND_PLATE')==1)
 check('scene_marks_awakened',invoke('FlagGet',c['FLAG_LA_LEGEND_PLATE_AWAKENED'])==1)
-invoke('LegendsPlates_PrepareBirch');check('awakening_not_replayed',rd(symbols['gSpecialVar_Result'],2)==0)
+invoke('LegendsPlates_PrepareBirch');check('awakening_not_replayed_final_lead_available',rd(symbols['gSpecialVar_Result'],2)==4)
 check('control_restored',invoke('ArePlayerFieldControlsLocked')==0)
 # Existing Blank Plate saves receive the new lead without a second grant.
 start(0);invoke('VarSet',c['VAR_LA_RIFT_TRACKER'],2);invoke('VarSet',c['VAR_LA_OAK_STARTER'],10)

@@ -1,6 +1,7 @@
 Route119_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, Route119_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, Route119_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, LegendsPlates_Load_Route119
 	.byte 0
 
 Route119_OnResume:
@@ -619,3 +620,7 @@ Route119_EventScript_HyperConstruction_Canary7_1::
 Route119_EventScript_HyperConstruction_Canary7_1_Text:
 	.string "This area is under construction.\p"
 	.string "Please check back later!$"
+
+LegendsPlates_Load_Route119:
+	special LegendsPlates_PrepareMap
+	end

@@ -1,5 +1,6 @@
 FieryPath_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, FieryPath_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, LegendsPlates_Load_FieryPath
 	.byte 0
 
 FieryPath_OnTransition:
@@ -12,3 +13,7 @@ FieryPath_EventScript_MoveScottToFallarbor::
 	clearflag FLAG_HIDE_FALLARBOR_TOWN_BATTLE_TENT_SCOTT
 	return
 
+
+LegendsPlates_Load_FieryPath:
+	special LegendsPlates_PrepareMap
+	end

@@ -24,7 +24,10 @@ def show_relic(item,label):
  for i in range(index):tap(128)
  frames(20);shutil.copy2(shot(label+'_icon'),D/(label+'_icon.png'))
  tap(1);frames(20);tap(1);frames(400);shutil.copy2(shot(label+'_progress'),D/(label+'_progress.png'))
- for i in range(4):tap(2);frames(60)
+ for i in range(40):
+  if active('Task_BagMenu_HandleInput') is not None:break
+  tap(1);frames(60)
+ for i in range(3):tap(2);frames(60)
  check(label+'_Bag_returns_cleanly',rd(symbols['gMain']+4)==symbols['CB2_Overworld']|1)
 
 mg=json.loads((R/'data/maps/map_groups.json').read_text())
@@ -74,7 +77,7 @@ for mode in [0,1]:
  if mode==0:show_relic('ITEM_LEGEND_PLATE','legend')
  check(f'{mode}_save',invoke('TrySavingData',0)==1)
  check(f'{mode}_reload',invoke('LoadGameSave',0)==1)
- check(f'{mode}_persistent_research',invoke('LegendsPlates_CountCompleted')==17 and qty('ITEM_LEGEND_PLATE')==1 and qty('ITEM_BLANK_PLATE')==0 and invoke('LegendsQuest_State',c['LA_QUEST_PLATES'])==3)
+ check(f'{mode}_persistent_research',invoke('LegendsPlates_CountCompleted')==17 and qty('ITEM_LEGEND_PLATE')==1 and qty('ITEM_BLANK_PLATE')==0 and invoke('LegendsQuest_State',c['LA_QUEST_PLATES'])==1)
  invoke('LegendsQuests_Open');tid=wait('Task_Quests');frames(20)
  for i in range(64):
   if rd(symbols['gTasks']+tid*40+8+2,2)==c['LA_QUEST_PLATES']:break

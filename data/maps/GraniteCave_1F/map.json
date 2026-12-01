@@ -39,6 +39,20 @@
       "trainer_sight_or_berry_tree_id": "ITEM_ESCAPE_ROPE",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_GRANITE_CAVE_1F_ESCAPE_ROPE"
+    },
+    {
+      "local_id": "LOCALID_PLATE_GUARDIAN_STONE",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(AGGRON)",
+      "x": 31,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "LegendsPlates_Guardian",
+      "flag": "FLAG_TEMP_13"
     }
   ],
   "warp_events": [

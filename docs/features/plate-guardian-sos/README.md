@@ -6,7 +6,7 @@ Challenge Breloom at level 30 with two battle-ready Pok?mon. This implementation
 
 The battle return records victory before the field script delivers the Meadow Plate and collects its resonance. Inventory delivery failure leaves the reward pending. A prior owned Meadow Plate does not grant victory and is not duplicated. Once collected, Breloom disappears and stays hidden on subsequent visits.
 
-The remaining sixteen guardian species/ally pairs are defined for future scripts, but their locations and activation scenes are not placed. They remain locked. The Legend Plate's adaptive Judgment behavior remains future work.
+All seventeen guardians are now placed and linked through the [Plate guardian chain](../plate-guardian-chain/README.md), including the postgame Sinnoh sites and Arceus audience. This document records the original Meadow/SOS foundation. The Legend Plate's adaptive Judgment behavior remains future work.
 
 ## Implementation and state
 

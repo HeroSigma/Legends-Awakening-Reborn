@@ -701,3 +701,8 @@ gSpecials::
 
     def_special LegendsPlates_ReadEngraving
     def_special LegendsPlates_SenseNext
+
+    def_special LegendsPlates_PrepareMap
+    def_special LegendsPlates_CheckGuardian
+    def_special LegendsPlates_CheckAudience
+    def_special LegendsPlates_FinishAudience

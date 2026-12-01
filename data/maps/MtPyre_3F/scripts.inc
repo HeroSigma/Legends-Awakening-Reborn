@@ -1,4 +1,5 @@
 MtPyre_3F_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, LegendsPlates_Load_MtPyre_3F
 	.byte 0
 
 MtPyre_3F_EventScript_William::
@@ -97,3 +98,7 @@ MtPyre_3F_Text_GabriellePostRematch:
 	.string "They are all to be equally cherished.\n"
 	.string "I see that you've remembered that.$"
 
+
+LegendsPlates_Load_MtPyre_3F:
+	special LegendsPlates_PrepareMap
+	end

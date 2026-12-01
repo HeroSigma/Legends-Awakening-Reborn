@@ -1,0 +1,1492 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "owned Plates do not supply guardian receipts",
+      "passed": true
+    },
+    {
+      "test": "owned Legend Plate cannot start audience",
+      "passed": true
+    },
+    {
+      "test": "pending Meadow does not advance to Fist",
+      "passed": true
+    },
+    {
+      "test": "simulated old Meadow save has no new lead",
+      "passed": true
+    },
+    {
+      "test": "old Meadow receipt catches up to Fist",
+      "passed": true
+    },
+    {
+      "test": "catch-up does not duplicate Meadow",
+      "passed": true
+    },
+    {
+      "test": "old awakened save receives new audience trigger",
+      "passed": true
+    },
+    {
+      "test": "old awakened save awaits audience",
+      "passed": true
+    },
+    {
+      "test": "cannot finish audience from another map",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Offer 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Offer 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Offer 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Offer 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Stirring 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Stirring 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Stirring 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Stirring 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Listen 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Listen 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Listen 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Listen 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Received 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Received 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Received 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Promise 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Promise 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Research 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Research 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Research 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Research 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Later 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Later 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Full 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Full 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Return 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Return 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Return 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Return 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Whole 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Whole 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Awakened 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Awakened 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Answer 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Answer 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Answer 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Answer 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Bond 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Bond 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Bond 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Bond 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowPulse 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowPulse 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowPulse 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowPulse 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowLead 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowLead 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowLead 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowLead 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowFound 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowFound 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowFound 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowFound 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowChallenge 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowChallenge 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowCalm 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowCalm 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowReceived 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowReceived 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowAnswer 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowAnswer 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowAnswer 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowAnswer 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowTwo 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowTwo 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowRoom 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeadowRoom 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_GuardianFound 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_GuardianFound 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_GuardianFound 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_GuardianFound 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_GuardianReceived 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_GuardianReceived 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_GuardianReceived 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_GuardianAnswer 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_GuardianAnswer 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_FinalAdvice 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_FinalAdvice 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_FinalAdvice 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_FinalAdvice 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_LastPulse 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_LastPulse 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Voice 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Voice 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_ArceusGreeting 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_ArceusGreeting 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_PlayerRecognition 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_PlayerRecognition 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Connection 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Connection 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Connection 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_Connection 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_PlayerQuestion 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_PlayerQuestion 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_PlayerQuestion 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_ArceusAnswer 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_ArceusAnswer 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_MeetAgain 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_AfterArceus 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_AfterArceus 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits LegendsPlates_Text_AfterArceus 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Meadow clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Meadow clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Meadow clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Fist clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Fist clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Fist clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Flame clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Flame clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Flame clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Zap clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Zap clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Zap clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Toxic clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Toxic clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Toxic clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Earth clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Earth clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Earth clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Splash clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Splash clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Splash clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Sky clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Sky clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Sky clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Stone clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Stone clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Stone clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Spooky clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Spooky clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Spooky clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Dread clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Dread clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Dread clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Icicle clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Icicle clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Icicle clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Pixie clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Pixie clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Pixie clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Insect clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Insect clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Insect clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Insect clue 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Insect clue 4",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Iron clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Iron clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Iron clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Iron clue 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Iron clue 4",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Mind clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Mind clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Mind clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Mind clue 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Mind clue 4",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Draco clue 0",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Draco clue 1",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Draco clue 2",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Draco clue 3",
+      "passed": true
+    },
+    {
+      "test": "dialogue fits Draco clue 4",
+      "passed": true
+    }
+  ],
+  "widths": [
+    {
+      "label": "LegendsPlates_Text_Offer",
+      "row": 0,
+      "width": 173
+    },
+    {
+      "label": "LegendsPlates_Text_Offer",
+      "row": 1,
+      "width": 183
+    },
+    {
+      "label": "LegendsPlates_Text_Offer",
+      "row": 2,
+      "width": 171
+    },
+    {
+      "label": "LegendsPlates_Text_Offer",
+      "row": 3,
+      "width": 187
+    },
+    {
+      "label": "LegendsPlates_Text_Stirring",
+      "row": 0,
+      "width": 174
+    },
+    {
+      "label": "LegendsPlates_Text_Stirring",
+      "row": 1,
+      "width": 95
+    },
+    {
+      "label": "LegendsPlates_Text_Stirring",
+      "row": 2,
+      "width": 170
+    },
+    {
+      "label": "LegendsPlates_Text_Stirring",
+      "row": 3,
+      "width": 158
+    },
+    {
+      "label": "LegendsPlates_Text_Listen",
+      "row": 0,
+      "width": 184
+    },
+    {
+      "label": "LegendsPlates_Text_Listen",
+      "row": 1,
+      "width": 168
+    },
+    {
+      "label": "LegendsPlates_Text_Listen",
+      "row": 2,
+      "width": 172
+    },
+    {
+      "label": "LegendsPlates_Text_Listen",
+      "row": 3,
+      "width": 164
+    },
+    {
+      "label": "LegendsPlates_Text_Received",
+      "row": 0,
+      "width": 177
+    },
+    {
+      "label": "LegendsPlates_Text_Received",
+      "row": 1,
+      "width": 138
+    },
+    {
+      "label": "LegendsPlates_Text_Received",
+      "row": 2,
+      "width": 88
+    },
+    {
+      "label": "LegendsPlates_Text_Promise",
+      "row": 0,
+      "width": 149
+    },
+    {
+      "label": "LegendsPlates_Text_Promise",
+      "row": 1,
+      "width": 160
+    },
+    {
+      "label": "LegendsPlates_Text_Research",
+      "row": 0,
+      "width": 186
+    },
+    {
+      "label": "LegendsPlates_Text_Research",
+      "row": 1,
+      "width": 170
+    },
+    {
+      "label": "LegendsPlates_Text_Research",
+      "row": 2,
+      "width": 158
+    },
+    {
+      "label": "LegendsPlates_Text_Research",
+      "row": 3,
+      "width": 165
+    },
+    {
+      "label": "LegendsPlates_Text_Later",
+      "row": 0,
+      "width": 169
+    },
+    {
+      "label": "LegendsPlates_Text_Later",
+      "row": 1,
+      "width": 141
+    },
+    {
+      "label": "LegendsPlates_Text_Full",
+      "row": 0,
+      "width": 166
+    },
+    {
+      "label": "LegendsPlates_Text_Full",
+      "row": 1,
+      "width": 171
+    },
+    {
+      "label": "LegendsPlates_Text_Return",
+      "row": 0,
+      "width": 179
+    },
+    {
+      "label": "LegendsPlates_Text_Return",
+      "row": 1,
+      "width": 99
+    },
+    {
+      "label": "LegendsPlates_Text_Return",
+      "row": 2,
+      "width": 163
+    },
+    {
+      "label": "LegendsPlates_Text_Return",
+      "row": 3,
+      "width": 175
+    },
+    {
+      "label": "LegendsPlates_Text_Whole",
+      "row": 0,
+      "width": 179
+    },
+    {
+      "label": "LegendsPlates_Text_Whole",
+      "row": 1,
+      "width": 125
+    },
+    {
+      "label": "LegendsPlates_Text_Awakened",
+      "row": 0,
+      "width": 119
+    },
+    {
+      "label": "LegendsPlates_Text_Awakened",
+      "row": 1,
+      "width": 92
+    },
+    {
+      "label": "LegendsPlates_Text_Answer",
+      "row": 0,
+      "width": 169
+    },
+    {
+      "label": "LegendsPlates_Text_Answer",
+      "row": 1,
+      "width": 146
+    },
+    {
+      "label": "LegendsPlates_Text_Answer",
+      "row": 2,
+      "width": 133
+    },
+    {
+      "label": "LegendsPlates_Text_Answer",
+      "row": 3,
+      "width": 112
+    },
+    {
+      "label": "LegendsPlates_Text_Bond",
+      "row": 0,
+      "width": 171
+    },
+    {
+      "label": "LegendsPlates_Text_Bond",
+      "row": 1,
+      "width": 154
+    },
+    {
+      "label": "LegendsPlates_Text_Bond",
+      "row": 2,
+      "width": 150
+    },
+    {
+      "label": "LegendsPlates_Text_Bond",
+      "row": 3,
+      "width": 164
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowPulse",
+      "row": 0,
+      "width": 156
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowPulse",
+      "row": 1,
+      "width": 174
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowPulse",
+      "row": 2,
+      "width": 167
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowPulse",
+      "row": 3,
+      "width": 181
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowLead",
+      "row": 0,
+      "width": 195
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowLead",
+      "row": 1,
+      "width": 180
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowLead",
+      "row": 2,
+      "width": 169
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowLead",
+      "row": 3,
+      "width": 156
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowFound",
+      "row": 0,
+      "width": 174
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowFound",
+      "row": 1,
+      "width": 154
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowFound",
+      "row": 2,
+      "width": 188
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowFound",
+      "row": 3,
+      "width": 149
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowChallenge",
+      "row": 0,
+      "width": 125
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowChallenge",
+      "row": 1,
+      "width": 155
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowCalm",
+      "row": 0,
+      "width": 133
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowCalm",
+      "row": 1,
+      "width": 182
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowReceived",
+      "row": 0,
+      "width": 190
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowReceived",
+      "row": 1,
+      "width": 172
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowAnswer",
+      "row": 0,
+      "width": 145
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowAnswer",
+      "row": 1,
+      "width": 155
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowAnswer",
+      "row": 2,
+      "width": 111
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowAnswer",
+      "row": 3,
+      "width": 148
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowTwo",
+      "row": 0,
+      "width": 166
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowTwo",
+      "row": 1,
+      "width": 159
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowRoom",
+      "row": 0,
+      "width": 125
+    },
+    {
+      "label": "LegendsPlates_Text_MeadowRoom",
+      "row": 1,
+      "width": 141
+    },
+    {
+      "label": "LegendsPlates_Text_GuardianFound",
+      "row": 0,
+      "width": 172
+    },
+    {
+      "label": "LegendsPlates_Text_GuardianFound",
+      "row": 1,
+      "width": 137
+    },
+    {
+      "label": "LegendsPlates_Text_GuardianFound",
+      "row": 2,
+      "width": 156
+    },
+    {
+      "label": "LegendsPlates_Text_GuardianFound",
+      "row": 3,
+      "width": 147
+    },
+    {
+      "label": "LegendsPlates_Text_GuardianReceived",
+      "row": 0,
+      "width": 181
+    },
+    {
+      "label": "LegendsPlates_Text_GuardianReceived",
+      "row": 1,
+      "width": 124
+    },
+    {
+      "label": "LegendsPlates_Text_GuardianReceived",
+      "row": 2,
+      "width": 83
+    },
+    {
+      "label": "LegendsPlates_Text_GuardianAnswer",
+      "row": 0,
+      "width": 132
+    },
+    {
+      "label": "LegendsPlates_Text_GuardianAnswer",
+      "row": 1,
+      "width": 117
+    },
+    {
+      "label": "LegendsPlates_Text_FinalAdvice",
+      "row": 0,
+      "width": 173
+    },
+    {
+      "label": "LegendsPlates_Text_FinalAdvice",
+      "row": 1,
+      "width": 175
+    },
+    {
+      "label": "LegendsPlates_Text_FinalAdvice",
+      "row": 2,
+      "width": 170
+    },
+    {
+      "label": "LegendsPlates_Text_FinalAdvice",
+      "row": 3,
+      "width": 101
+    },
+    {
+      "label": "LegendsPlates_Text_LastPulse",
+      "row": 0,
+      "width": 164
+    },
+    {
+      "label": "LegendsPlates_Text_LastPulse",
+      "row": 1,
+      "width": 153
+    },
+    {
+      "label": "LegendsPlates_Text_Voice",
+      "row": 0,
+      "width": 190
+    },
+    {
+      "label": "LegendsPlates_Text_Voice",
+      "row": 1,
+      "width": 176
+    },
+    {
+      "label": "LegendsPlates_Text_ArceusGreeting",
+      "row": 0,
+      "width": 152
+    },
+    {
+      "label": "LegendsPlates_Text_ArceusGreeting",
+      "row": 1,
+      "width": 170
+    },
+    {
+      "label": "LegendsPlates_Text_PlayerRecognition",
+      "row": 0,
+      "width": 141
+    },
+    {
+      "label": "LegendsPlates_Text_PlayerRecognition",
+      "row": 1,
+      "width": 168
+    },
+    {
+      "label": "LegendsPlates_Text_Connection",
+      "row": 0,
+      "width": 180
+    },
+    {
+      "label": "LegendsPlates_Text_Connection",
+      "row": 1,
+      "width": 160
+    },
+    {
+      "label": "LegendsPlates_Text_Connection",
+      "row": 2,
+      "width": 154
+    },
+    {
+      "label": "LegendsPlates_Text_Connection",
+      "row": 3,
+      "width": 163
+    },
+    {
+      "label": "LegendsPlates_Text_PlayerQuestion",
+      "row": 0,
+      "width": 162
+    },
+    {
+      "label": "LegendsPlates_Text_PlayerQuestion",
+      "row": 1,
+      "width": 86
+    },
+    {
+      "label": "LegendsPlates_Text_PlayerQuestion",
+      "row": 2,
+      "width": 173
+    },
+    {
+      "label": "LegendsPlates_Text_ArceusAnswer",
+      "row": 0,
+      "width": 136
+    },
+    {
+      "label": "LegendsPlates_Text_ArceusAnswer",
+      "row": 1,
+      "width": 188
+    },
+    {
+      "label": "LegendsPlates_Text_MeetAgain",
+      "row": 0,
+      "width": 102
+    },
+    {
+      "label": "LegendsPlates_Text_AfterArceus",
+      "row": 0,
+      "width": 35
+    },
+    {
+      "label": "LegendsPlates_Text_AfterArceus",
+      "row": 1,
+      "width": 182
+    },
+    {
+      "label": "LegendsPlates_Text_AfterArceus",
+      "row": 2,
+      "width": 166
+    },
+    {
+      "label": "Meadow clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Meadow clue",
+      "row": 1,
+      "width": 170
+    },
+    {
+      "label": "Meadow clue",
+      "row": 2,
+      "width": 90
+    },
+    {
+      "label": "Fist clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Fist clue",
+      "row": 1,
+      "width": 139
+    },
+    {
+      "label": "Fist clue",
+      "row": 2,
+      "width": 138
+    },
+    {
+      "label": "Flame clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Flame clue",
+      "row": 1,
+      "width": 153
+    },
+    {
+      "label": "Flame clue",
+      "row": 2,
+      "width": 87
+    },
+    {
+      "label": "Zap clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Zap clue",
+      "row": 1,
+      "width": 136
+    },
+    {
+      "label": "Zap clue",
+      "row": 2,
+      "width": 116
+    },
+    {
+      "label": "Toxic clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Toxic clue",
+      "row": 1,
+      "width": 137
+    },
+    {
+      "label": "Toxic clue",
+      "row": 2,
+      "width": 112
+    },
+    {
+      "label": "Earth clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Earth clue",
+      "row": 1,
+      "width": 144
+    },
+    {
+      "label": "Earth clue",
+      "row": 2,
+      "width": 113
+    },
+    {
+      "label": "Splash clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Splash clue",
+      "row": 1,
+      "width": 126
+    },
+    {
+      "label": "Splash clue",
+      "row": 2,
+      "width": 103
+    },
+    {
+      "label": "Sky clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Sky clue",
+      "row": 1,
+      "width": 124
+    },
+    {
+      "label": "Sky clue",
+      "row": 2,
+      "width": 133
+    },
+    {
+      "label": "Stone clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Stone clue",
+      "row": 1,
+      "width": 139
+    },
+    {
+      "label": "Stone clue",
+      "row": 2,
+      "width": 103
+    },
+    {
+      "label": "Spooky clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Spooky clue",
+      "row": 1,
+      "width": 138
+    },
+    {
+      "label": "Spooky clue",
+      "row": 2,
+      "width": 97
+    },
+    {
+      "label": "Dread clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Dread clue",
+      "row": 1,
+      "width": 170
+    },
+    {
+      "label": "Dread clue",
+      "row": 2,
+      "width": 96
+    },
+    {
+      "label": "Icicle clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Icicle clue",
+      "row": 1,
+      "width": 155
+    },
+    {
+      "label": "Icicle clue",
+      "row": 2,
+      "width": 92
+    },
+    {
+      "label": "Pixie clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Pixie clue",
+      "row": 1,
+      "width": 162
+    },
+    {
+      "label": "Pixie clue",
+      "row": 2,
+      "width": 85
+    },
+    {
+      "label": "Insect clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Insect clue",
+      "row": 1,
+      "width": 152
+    },
+    {
+      "label": "Insect clue",
+      "row": 2,
+      "width": 127
+    },
+    {
+      "label": "Insect clue",
+      "row": 3,
+      "width": 159
+    },
+    {
+      "label": "Insect clue",
+      "row": 4,
+      "width": 183
+    },
+    {
+      "label": "Iron clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Iron clue",
+      "row": 1,
+      "width": 163
+    },
+    {
+      "label": "Iron clue",
+      "row": 2,
+      "width": 136
+    },
+    {
+      "label": "Iron clue",
+      "row": 3,
+      "width": 159
+    },
+    {
+      "label": "Iron clue",
+      "row": 4,
+      "width": 183
+    },
+    {
+      "label": "Mind clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Mind clue",
+      "row": 1,
+      "width": 133
+    },
+    {
+      "label": "Mind clue",
+      "row": 2,
+      "width": 82
+    },
+    {
+      "label": "Mind clue",
+      "row": 3,
+      "width": 159
+    },
+    {
+      "label": "Mind clue",
+      "row": 4,
+      "width": 183
+    },
+    {
+      "label": "Draco clue",
+      "row": 0,
+      "width": 143
+    },
+    {
+      "label": "Draco clue",
+      "row": 1,
+      "width": 140
+    },
+    {
+      "label": "Draco clue",
+      "row": 2,
+      "width": 123
+    },
+    {
+      "label": "Draco clue",
+      "row": 3,
+      "width": 159
+    },
+    {
+      "label": "Draco clue",
+      "row": 4,
+      "width": 183
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "346bbb80d3c007069eff2f8425ebf4f99ad128c25a1138da13c097d0864280ef"
+}

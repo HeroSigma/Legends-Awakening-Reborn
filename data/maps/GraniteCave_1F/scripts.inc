@@ -1,4 +1,5 @@
 GraniteCave_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, LegendsPlates_Load_GraniteCave_1F
 	.byte 0
 
 GraniteCave_1F_EventScript_Hiker::
@@ -37,3 +38,7 @@ GraniteCave_1F_Text_ExplainFlash:
 	.string "But, to use it, you need the GYM BADGE\n"
 	.string "from DEWFORD's POKéMON GYM.$"
 
+
+LegendsPlates_Load_GraniteCave_1F:
+	special LegendsPlates_PrepareMap
+	end

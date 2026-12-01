@@ -40,9 +40,9 @@ wr(symbols['gBattleOutcome'],c['B_OUTCOME_WON'],1)
 assert call('LegendsPlates_RecordGuardianResult',3)==1
 assert clue()==lead
 assert call('LegendsPlates_CollectResonance',3)==1
-assert clue()==quiet
-# A claimed Plate cannot manufacture a new guardian lead.
-assert invoke('LegendsQuest_State',c['LA_QUEST_PLATE_FIRST'])==0
+assert clue()!=lead
+# A successful guardian receipt awakens the next authored lead.
+assert invoke('LegendsQuest_State',c['LA_QUEST_PLATE_FIRST']+5)==1
 for i in range(17):
  if i==3:continue
  call('LegendsPlates_ActivateQuest',i)

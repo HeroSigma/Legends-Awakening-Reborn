@@ -191,11 +191,7 @@ void LegendsSOS_Finish(void)
 // quest receipts, not possession of a Meadow Plate, determine availability.
 void LegendsSOS_PrepareMeadow(void)
 {
-    u32 state = LegendsPlates_QuestState(LA_QUEST_PLATE_FIRST + 3);
-    if (state == QUEST_ACTIVE || state == QUEST_REWARD_READY)
-        FlagClear(FLAG_TEMP_13);
-    else
-        FlagSet(FLAG_TEMP_13);
+    LegendsPlates_PrepareMap();
 }
 void LegendsSOS_CheckMeadow(void)
 {

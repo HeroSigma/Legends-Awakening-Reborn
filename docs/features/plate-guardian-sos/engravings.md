@@ -6,6 +6,6 @@ Blank receipt, Meadow collection and Legend awakening display the corresponding 
 
 Destinations come only from authored map metadata with active or reward-pending quest state. Claimed guardians are excluded, and possessing a Plate does not activate another quest. All seventeen receipts point back to Birch. No new save fields or flags are added.
 
-Only Meadow currently has a placed guardian. Once claimed, the next pulse is described as too faint to locate. Sixteen new guardian placements/activation scenes are still needed before a continuous location-to-location chain can honestly name the next destination. Do not activate an unplaced encounter just to display a destination.
+All seventeen guardians now have authored sites in the [full chain](../plate-guardian-chain/README.md). Each successful claim activates the next lead and names its exact area. After all seventeen, return to Birch; after the Legend Plate upgrade, the final clue names Spear Pillar for the Arceus audience.
 
 Validation: native test_plate_engravings.py checks all nineteen unique terminated strings, script buffer copies, active/pending/claimed destination selection, locked quest isolation and final Birch direction.

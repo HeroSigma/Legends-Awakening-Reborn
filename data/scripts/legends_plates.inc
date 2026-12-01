@@ -50,6 +50,18 @@ LegendsPlates_BirchAwakening::
     msgbox LegendsPlates_Text_Answer, MSGBOX_DEFAULT
     setspeaker SP_NAME_BIRCH
     msgbox LegendsPlates_Text_Bond, MSGBOX_DEFAULT
+    setspeaker SP_NAME_PLAYER
+    special LegendsPlates_SenseNext
+    msgbox gStringVar4, MSGBOX_DEFAULT
+    goto LegendsPlates_End
+LegendsPlates_BirchFinalLead::
+    lockall
+    faceplayer
+    setspeaker SP_NAME_BIRCH
+    msgbox LegendsPlates_Text_FinalAdvice, MSGBOX_DEFAULT
+    setspeaker SP_NAME_PLAYER
+    special LegendsPlates_SenseNext
+    msgbox gStringVar4, MSGBOX_DEFAULT
 LegendsPlates_End:
     setspeaker SP_NAME_NONE
     releaseall
@@ -92,43 +104,43 @@ LegendsPlates_BirchMeadowLead::
     special LegendsPlates_ActivateQuest
     goto LegendsPlates_End
 LegendsPlates_MeadowGuardian::
+    goto LegendsPlates_Guardian
+LegendsPlates_Guardian::
     lockall
     faceplayer
-    special LegendsSOS_CheckMeadow
-    goto_if_eq VAR_RESULT, 2, LegendsPlates_MeadowClaim
+    special LegendsPlates_CheckGuardian
+    goto_if_eq VAR_RESULT, 2, LegendsPlates_GuardianClaim
     goto_if_ne VAR_RESULT, 1, LegendsPlates_End
     setspeaker SP_NAME_PLAYER
-    msgbox LegendsPlates_Text_MeadowFound, MSGBOX_DEFAULT
+    msgbox LegendsPlates_Text_GuardianFound, MSGBOX_DEFAULT
     setspeaker SP_NAME_NONE
     msgbox LegendsPlates_Text_MeadowChallenge, MSGBOX_YESNO
     goto_if_eq VAR_RESULT, NO, LegendsPlates_End
     closemessage
-    setvar VAR_0x8004, 3
-    setvar VAR_0x8005, 30
+    special LegendsPlates_CheckGuardian
     special LegendsSOS_StartGuardian
     goto_if_eq VAR_RESULT, 2, LegendsPlates_MeadowNeedParty
     goto_if_ne VAR_RESULT, 1, LegendsPlates_End
     waitstate
-    special LegendsSOS_CheckMeadow
+    special LegendsPlates_CheckGuardian
     goto_if_ne VAR_RESULT, 2, LegendsPlates_End
-LegendsPlates_MeadowClaim:
+LegendsPlates_GuardianClaim:
     setspeaker SP_NAME_PLAYER
     msgbox LegendsPlates_Text_MeadowCalm, MSGBOX_DEFAULT
-    setvar VAR_0x8004, 3
+    special LegendsPlates_CheckGuardian
     special LegendsPlates_CollectResonance
     goto_if_ne VAR_RESULT, 1, LegendsPlates_MeadowFull
     setspeaker SP_NAME_NONE
     playfanfare MUS_OBTAIN_ITEM
-    msgbox LegendsPlates_Text_MeadowReceived, MSGBOX_DEFAULT
+    msgbox LegendsPlates_Text_GuardianReceived, MSGBOX_DEFAULT
     waitfanfare
-    setvar VAR_0x8004, 3
     special LegendsPlates_ReadEngraving
     msgbox gStringVar4, MSGBOX_DEFAULT
     closemessage
     setflag FLAG_TEMP_13
-    removeobject 17
+    removeobject VAR_0x8006
     setspeaker SP_NAME_PLAYER
-    msgbox LegendsPlates_Text_MeadowAnswer, MSGBOX_DEFAULT
+    msgbox LegendsPlates_Text_GuardianAnswer, MSGBOX_DEFAULT
     special LegendsPlates_SenseNext
     msgbox gStringVar4, MSGBOX_DEFAULT
     goto LegendsPlates_End
@@ -157,4 +169,73 @@ LegendsPlates_Text_MeadowAnswer:
 LegendsPlates_Text_MeadowTwo:
     .string "Bring at least two battle-ready\nPokémon before challenging it.$"
 LegendsPlates_Text_MeadowRoom:
-    .string "Make room for the Meadow Plate.\nThe guardian will wait here.$"
+    .string "Make room for the Plate.\nThe guardian will wait here.$"
+
+LegendsPlates_Text_GuardianFound:
+    .string "The resonance is strongest here.\nYou feel it too, don't you?\pIf you're guarding that Plate,\nlet me show you why I'm here.$"
+LegendsPlates_Text_GuardianReceived:
+    .string "{PLAYER} secured the {STR_VAR_1}!\pIts resonance answered\nthe Blank Plate.$"
+LegendsPlates_Text_GuardianAnswer:
+    .string "Another echo... I can feel\nwhere it's coming from.$"
+LegendsPlates_Text_FinalAdvice:
+    .string "The Legend Plate is still calling?\nThen follow it carefully, {PLAYER}.\pWhatever answers, remember that\nthis is your choice.$"
+
+LegendsPlates_ArceusAudience::
+    lockall
+    special LegendsPlates_CheckAudience
+    goto_if_ne VAR_RESULT, 1, LegendsPlates_End
+    setvar VAR_TEMP_1, 0
+    setspeaker SP_NAME_PLAYER
+    msgbox LegendsPlates_Text_LastPulse, MSGBOX_DEFAULT
+    closemessage
+    applymovement LOCALID_PLAYER, LegendsPlates_FaceNorth
+    waitmovement 0
+    fadescreen FADE_TO_WHITE
+    clearflag FLAG_TEMP_14
+    addobject LOCALID_PLATE_ARCEUS
+    playmoncry SPECIES_ARCEUS, CRY_MODE_NORMAL
+    fadescreen FADE_FROM_WHITE
+    waitmoncry
+    setspeaker SP_NAME_NONE
+    msgbox LegendsPlates_Text_Voice, MSGBOX_DEFAULT
+    setspeaker SP_NAME_ARCEUS
+    msgbox LegendsPlates_Text_ArceusGreeting, MSGBOX_DEFAULT
+    setspeaker SP_NAME_PLAYER
+    msgbox LegendsPlates_Text_PlayerRecognition, MSGBOX_DEFAULT
+    setspeaker SP_NAME_ARCEUS
+    msgbox LegendsPlates_Text_Connection, MSGBOX_DEFAULT
+    setspeaker SP_NAME_PLAYER
+    msgbox LegendsPlates_Text_PlayerQuestion, MSGBOX_DEFAULT
+    setspeaker SP_NAME_ARCEUS
+    msgbox LegendsPlates_Text_ArceusAnswer, MSGBOX_DEFAULT
+    msgbox LegendsPlates_Text_MeetAgain, MSGBOX_DEFAULT
+    closemessage
+    fadescreen FADE_TO_WHITE
+    removeobject LOCALID_PLATE_ARCEUS
+    setflag FLAG_TEMP_14
+    fadescreen FADE_FROM_WHITE
+    special LegendsPlates_FinishAudience
+    setspeaker SP_NAME_PLAYER
+    msgbox LegendsPlates_Text_AfterArceus, MSGBOX_DEFAULT
+    goto LegendsPlates_End
+LegendsPlates_FaceNorth:
+    face_up
+    step_end
+LegendsPlates_Text_LastPulse:
+    .string "This is it. All seventeen echoes\nare answering the same voice.$"
+LegendsPlates_Text_Voice:
+    .string "A voice reaches you without a sound.\nIt speaks directly into your mind.$"
+LegendsPlates_Text_ArceusGreeting:
+    .string "Thou hast followed each echo\nand heard what others could not.$"
+LegendsPlates_Text_PlayerRecognition:
+    .string "Arceus... I know that voice.\nWhy does it feel like part of me?$"
+LegendsPlates_Text_Connection:
+    .string "A spark of Mine abides within thee.\nAcross the rifts, it remembers.\pYet thy path belongs to thee,\n{PLAYER}. Thy choices are thine.$"
+LegendsPlates_Text_PlayerQuestion:
+    .string "Then the Plates were answering\nthat part of me?\pWhat am I supposed to do with it?$"
+LegendsPlates_Text_ArceusAnswer:
+    .string "That answer must be lived.\nFor now, walk beside thy companions.$"
+LegendsPlates_Text_MeetAgain:
+    .string "We shall meet again.$"
+LegendsPlates_Text_AfterArceus:
+    .string "Wait...!\pGone. But that warmth is still here.\nI'll find the rest of the answer.$"
