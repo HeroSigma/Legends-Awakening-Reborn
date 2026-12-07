@@ -1,0 +1,106 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "natural forest forecast produces mist",
+      "passed": true
+    },
+    {
+      "test": "mist covers foreground but stays behind dialogue",
+      "passed": true
+    },
+    {
+      "test": "mist actually reaches formerly uncovered canopy pixels",
+      "passed": true
+    },
+    {
+      "test": "dialogue pixels unaffected by foreground mist",
+      "passed": true
+    },
+    {
+      "test": "Defog requires a Pokemon knowing the move",
+      "passed": true
+    },
+    {
+      "test": "Pokemon with Defog is found for the party command",
+      "passed": true
+    },
+    {
+      "test": "H Defog accepted in mist",
+      "passed": true
+    },
+    {
+      "test": "H Defog clears current and saved weather",
+      "passed": true
+    },
+    {
+      "test": "H fog sprites removed",
+      "passed": true
+    },
+    {
+      "test": "H fog tiles released",
+      "passed": true
+    },
+    {
+      "test": "H Defog restores player controls",
+      "passed": true
+    },
+    {
+      "test": "cleared forecast mist does not immediately return",
+      "passed": true
+    },
+    {
+      "test": "Defog rejected after the mist is gone",
+      "passed": true
+    },
+    {
+      "test": "new map visit resumes normal forest weather policy",
+      "passed": true
+    },
+    {
+      "test": "diagonal mist also covers foregrounds",
+      "passed": true
+    },
+    {
+      "test": "D Defog accepted in mist",
+      "passed": true
+    },
+    {
+      "test": "D Defog clears current and saved weather",
+      "passed": true
+    },
+    {
+      "test": "D fog sprites removed",
+      "passed": true
+    },
+    {
+      "test": "D fog tiles released",
+      "passed": true
+    },
+    {
+      "test": "D Defog restores player controls",
+      "passed": true
+    },
+    {
+      "test": "shared underwater haze retains original depth",
+      "passed": true
+    },
+    {
+      "test": "Defog does not clear underwater effects",
+      "passed": true
+    },
+    {
+      "test": "Defog does not clear rain",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "9501e2642d57ce294f08cf39993ad0b8d25720590d8581460187529fa5007304"
+}

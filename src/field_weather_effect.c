@@ -1489,6 +1489,10 @@ static void CreateFogHorizontalSprites(void)
             if (spriteId != MAX_SPRITES)
             {
                 sprite = &gSprites[spriteId];
+                // Field foreground tiles (including treetops) use BG1 priority 1.
+                // Mist must blend over that layer, while BG0 dialogue stays above it.
+                // Underwater shares this sprite sheet and keeps its native depth.
+                sprite->oam.priority = gWeatherPtr->currWeather == WEATHER_FOG_HORIZONTAL ? 1 : 2;
                 sprite->tSpriteColumn = i % 5;
                 sprite->x = (i % 5) * 64 + 32;
                 sprite->y = (i / 5) * 64 + 32;
@@ -1849,7 +1853,7 @@ static const struct OamData sFogDiagonalSpriteOamData =
     .x = 0,
     .size = SPRITE_SIZE(64x64),
     .tileNum = 0,
-    .priority = 2,
+    .priority = 1, // Blend over BG1 foregrounds; leave BG0 menus/dialogue clear.
     .paletteNum = 0,
 };
 
