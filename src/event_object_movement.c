@@ -3303,37 +3303,132 @@ void ObjectEventTurnByLocalIdAndMap(u8 localId, u8 mapNum, u8 mapGroup, enum Dir
 }
 
 
-static const u16 sAquasBerryPal_cheri[] = INCGFX_U16("graphics/object_events/pics/berry_trees/cheri.png", ".gbapal");
-static const u16 sAquasBerryPal_chesto[] = INCGFX_U16("graphics/object_events/pics/berry_trees/chesto.png", ".gbapal");
-static const u16 sAquasBerryPal_pecha[] = INCGFX_U16("graphics/object_events/pics/berry_trees/pecha.png", ".gbapal");
-static const u16 sAquasBerryPal_rawst[] = INCGFX_U16("graphics/object_events/pics/berry_trees/rawst.png", ".gbapal");
-static const u16 sAquasBerryPal_aspear[] = INCGFX_U16("graphics/object_events/pics/berry_trees/aspear.png", ".gbapal");
-static const u16 sAquasBerryPal_leppa[] = INCGFX_U16("graphics/object_events/pics/berry_trees/leppa.png", ".gbapal");
-static const u16 sAquasBerryPal_oran[] = INCGFX_U16("graphics/object_events/pics/berry_trees/oran.png", ".gbapal");
-static const u16 sAquasBerryPal_persim[] = INCGFX_U16("graphics/object_events/pics/berry_trees/persim.png", ".gbapal");
-static const u16 sAquasBerryPal_lum[] = INCGFX_U16("graphics/object_events/pics/berry_trees/lum.png", ".gbapal");
-static const u16 sAquasBerryPal_sitrus[] = INCGFX_U16("graphics/object_events/pics/berry_trees/sitrus.png", ".gbapal");
-static const struct SpritePalette sAquasBerryPalettes[NUM_BERRIES + 1] = {
-    [BERRY_ID_CHERI] = {sAquasBerryPal_cheri, 0xDCC0},
-    [BERRY_ID_CHESTO] = {sAquasBerryPal_chesto, 0xDCC1},
-    [BERRY_ID_PECHA] = {sAquasBerryPal_pecha, 0xDCC2},
-    [BERRY_ID_RAWST] = {sAquasBerryPal_rawst, 0xDCC3},
-    [BERRY_ID_ASPEAR] = {sAquasBerryPal_aspear, 0xDCC4},
-    [BERRY_ID_LEPPA] = {sAquasBerryPal_leppa, 0xDCC5},
-    [BERRY_ID_ORAN] = {sAquasBerryPal_oran, 0xDCC6},
-    [BERRY_ID_PERSIM] = {sAquasBerryPal_persim, 0xDCC7},
-    [BERRY_ID_LUM] = {sAquasBerryPal_lum, 0xDCC8},
-    [BERRY_ID_SITRUS] = {sAquasBerryPal_sitrus, 0xDCC9},
+// Tree sheets have their own indexed palettes, including species sharing a sheet.
+static const u16 sBerryTreePalette_Durin[] = INCGFX_U16("graphics/object_events/pics/berry_trees/durin.png", ".gbapal");
+static const u16 sBerryTreePalette_Cheri[] = INCGFX_U16("graphics/object_events/pics/berry_trees/cheri.png", ".gbapal");
+static const u16 sBerryTreePalette_Chesto[] = INCGFX_U16("graphics/object_events/pics/berry_trees/chesto.png", ".gbapal");
+static const u16 sBerryTreePalette_Pecha[] = INCGFX_U16("graphics/object_events/pics/berry_trees/pecha.png", ".gbapal");
+static const u16 sBerryTreePalette_Rawst[] = INCGFX_U16("graphics/object_events/pics/berry_trees/rawst.png", ".gbapal");
+static const u16 sBerryTreePalette_Aspear[] = INCGFX_U16("graphics/object_events/pics/berry_trees/aspear.png", ".gbapal");
+static const u16 sBerryTreePalette_Leppa[] = INCGFX_U16("graphics/object_events/pics/berry_trees/leppa.png", ".gbapal");
+static const u16 sBerryTreePalette_Oran[] = INCGFX_U16("graphics/object_events/pics/berry_trees/oran.png", ".gbapal");
+static const u16 sBerryTreePalette_Persim[] = INCGFX_U16("graphics/object_events/pics/berry_trees/persim.png", ".gbapal");
+static const u16 sBerryTreePalette_Lum[] = INCGFX_U16("graphics/object_events/pics/berry_trees/lum.png", ".gbapal");
+static const u16 sBerryTreePalette_Sitrus[] = INCGFX_U16("graphics/object_events/pics/berry_trees/sitrus.png", ".gbapal");
+static const u16 sBerryTreePalette_Figy[] = INCGFX_U16("graphics/object_events/pics/berry_trees/figy.png", ".gbapal");
+static const u16 sBerryTreePalette_Wiki[] = INCGFX_U16("graphics/object_events/pics/berry_trees/wiki.png", ".gbapal");
+static const u16 sBerryTreePalette_Mago[] = INCGFX_U16("graphics/object_events/pics/berry_trees/mago.png", ".gbapal");
+static const u16 sBerryTreePalette_Aguav[] = INCGFX_U16("graphics/object_events/pics/berry_trees/aguav.png", ".gbapal");
+static const u16 sBerryTreePalette_Iapapa[] = INCGFX_U16("graphics/object_events/pics/berry_trees/iapapa.png", ".gbapal");
+static const u16 sBerryTreePalette_Razz[] = INCGFX_U16("graphics/object_events/pics/berry_trees/razz.png", ".gbapal");
+static const u16 sBerryTreePalette_Wepear[] = INCGFX_U16("graphics/object_events/pics/berry_trees/wepear.png", ".gbapal");
+static const u16 sBerryTreePalette_Pomeg[] = INCGFX_U16("graphics/object_events/pics/berry_trees/pomeg.png", ".gbapal");
+static const u16 sBerryTreePalette_Kelpsy[] = INCGFX_U16("graphics/object_events/pics/berry_trees/kelpsy.png", ".gbapal");
+static const u16 sBerryTreePalette_Hondew[] = INCGFX_U16("graphics/object_events/pics/berry_trees/hondew.png", ".gbapal");
+static const u16 sBerryTreePalette_Grepa[] = INCGFX_U16("graphics/object_events/pics/berry_trees/grepa.png", ".gbapal");
+static const u16 sBerryTreePalette_Tamato[] = INCGFX_U16("graphics/object_events/pics/berry_trees/tamato.png", ".gbapal");
+static const u16 sBerryTreePalette_Cornn[] = INCGFX_U16("graphics/object_events/pics/berry_trees/cornn.png", ".gbapal");
+static const u16 sBerryTreePalette_Rabuta[] = INCGFX_U16("graphics/object_events/pics/berry_trees/rabuta.png", ".gbapal");
+static const u16 sBerryTreePalette_Nomel[] = INCGFX_U16("graphics/object_events/pics/berry_trees/nomel.png", ".gbapal");
+static const u16 sBerryTreePalette_Spelon[] = INCGFX_U16("graphics/object_events/pics/berry_trees/spelon.png", ".gbapal");
+static const u16 sBerryTreePalette_Pamtre[] = INCGFX_U16("graphics/object_events/pics/berry_trees/pamtre.png", ".gbapal");
+static const u16 sBerryTreePalette_Occa[] = INCGFX_U16("graphics/object_events/pics/berry_trees/occa.png", ".gbapal");
+static const u16 sBerryTreePalette_Yache[] = INCGFX_U16("graphics/object_events/pics/berry_trees/yache.png", ".gbapal");
+static const u16 sBerryTreePalette_Chople[] = INCGFX_U16("graphics/object_events/pics/berry_trees/chople.png", ".gbapal");
+static const u16 sBerryTreePalette_Kebia[] = INCGFX_U16("graphics/object_events/pics/berry_trees/kebia.png", ".gbapal");
+static const u16 sBerryTreePalette_Shuca[] = INCGFX_U16("graphics/object_events/pics/berry_trees/shuca.png", ".gbapal");
+static const u16 sBerryTreePalette_Payapa[] = INCGFX_U16("graphics/object_events/pics/berry_trees/payapa.png", ".gbapal");
+static const u16 sBerryTreePalette_Tanga[] = INCGFX_U16("graphics/object_events/pics/berry_trees/tanga.png", ".gbapal");
+static const u16 sBerryTreePalette_Lansat[] = INCGFX_U16("graphics/object_events/pics/berry_trees/lansat.png", ".gbapal");
+static const u16 sBerryTreePalette_Kasib[] = INCGFX_U16("graphics/object_events/pics/berry_trees/kasib.png", ".gbapal");
+static const u16 sBerryTreePalette_Haban[] = INCGFX_U16("graphics/object_events/pics/berry_trees/haban.png", ".gbapal");
+static const u16 sBerryTreePalette_Colbur[] = INCGFX_U16("graphics/object_events/pics/berry_trees/colbur.png", ".gbapal");
+static const u16 sBerryTreePalette_Liechi[] = INCGFX_U16("graphics/object_events/pics/berry_trees/liechi.png", ".gbapal");
+static const u16 sBerryTreePalette_Micle[] = INCGFX_U16("graphics/object_events/pics/berry_trees/micle.png", ".gbapal");
+static const u16 sBerryTreePalette_Custap[] = INCGFX_U16("graphics/object_events/pics/berry_trees/custap.png", ".gbapal");
+static const u16 sBerryTreePalette_Jaboca[] = INCGFX_U16("graphics/object_events/pics/berry_trees/jaboca.png", ".gbapal");
+static const u16 sBerryTreePalette_Rowap[] = INCGFX_U16("graphics/object_events/pics/berry_trees/rowap.png", ".gbapal");
+static const u16 sBerryTreePalette_Roseli[] = INCGFX_U16("graphics/object_events/pics/berry_trees/roseli.png", ".gbapal");
+static const struct SpritePalette sBerryTreePalettes[NUM_BERRIES + 1] = {
+    [BERRY_ID_NONE] = {sBerryTreePalette_Durin, 0xDCC0},
+    [BERRY_ID_CHERI] = {sBerryTreePalette_Cheri, 0xDCC1},
+    [BERRY_ID_CHESTO] = {sBerryTreePalette_Chesto, 0xDCC2},
+    [BERRY_ID_PECHA] = {sBerryTreePalette_Pecha, 0xDCC3},
+    [BERRY_ID_RAWST] = {sBerryTreePalette_Rawst, 0xDCC4},
+    [BERRY_ID_ASPEAR] = {sBerryTreePalette_Aspear, 0xDCC5},
+    [BERRY_ID_LEPPA] = {sBerryTreePalette_Leppa, 0xDCC6},
+    [BERRY_ID_ORAN] = {sBerryTreePalette_Oran, 0xDCC7},
+    [BERRY_ID_PERSIM] = {sBerryTreePalette_Persim, 0xDCC8},
+    [BERRY_ID_LUM] = {sBerryTreePalette_Lum, 0xDCC9},
+    [BERRY_ID_SITRUS] = {sBerryTreePalette_Sitrus, 0xDCCA},
+    [BERRY_ID_FIGY] = {sBerryTreePalette_Figy, 0xDCCB},
+    [BERRY_ID_WIKI] = {sBerryTreePalette_Wiki, 0xDCCC},
+    [BERRY_ID_MAGO] = {sBerryTreePalette_Mago, 0xDCCD},
+    [BERRY_ID_AGUAV] = {sBerryTreePalette_Aguav, 0xDCCE},
+    [BERRY_ID_IAPAPA] = {sBerryTreePalette_Iapapa, 0xDCCF},
+    [BERRY_ID_RAZZ] = {sBerryTreePalette_Razz, 0xDCD0},
+    [BERRY_ID_BLUK] = {sBerryTreePalette_Razz, 0xDCD0},
+    [BERRY_ID_NANAB] = {sBerryTreePalette_Mago, 0xDCCD},
+    [BERRY_ID_WEPEAR] = {sBerryTreePalette_Wepear, 0xDCD1},
+    [BERRY_ID_PINAP] = {sBerryTreePalette_Iapapa, 0xDCCF},
+    [BERRY_ID_POMEG] = {sBerryTreePalette_Pomeg, 0xDCD2},
+    [BERRY_ID_KELPSY] = {sBerryTreePalette_Kelpsy, 0xDCD3},
+    [BERRY_ID_QUALOT] = {sBerryTreePalette_Wepear, 0xDCD1},
+    [BERRY_ID_HONDEW] = {sBerryTreePalette_Hondew, 0xDCD4},
+    [BERRY_ID_GREPA] = {sBerryTreePalette_Grepa, 0xDCD5},
+    [BERRY_ID_TAMATO] = {sBerryTreePalette_Tamato, 0xDCD6},
+    [BERRY_ID_CORNN] = {sBerryTreePalette_Cornn, 0xDCD7},
+    [BERRY_ID_MAGOST] = {sBerryTreePalette_Pomeg, 0xDCD2},
+    [BERRY_ID_RABUTA] = {sBerryTreePalette_Rabuta, 0xDCD8},
+    [BERRY_ID_NOMEL] = {sBerryTreePalette_Nomel, 0xDCD9},
+    [BERRY_ID_SPELON] = {sBerryTreePalette_Spelon, 0xDCDA},
+    [BERRY_ID_PAMTRE] = {sBerryTreePalette_Pamtre, 0xDCDB},
+    [BERRY_ID_WATMEL] = {sBerryTreePalette_Rabuta, 0xDCD8},
+    [BERRY_ID_DURIN] = {sBerryTreePalette_Durin, 0xDCC0},
+    [BERRY_ID_BELUE] = {sBerryTreePalette_Hondew, 0xDCD4},
+    [BERRY_ID_OCCA] = {sBerryTreePalette_Occa, 0xDCDC},
+    [BERRY_ID_PASSHO] = {sBerryTreePalette_Cornn, 0xDCD7},
+    [BERRY_ID_WACAN] = {sBerryTreePalette_Razz, 0xDCD0},
+    [BERRY_ID_RINDO] = {sBerryTreePalette_Tamato, 0xDCD6},
+    [BERRY_ID_YACHE] = {sBerryTreePalette_Yache, 0xDCDD},
+    [BERRY_ID_CHOPLE] = {sBerryTreePalette_Chople, 0xDCDE},
+    [BERRY_ID_KEBIA] = {sBerryTreePalette_Kebia, 0xDCDF},
+    [BERRY_ID_SHUCA] = {sBerryTreePalette_Shuca, 0xDCE0},
+    [BERRY_ID_COBA] = {sBerryTreePalette_Rawst, 0xDCC4},
+    [BERRY_ID_PAYAPA] = {sBerryTreePalette_Payapa, 0xDCE1},
+    [BERRY_ID_TANGA] = {sBerryTreePalette_Tanga, 0xDCE2},
+    [BERRY_ID_CHARTI] = {sBerryTreePalette_Lansat, 0xDCE3},
+    [BERRY_ID_KASIB] = {sBerryTreePalette_Kasib, 0xDCE4},
+    [BERRY_ID_HABAN] = {sBerryTreePalette_Haban, 0xDCE5},
+    [BERRY_ID_COLBUR] = {sBerryTreePalette_Colbur, 0xDCE6},
+    [BERRY_ID_BABIRI] = {sBerryTreePalette_Liechi, 0xDCE7},
+    [BERRY_ID_CHILAN] = {sBerryTreePalette_Grepa, 0xDCD5},
+    [BERRY_ID_LIECHI] = {sBerryTreePalette_Liechi, 0xDCE7},
+    [BERRY_ID_GANLON] = {sBerryTreePalette_Hondew, 0xDCD4},
+    [BERRY_ID_SALAC] = {sBerryTreePalette_Aguav, 0xDCCE},
+    [BERRY_ID_PETAYA] = {sBerryTreePalette_Pomeg, 0xDCD2},
+    [BERRY_ID_APICOT] = {sBerryTreePalette_Grepa, 0xDCD5},
+    [BERRY_ID_LANSAT] = {sBerryTreePalette_Lansat, 0xDCE3},
+    [BERRY_ID_STARF] = {sBerryTreePalette_Cornn, 0xDCD7},
+    [BERRY_ID_ENIGMA] = {sBerryTreePalette_Durin, 0xDCC0},
+    [BERRY_ID_MICLE] = {sBerryTreePalette_Micle, 0xDCE8},
+    [BERRY_ID_CUSTAP] = {sBerryTreePalette_Custap, 0xDCE9},
+    [BERRY_ID_JABOCA] = {sBerryTreePalette_Jaboca, 0xDCEA},
+    [BERRY_ID_ROWAP] = {sBerryTreePalette_Rowap, 0xDCEB},
+    [BERRY_ID_ROSELI] = {sBerryTreePalette_Roseli, 0xDCEC},
+    [BERRY_ID_KEE] = {sBerryTreePalette_Pecha, 0xDCC3},
+    [BERRY_ID_MARANGA] = {sBerryTreePalette_Occa, 0xDCDC},
+    [BERRY_ID_ENGIMA_E_READER] = {sBerryTreePalette_Durin, 0xDCC0},
 };
 static void SetBerryTreeGraphicsById(struct ObjectEvent *objectEvent, u8 berryId, u8 berryStage)
 {
     const u16 graphicsId = gBerryTreeObjectEventGraphicsIdTable[berryStage];
     const struct ObjectEventGraphicsInfo *graphicsInfo = GetObjectEventGraphicsInfo(graphicsId);
     struct Sprite *sprite = &gSprites[objectEvent->spriteId];
-    if (berryStage >= 2 && sAquasBerryPalettes[berryId].data != NULL)
-        UpdateSpritePalette(&sAquasBerryPalettes[berryId], sprite);
+    if (berryStage >= 2 && sBerryTreePalettes[berryId].data != NULL)
+        UpdateSpritePalette(&sBerryTreePalettes[berryId], sprite);
     else
-        UpdateSpritePalette(&sObjectEventSpritePalettes[gBerries[berryId].berryTreePaletteSlotTable[berryStage] - 2], sprite);
+        UpdateSpritePalette(&sObjectEventSpritePalettes[FindObjectEventPaletteIndexByTag(OBJ_EVENT_PAL_TAG_NPC_1 + gBerries[berryId].berryTreePaletteSlotTable[berryStage] - 2)], sprite);
     sprite->oam.shape = graphicsInfo->oam->shape;
     sprite->oam.size = graphicsInfo->oam->size;
     sprite->images = gBerries[berryId].berryTreePicTable;

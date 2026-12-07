@@ -1,0 +1,1926 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "Route111 tree 6 spawned",
+      "passed": true
+    },
+    {
+      "test": "Route111 tree 7 spawned",
+      "passed": true
+    },
+    {
+      "test": "berry 1 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 1 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 1 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 1 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 1 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 1 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 1 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 2 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 2 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 2 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 2 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 2 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 2 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 2 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 3 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 3 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 3 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 3 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 3 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 3 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 3 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 4 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 4 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 4 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 4 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 4 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 4 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 4 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 5 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 5 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 5 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 5 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 5 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 5 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 5 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 6 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 6 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 6 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 6 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 6 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 6 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 6 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 7 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 7 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 7 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 7 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 7 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 7 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 7 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 8 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 8 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 8 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 8 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 8 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 8 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 8 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 9 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 9 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 9 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 9 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 9 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 9 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 9 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 10 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 10 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 10 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 10 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 10 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 10 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 10 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 11 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 11 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 11 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 11 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 11 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 11 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 11 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 12 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 12 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 12 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 12 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 12 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 12 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 12 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 13 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 13 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 13 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 13 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 13 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 13 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 13 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 14 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 14 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 14 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 14 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 14 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 14 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 14 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 15 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 15 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 15 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 15 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 15 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 15 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 15 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 16 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 16 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 16 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 16 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 16 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 16 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 16 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 17 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 17 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 17 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 17 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 17 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 17 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 17 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 18 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 18 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 18 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 18 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 18 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 18 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 18 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 19 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 19 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 19 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 19 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 19 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 19 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 19 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 20 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 20 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 20 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 20 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 20 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 20 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 20 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 21 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 21 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 21 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 21 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 21 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 21 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 21 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 22 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 22 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 22 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 22 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 22 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 22 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 22 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 23 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 23 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 23 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 23 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 23 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 23 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 23 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 24 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 24 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 24 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 24 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 24 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 24 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 24 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 25 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 25 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 25 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 25 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 25 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 25 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 25 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 26 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 26 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 26 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 26 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 26 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 26 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 26 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 27 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 27 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 27 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 27 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 27 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 27 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 27 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 28 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 28 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 28 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 28 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 28 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 28 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 28 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 29 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 29 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 29 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 29 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 29 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 29 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 29 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 30 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 30 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 30 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 30 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 30 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 30 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 30 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 31 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 31 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 31 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 31 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 31 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 31 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 31 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 32 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 32 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 32 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 32 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 32 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 32 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 32 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 33 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 33 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 33 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 33 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 33 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 33 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 33 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 34 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 34 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 34 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 34 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 34 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 34 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 34 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 35 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 35 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 35 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 35 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 35 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 35 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 35 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 36 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 36 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 36 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 36 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 36 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 36 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 36 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 37 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 37 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 37 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 37 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 37 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 37 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 37 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 38 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 38 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 38 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 38 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 38 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 38 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 38 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 39 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 39 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 39 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 39 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 39 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 39 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 39 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 40 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 40 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 40 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 40 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 40 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 40 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 40 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 41 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 41 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 41 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 41 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 41 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 41 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 41 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 42 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 42 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 42 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 42 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 42 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 42 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 42 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 43 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 43 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 43 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 43 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 43 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 43 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 43 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 44 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 44 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 44 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 44 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 44 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 44 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 44 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 45 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 45 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 45 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 45 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 45 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 45 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 45 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 46 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 46 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 46 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 46 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 46 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 46 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 46 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 47 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 47 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 47 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 47 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 47 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 47 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 47 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 48 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 48 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 48 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 48 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 48 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 48 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 48 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 49 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 49 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 49 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 49 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 49 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 49 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 49 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 50 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 50 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 50 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 50 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 50 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 50 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 50 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 51 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 51 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 51 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 51 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 51 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 51 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 51 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 52 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 52 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 52 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 52 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 52 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 52 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 52 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 53 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 53 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 53 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 53 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 53 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 53 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 53 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 54 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 54 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 54 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 54 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 54 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 54 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 54 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 55 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 55 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 55 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 55 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 55 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 55 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 55 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 56 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 56 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 56 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 56 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 56 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 56 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 56 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 57 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 57 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 57 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 57 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 57 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 57 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 57 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 58 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 58 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 58 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 58 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 58 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 58 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 58 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 59 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 59 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 59 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 59 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 59 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 59 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 59 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 60 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 60 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 60 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 60 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 60 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 60 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 60 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 61 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 61 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 61 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 61 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 61 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 61 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 61 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 62 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 62 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 62 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 62 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 62 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 62 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 62 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 63 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 63 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 63 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 63 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 63 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 63 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 63 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 64 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 64 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 64 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 64 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 64 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 64 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 64 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 65 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 65 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 65 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 65 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 65 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 65 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 65 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 66 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 66 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 66 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 66 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 66 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 66 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 66 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 67 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 67 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 67 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 67 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 67 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 67 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 67 stage 6 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 68 stage 0 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 68 stage 1 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 68 stage 2 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 68 stage 3 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 68 stage 4 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 68 stage 5 matching palette",
+      "passed": true
+    },
+    {
+      "test": "berry 68 stage 6 matching palette",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "08e694f6b1accaa103179843a61a4afb617558dd757eae66e3e3c7812649a6a3"
+}
