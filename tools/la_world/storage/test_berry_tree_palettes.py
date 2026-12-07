@@ -26,7 +26,7 @@ for local in [6,7]:
 capture('fixed_razz')
 # Recreate the previous lookup in disposable emulator RAM for the same two trees.
 for obj,sprite in objects:invoke('UpdateSpritePalette',symbols['sObjectEventSpritePalettes']+2*8,sprite)
-frames(1);capture('legacy_razz')
+frames(3);capture('legacy_razz')
 for obj,sprite in objects:invoke('SetBerryTreeGraphics',obj,sprite)
 frames(3)
 obj,sprite=objects[0]
