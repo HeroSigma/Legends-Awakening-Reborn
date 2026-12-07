@@ -1,0 +1,298 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "UPGRADE Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "UPGRADE evolution handler",
+      "passed": true
+    },
+    {
+      "test": "PORYGON EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "PORYGON EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "PORYGON rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "DUBIOUS_DISC Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "DUBIOUS_DISC evolution handler",
+      "passed": true
+    },
+    {
+      "test": "PORYGON2 EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "PORYGON2 EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "PORYGON2 rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "ELECTIRIZER Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "ELECTIRIZER evolution handler",
+      "passed": true
+    },
+    {
+      "test": "ELECTABUZZ EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "ELECTABUZZ EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "ELECTABUZZ rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "MAGMARIZER Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "MAGMARIZER evolution handler",
+      "passed": true
+    },
+    {
+      "test": "MAGMAR EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "MAGMAR EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "MAGMAR rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "PROTECTOR Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "PROTECTOR evolution handler",
+      "passed": true
+    },
+    {
+      "test": "RHYDON EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "RHYDON EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "RHYDON rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "REAPER_CLOTH Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "REAPER_CLOTH evolution handler",
+      "passed": true
+    },
+    {
+      "test": "DUSCLOPS EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "DUSCLOPS EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "DUSCLOPS rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "DRAGON_SCALE Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "DRAGON_SCALE evolution handler",
+      "passed": true
+    },
+    {
+      "test": "SEADRA EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "SEADRA EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "SEADRA rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "PRISM_SCALE Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "PRISM_SCALE evolution handler",
+      "passed": true
+    },
+    {
+      "test": "FEEBAS EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "FEEBAS EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "FEEBAS rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "SACHET Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "SACHET evolution handler",
+      "passed": true
+    },
+    {
+      "test": "SPRITZEE EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "SPRITZEE EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "SPRITZEE rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "WHIPPED_DREAM Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "WHIPPED_DREAM evolution handler",
+      "passed": true
+    },
+    {
+      "test": "SWIRLIX EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "SWIRLIX EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "SWIRLIX rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "METAL_COAT Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "METAL_COAT evolution handler",
+      "passed": true
+    },
+    {
+      "test": "ONIX EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "ONIX EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "ONIX rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "METAL_COAT Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "METAL_COAT evolution handler",
+      "passed": true
+    },
+    {
+      "test": "SCYTHER EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "SCYTHER EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "SCYTHER rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "KINGS_ROCK Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "KINGS_ROCK evolution handler",
+      "passed": true
+    },
+    {
+      "test": "POLIWHIRL EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "POLIWHIRL EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "POLIWHIRL rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "KINGS_ROCK Bag opens party selection",
+      "passed": true
+    },
+    {
+      "test": "KINGS_ROCK evolution handler",
+      "passed": true
+    },
+    {
+      "test": "SLOWPOKE EVO_MODE_ITEM_CHECK",
+      "passed": true
+    },
+    {
+      "test": "SLOWPOKE EVO_MODE_ITEM_USE",
+      "passed": true
+    },
+    {
+      "test": "SLOWPOKE rejects wrong item",
+      "passed": true
+    },
+    {
+      "test": "Everstone still prevents item evolution",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "478e43acc2a0a21db060770c565491648b38dc296ff0b418a1c8b051741f955b"
+}
