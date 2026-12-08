@@ -76,7 +76,7 @@ ChimneyAlliance_Briefing:
     waitmovement LOCALID_LA_BLUE_CHIMNEY
     waitmovement LOCALID_LA_CHIMNEY_CHARIZARD
     turnobject LOCALID_PLAYER, DIR_NORTH
-    turnobject LOCALID_LA_BLUE_CHIMNEY, DIR_WEST
+    turnobject LOCALID_LA_BLUE_CHIMNEY, DIR_SOUTH
     playse SE_PIN
     applymovement LOCALID_LA_BLUE_CHIMNEY, Common_Movement_ExclamationMark
     waitmovement 0

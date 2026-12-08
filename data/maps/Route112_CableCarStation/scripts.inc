@@ -32,6 +32,7 @@ Route112_CableCarStation_EventScript_ExitCableCar::
 Route112_CableCarStation_EventScript_Attendant::
 	lock
 	faceplayer
+	goto_if_unset FLAG_HIDE_ROUTE_112_TEAM_MAGMA, Route112_CableCarStation_AccessBlocked
 	call LegendsBlue_CheckCableBriefing
 	msgbox Route112_CableCarStation_Text_CableCarReadyGetOn, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Route112_CableCarStation_EventScript_RideCableCar
@@ -96,3 +97,10 @@ Route112_CableCarStation_Text_StepThisWay:
 Route112_CableCarStation_Text_RideAnotherTime:
 	.string "Please ride with us another time.$"
 
+
+Route112_CableCarStation_AccessBlocked:
+    msgbox Route112_CableCarStation_Text_AccessBlocked, MSGBOX_DEFAULT
+    release
+    end
+Route112_CableCarStation_Text_AccessBlocked:
+    .string "The station is closed. Those grunts\nare stopping anyone from boarding.$"
