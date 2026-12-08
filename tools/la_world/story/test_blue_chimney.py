@@ -73,7 +73,7 @@ for slot in range(3):
 finish('backup_arrived')
 check('backup_arrived_before_maxie',invoke('VarGet',c['VAR_LA_CHIMNEY_GAUNTLET'])==5)
 # Native Maxie battle and original postbattle/Hoopa scene still complete.
-at('MAP_MT_CHIMNEY',13,7);tap(64);tap(1)
+at('MAP_MT_CHIMNEY',14,7);tap(64);tap(1)
 waitfor(lambda:rd(symbols['gMain']+4)==symbols['BattleMainCB2']|1 and rd(symbols['gBattleMainFunc'])==symbols['HandleTurnActionSelectionState']|1,'maxie_battle')
 wr(symbols['gBattleOutcome'],1,1);wr(symbols['gBattleMainFunc'],symbols['HandleEndTurn_BattleWon']|1)
 finish('summit_aftermath')

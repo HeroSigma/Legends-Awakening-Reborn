@@ -22,6 +22,7 @@
 #include "constants/event_objects.h"
 #include "constants/maps.h"
 #include "constants/map_event_ids.h"
+#include "constants/event_object_movement.h"
 
 static void ApplyNewEncryptionKeyToAllEncryptedData(u32 encryptionKey);
 
@@ -252,6 +253,37 @@ static void RepairSavedCableBlockade(void)
     }
 }
 
+// Existing summit saves also retain Maxie's earlier position away from the machine.
+static void RepairSavedMaxiePosition(void)
+{
+    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_MT_CHIMNEY)
+        || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_MT_CHIMNEY)
+        || FlagGet(FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY)
+        || FlagGet(FLAG_HIDE_MT_CHIMNEY_TEAM_MAGMA))
+        return;
+    const struct MapHeader *map = Overworld_GetMapHeaderByGroupAndId(MAP_GROUP(MAP_MT_CHIMNEY), MAP_NUM(MAP_MT_CHIMNEY));
+    for (u32 i = 0; i < map->events->objectEventCount; i++)
+    {
+        const struct ObjectEventTemplate *target = &map->events->objectEvents[i];
+        if (target->localId != LOCALID_MT_CHIMNEY_MAXIE)
+            continue;
+        SetObjEventTemplateCoords(target->localId, target->x, target->y);
+        SetObjEventTemplateMovementType(target->localId, target->movementType);
+        for (u32 j = 0; j < OBJECT_EVENTS_COUNT; j++)
+        {
+            struct ObjectEvent *obj = &gObjectEvents[j];
+            if (!obj->active || obj->localId != target->localId
+                || obj->mapGroup != MAP_GROUP(MAP_MT_CHIMNEY)
+                || obj->mapNum != MAP_NUM(MAP_MT_CHIMNEY))
+                continue;
+            obj->initialCoords.x = obj->currentCoords.x = obj->previousCoords.x = target->x + 7;
+            obj->initialCoords.y = obj->currentCoords.y = obj->previousCoords.y = target->y + 7;
+            obj->movementType = target->movementType;
+            obj->facingDirection = obj->movementDirection = DIR_EAST;
+        }
+    }
+}
+
 void LoadObjectEvents(void)
 {
     int i;
@@ -275,6 +307,7 @@ void LoadObjectEvents(void)
             gObjectEvents[i].active = TRUE;
     }
     RepairSavedCableBlockade();
+    RepairSavedMaxiePosition();
     SetMinimumOWESpawnTimer();
 }
 

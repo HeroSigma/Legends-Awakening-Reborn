@@ -1,0 +1,43 @@
+"""Maxie beside the machine on fresh entry and Continue; no defeated-actor resurrection."""
+from pathlib import Path
+import json,hashlib,shutil
+R=Path.cwd()
+h=(R/'tools/la_world/story/test_blue_chimney.py').read_text().split('start(0);')[0]
+h=h.replace('names=[',"names=['LOCALID_MT_CHIMNEY_MAXIE','FLAG_HIDE_MT_CHIMNEY_TEAM_MAGMA','DIR_EAST','MOVEMENT_TYPE_FACE_RIGHT',",1)
+exec(compile(h,'helpers','exec'))
+D=R/'docs/fixes/maxie-machine-placement';D.mkdir(parents=True,exist_ok=True)
+start(0);invoke('FlagSet',c['FLAG_LA_RED_DEX_GIFTS']);invoke('VarSet',c['VAR_LA_CHIMNEY_GAUNTLET'],5)
+invoke('FlagClear',c['FLAG_HIDE_MT_CHIMNEY_TEAM_MAGMA']);invoke('FlagClear',c['FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY'])
+at('MAP_MT_CHIMNEY',14,7)
+i=invoke('GetObjectEventIdByLocalIdAndMap',c['LOCALID_MT_CHIMNEY_MAXIE'],c['MAP_MT_CHIMNEY']&255,c['MAP_MT_CHIMNEY']>>8);check('Maxie present',i<16)
+a=symbols['gObjectEvents']+i*36
+xy=lambda:(rd(a+16,2)-7,rd(a+18,2)-7)
+check('Maxie adjacent to machine',xy()==(14,6))
+check('Maxie faces controls',rd(a+24,1)&15==c['DIR_EAST'])
+shutil.copy2(shot('maxie_at_controls'),D/'maxie_at_controls.png')
+for completed in [False,True]:
+ invoke('FlagSet' if completed else 'FlagClear',c['FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY'])
+ for off in [12,16,20]:wr(a+off,20,2);wr(a+off+2,13,2)
+ wr(a+24,0x11,1);wr(a+6,7,1);invoke('SetObjEventTemplateCoords',c['LOCALID_MT_CHIMNEY_MAXIE'],13,6)
+ invoke('SaveObjectEvents');live=bytes(rd(symbols['gObjectEvents']+j,1) for j in range(16*36))
+ invoke('LoadObjectEvents')
+ check('saved position '+str(completed),xy()==((13,6) if completed else (14,6)))
+ check('saved facing '+str(completed),rd(a+24,1)&15==(1 if completed else c['DIR_EAST']))
+ for j,b in enumerate(live):wr(symbols['gObjectEvents']+j,b,1)
+lib.shutdown()
+# The west interaction has its own Archie path; exercise that outcome as well.
+start(0);invoke('FlagSet',c['FLAG_LA_RED_DEX_GIFTS'])
+for badge in range(3):invoke('FlagSet',c['FLAG_BADGE01_GET']+badge)
+for sp in [1,4,7,25,133,155]:invoke('ScriptGiveMon',sp,30,0)
+for name in ['FLAG_LA_BLUE_CHIMNEY_BRIEFED','FLAG_LA_BLUE_CABLE_MET','FLAG_LA_BLUE_CHIMNEY_BOARDED','FLAG_LA_COZMO_BRIEFED']:invoke('FlagSet',c[name])
+invoke('FlagClear',c['FLAG_HIDE_MT_CHIMNEY_TEAM_MAGMA']);invoke('FlagClear',c['FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY'])
+invoke('VarSet',c['VAR_LA_CHIMNEY_GAUNTLET'],5);invoke('VarSet',c['VAR_LA_ASHES_STATE'],2)
+at('MAP_MT_CHIMNEY',13,6);tap(16);tap(1)
+waitfor(lambda:rd(symbols['gMain']+4)==symbols['BattleMainCB2']|1 and rd(symbols['gBattleMainFunc'])==symbols['HandleTurnActionSelectionState']|1,'west_maxie_battle')
+wr(symbols['gBattleOutcome'],1,1);wr(symbols['gBattleMainFunc'],symbols['HandleEndTurn_BattleWon']|1)
+finish('west_maxie_aftermath')
+check('west interaction completes',flag('FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY'))
+check('west player remains clear of arriving allies',pos()==(13,6))
+lib.shutdown()
+(D/'validation.json').write_text(json.dumps(dict(checks=checks,user_save_loaded=False,rom_sha256=hashlib.sha256((R/'pokeemerald.gba').read_bytes()).hexdigest()),indent=2)+'\n')
+print('PASS',len(checks),'Maxie placement checks',flush=True)

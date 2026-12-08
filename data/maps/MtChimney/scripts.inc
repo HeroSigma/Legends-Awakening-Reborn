@@ -63,6 +63,7 @@ MtChimney_MaxieStart:
 	closemessage
 	delay 30
 	fadescreenswapbuffers FADE_TO_BLACK
+	call_if_eq VAR_FACING, DIR_NORTH, MtChimney_AlignAfterMaxieNorth
 	removeobject LOCALID_MT_CHIMNEY_MAXIE
 	removeobject LOCALID_MT_CHIMNEY_MAGMA_GRUNT_1
 	removeobject LOCALID_MT_CHIMNEY_TABITHA
@@ -179,9 +180,11 @@ MtChimney_Movement_ArchieApproachPlayerEast:
 	walk_up
 	walk_up
 	walk_right
+	walk_right
 	step_end
 
 MtChimney_Movement_ArchieExitEast:
+	walk_left
 	walk_left
 	walk_down
 	walk_down
@@ -828,3 +831,11 @@ ChimneyVillains_Text_PlayerMissing:
 
 ChimneyVillains_Text_ArchieWithdrawal:
     .string "You've got nerve, kid. Keep it when\nthe next crossing opens.\pAqua! Back to the trail!$"
+
+MtChimney_AlignAfterMaxieNorth:
+    applymovement LOCALID_PLAYER, MtChimney_Movement_AlignAfterMaxieNorth
+    waitmovement 0
+    return
+MtChimney_Movement_AlignAfterMaxieNorth:
+    walk_left
+    step_end

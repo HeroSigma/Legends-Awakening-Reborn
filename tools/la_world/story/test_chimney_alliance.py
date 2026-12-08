@@ -44,7 +44,7 @@ for n,xy in [('LOCALID_LA_CHIMNEY_RED',(26,20)),('LOCALID_LA_CHIMNEY_PIKACHU',(2
 print(shot('chimney_alliance_arrived'),flush=True)
 at('MAP_MT_CHIMNEY',25,22);finish('stage5_reload')
 check('no_replayed_gauntlet',progress()==5)
-at('MAP_MT_CHIMNEY',13,7);tap(64);tap(1);waitfor(battle,'maxie')
+at('MAP_MT_CHIMNEY',14,7);tap(64);tap(1);waitfor(battle,'maxie')
 wr(symbols['gBattleOutcome'],1,1);wr(symbols['gBattleMainFunc'],symbols['HandleEndTurn_BattleWon']|1)
 finish('full_summit_aftermath')
 check('native_completion',flag('FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY'))

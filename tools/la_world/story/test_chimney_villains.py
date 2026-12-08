@@ -29,7 +29,7 @@ for n,speaker in [('MtChimney_Text_TabithaIntro','SP_NAME_MAGMA_TABITHA'),('MtCh
 def seen(n):
  pre=bytes(rd(symbols[n]+i,1) for i in range(16));return pre in bytes(rd(symbols['gStringVar4']+i,1) for i in range(48))
 def speaker(n):return rd(symbols['gSpeakerName'])==rd(symbols['gSpeakerNamesTable']+c[n]*4)
-at('MAP_MT_CHIMNEY',13,7);tap(64);frames(20);tap(1)
+at('MAP_MT_CHIMNEY',14,7);tap(64);frames(20);tap(1)
 for label,sp in [('ChimneyVillains_Text_PlayerDemand','SP_NAME_PLAYER'),('ChimneyVillains_Text_MaxieChallenge','SP_NAME_MAXIE')]:
  waitfor(lambda:seen(label),label);check('active_speaker_'+label,speaker(sp));frames(160);print(shot(label),flush=True)
 waitfor(lambda:rd(symbols['gMain']+4)==symbols['BattleMainCB2']|1 and rd(symbols['gBattleMainFunc'])==symbols['HandleTurnActionSelectionState']|1,'maxie_battle')

@@ -1,0 +1,58 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "Maxie present",
+      "passed": true
+    },
+    {
+      "test": "Maxie adjacent to machine",
+      "passed": true
+    },
+    {
+      "test": "Maxie faces controls",
+      "passed": true
+    },
+    {
+      "test": "saved position False",
+      "passed": true
+    },
+    {
+      "test": "saved facing False",
+      "passed": true
+    },
+    {
+      "test": "saved position True",
+      "passed": true
+    },
+    {
+      "test": "saved facing True",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "west interaction completes",
+      "passed": true
+    },
+    {
+      "test": "west player remains clear of arriving allies",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "66d2201f86b1e60907a6d2a0c0d1eca077711276488fa6ab414c2919a69b1fed"
+}
