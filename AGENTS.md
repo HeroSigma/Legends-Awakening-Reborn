@@ -212,3 +212,7 @@ existing one-time receipt flags. Trial quest rewards remain independent.
 ## Plate guardian chain and Arceus audience
 
 User says Porymap is always closed; do not routinely ask them to close it again without evidence it is running. The guardian manifest is data/legends_plate_guardians.json, with existing receipt indices unchanged. FLAG_TEMP_13 controls the one guardian per site; Spear Pillar also reserves TEMP_14 for the apparition and VAR_TEMP_1 for its audience trigger. FLAG_UNUSED_0x91B is FLAG_LA_MET_ARCEUS, separate from Birch's Legend Plate awakening. Postgame Sinnoh guardians retain the League and existing rift seals. No Arceus capture or gift is part of this brief telepathic meeting.
+
+## Rival ace level advantage (2026-12-07)
+
+Named rival aces use min(100, current player level cap + 1). This applies only to slot 5 of Brendan/May route teams, Wally teams, Red, Leaf/Green, Silver's Rustboro team and Barry's Route 110 team. Other slots and non-rival trainers retain existing scaling. Use LegendsTrainer_MemberLegalForTrainer for contextual trainer audits; generic MemberLegal remains strict. Build legal species and moves at the ace's actual level. Player EXP caps and Wally's post-League Flygon progression remain unchanged. May's Chimney field evolution uses the same ace level.

@@ -217,10 +217,21 @@ bool32 LegendsTrainer_MoveLegal(u32 species,u32 level,u32 move)
     return FALSE;
 }
 
-bool32 LegendsTrainer_MemberLegal(const struct TrainerMon *mon)
+// Only the signature slot of named rivals gets the one-level advantage.
+bool32 LegendsTrainer_IsRival(u32 trainerId)
+{
+    return (trainerId >= TRAINER_BRENDAN_ROUTE_103_MUDKIP && trainerId <= TRAINER_MAY_ROUTE_119_TORCHIC)
+        || trainerId == TRAINER_WALLY_VR_1
+        || trainerId == TRAINER_WALLY_MAUVILLE
+        || (trainerId >= TRAINER_WALLY_VR_2 && trainerId <= TRAINER_WALLY_VR_5)
+        || trainerId == TRAINER_RED || trainerId == TRAINER_LEAF
+        || trainerId == TRAINER_SILVER_RUSTBORO || trainerId == TRAINER_BARRY_ROUTE_110;
+}
+
+static bool32 MemberLegalAtCeiling(const struct TrainerMon *mon, u32 ceiling)
 {
     bool32 ability=FALSE;
-    if (!mon->species || mon->species>=NUM_SPECIES || !mon->lvl || mon->lvl>GetCurrentLevelCap())
+    if (!mon->species || mon->species>=NUM_SPECIES || !mon->lvl || mon->lvl>ceiling)
         return FALSE;
     for (u32 i=0;i<NUM_ABILITY_SLOTS;i++)
         if (gSpeciesInfo[mon->species].abilities[i]==mon->ability) ability=TRUE;
@@ -245,6 +256,18 @@ bool32 LegendsTrainer_MemberLegal(const struct TrainerMon *mon)
         for (u32 j=0;j<i;j++) if (mon->moves[j]==mon->moves[i]) return FALSE;
     }
     return TRUE;
+}
+
+bool32 __attribute__((noinline)) LegendsTrainer_MemberLegal(const struct TrainerMon *mon)
+{
+    return MemberLegalAtCeiling(mon, GetCurrentLevelCap());
+}
+
+bool32 __attribute__((noinline)) LegendsTrainer_MemberLegalForTrainer(u32 trainerId, u32 slot, const struct TrainerMon *mon)
+{
+    if (slot == PARTY_SIZE - 1 && LegendsTrainer_IsRival(trainerId))
+        return MemberLegalAtCeiling(mon, min(MAX_LEVEL, GetCurrentLevelCap() + 1));
+    return LegendsTrainer_MemberLegal(mon);
 }
 
 // Role palettes are ordered, deterministic move preferences. Every candidate is
@@ -514,10 +537,15 @@ const struct Trainer *LegendsTrainer_Get(u16 trainerId,const struct Trainer *bas
         level = LegendsTrainer_ScaledLevel(routeBase);
     }
     for (u32 i=0;i<PARTY_SIZE;i++)
-        BuildMember(&team[i],wallyRematch && i==5 ? wallyAce : profile->species[i],level>(i%3)?level-(i==5?0:i%3):1,profile->theme,i,doubles,profile->shinyAce && i==5);
+    {
+        u32 memberLevel = level > (i % 3) ? level - (i == 5 ? 0 : i % 3) : 1;
+        if (i == PARTY_SIZE - 1 && LegendsTrainer_IsRival(trainerId))
+            memberLevel = min(MAX_LEVEL, cap + 1);
+        BuildMember(&team[i],wallyRematch && i==5 ? wallyAce : profile->species[i],memberLevel,profile->theme,i,doubles,profile->shinyAce && i==5);
+    }
     ApplyGimmick(gimmick,team);
     for (u32 i=0;i<PARTY_SIZE;i++)
-        if (!LegendsTrainer_MemberLegal(&team[i])) return base;
+        if (!LegendsTrainer_MemberLegalForTrainer(trainerId, i, &team[i])) return base;
     trainer->party=team;
     trainer->partySize=PARTY_SIZE;
     trainer->poolSize=0;

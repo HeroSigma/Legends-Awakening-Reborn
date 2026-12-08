@@ -18,7 +18,7 @@ for badges in range(9):
   tid=ids[key];t=invoke('LegendsTrainer_Get',tid,base+tid*ts)
   check('expanded_'+str((badges,key)),t!=base+tid*ts)
   team=rd(t+po)
-  for j in range(6):check('legal_'+str((badges,key,j)),invoke('LegendsTrainer_MemberLegal',team+j*ms)==1)
+  for j in range(6):check('legal_'+str((badges,key,j)),invoke('LegendsTrainer_MemberLegalForTrainer',tid,j,team+j*ms)==1)
   check('authored_ace_'+key,manifest[key]['species']==align_ace(key,manifest[key]['species']))
  if badges<8:invoke('FlagSet',c['FLAG_BADGE01_GET']+badges)
 # Same cached trainer, same cap: changing League state must still switch Wally's ace.

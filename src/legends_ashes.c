@@ -194,7 +194,7 @@ const u8 *LegendsAshes_PrepareGruntApproach(const u8 *script)
 void LegendsChimney_SetGraphics(void)
 {
     VarSet(VAR_OBJ_GFX_ID_C, GetGraphicsIdForMon(SPECIES_PIKACHU, TRUE, FALSE));
-    u32 cap = GetCurrentLevelCap();
+    u32 cap = min(MAX_LEVEL, GetCurrentLevelCap() + 1);
     enum Species mayPartner = cap >= 36 ? SPECIES_BLAZIKEN : cap >= 16 ? SPECIES_COMBUSKEN : SPECIES_TORCHIC;
     VarSet(VAR_OBJ_GFX_ID_B, GetGraphicsIdForMon(mayPartner, TRUE, FALSE));
 }
