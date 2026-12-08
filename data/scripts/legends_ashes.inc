@@ -239,15 +239,99 @@ LegendsAshes_SaffronFrame:
 LegendsAshes_SaffronArrival::
     lockall
     setvar VAR_TEMP_0, 1
-    setflag FLAG_LA_PAST_SAFFRON_ARRIVED
-    turnobject LOCALID_PLAYER, DIR_NORTH
+    applymovement LOCALID_PLAYER, Ashes_Movement_ArrivalLookAround
+    waitmovement 0
     setspeaker SP_NAME_PLAYER
-    msgbox Ashes_Text_Saffron, MSGBOX_DEFAULT
+    msgbox Ashes_Text_WhereAreWe, MSGBOX_DEFAULT
+    closemessage
+    applymovement LOCALID_PLAYER, Ashes_Movement_ReadLeftSign
+    waitmovement 0
+    setspeaker SP_NAME_NONE
+    msgbox LegendsPastSaffron_Sign_4_Text, MSGBOX_DEFAULT
+    closemessage
+    playse SE_PIN
+    applymovement LOCALID_PLAYER, Ashes_Movement_RecognizeSilph
+    waitmovement 0
+    setspeaker SP_NAME_PLAYER
+    msgbox Ashes_Text_SilphKanto, MSGBOX_DEFAULT
+    closemessage
+    playse SE_POKENAV_ON
+    delay 20
+    playse SE_POKENAV_CALL
+    setspeaker SP_NAME_PLAYER
+    msgbox Ashes_Text_TryCallingMay, MSGBOX_DEFAULT
+    closemessage
+    delay 40
+    playse SE_POKENAV_HANG_UP
+    setspeaker SP_NAME_NONE
+    msgbox Ashes_Text_CallFailed, MSGBOX_DEFAULT
+    setspeaker SP_NAME_PLAYER
+    msgbox Ashes_Text_NoConnection, MSGBOX_DEFAULT
+    closemessage
+    playse SE_PIN
+    applymovement LOCALID_LA_PAST_CITY_5, Common_Movement_ExclamationMark
+    waitmovement 0
+    applymovement LOCALID_LA_PAST_CITY_5, Ashes_Movement_EntranceGuardApproach
+    waitmovement 0
+    turnobject LOCALID_PLAYER, DIR_EAST
     setspeaker SP_NAME_TEAM_ROCKET
+    msgbox Ashes_Text_EntranceGuard, MSGBOX_DEFAULT
+    setspeaker SP_NAME_PLAYER
+    msgbox Ashes_Text_EntranceStandGround, MSGBOX_DEFAULT
+    closemessage
+    setvar VAR_LA_SILPH_OPPONENT, 1
+    cleartrainerflag TRAINER_GRUNT_UNUSED
+    trainerbattle_no_intro TRAINER_GRUNT_UNUSED, Ashes_Text_EntranceGuardDefeat
+    setflag FLAG_LA_PAST_SAFFRON_ARRIVED
+    setspeaker SP_NAME_TEAM_ROCKET
+    msgbox Ashes_Text_EntranceGuardAlarm, MSGBOX_DEFAULT
+    closemessage
+    playse SE_POKENAV_CALL
+    delay 30
     msgbox Ashes_Text_LockdownShout, MSGBOX_DEFAULT
+    closemessage
+    playse SE_POKENAV_HANG_UP
+    applymovement LOCALID_LA_PAST_CITY_5, Ashes_Movement_EntranceGuardRetreat
+    waitmovement 0
     setspeaker SP_NAME_PLAYER
     msgbox Ashes_Text_InsideSilph, MSGBOX_DEFAULT
     goto LegendsAshes_End
+
+Ashes_Movement_ArrivalLookAround:
+    face_left
+    delay_16
+    face_right
+    delay_16
+    face_up
+    delay_16
+    step_end
+Ashes_Movement_ReadLeftSign:
+    walk_left
+    walk_left
+    walk_left
+    walk_left
+    face_up
+    step_end
+Ashes_Movement_RecognizeSilph:
+    jump_in_place_up
+    step_end
+Ashes_Movement_EntranceGuardApproach:
+    walk_down
+    walk_left
+    walk_left
+    walk_left
+    walk_left
+    face_left
+    step_end
+Ashes_Movement_EntranceGuardRetreat:
+    walk_right
+    walk_right
+    walk_right
+    walk_right
+    walk_up
+    face_down
+    step_end
+
 LegendsAshes_Lockdown::
     lockall
     setspeaker SP_NAME_PLAYER
@@ -551,12 +635,28 @@ Ashes_Text_MayStay:
     .string "I will. And if it feels wrong,\nyou come straight back.$"
 Ashes_Text_FollowHoopa:
     .string "Follow Hoopa through the golden ring?\nYour team will be healed first.$"
-Ashes_Text_Saffron:
-    .string "Saffron City… The Silph sign!\nThis must be where Wally called from.\pRockets on every street.\nEveryone else must be hiding.$"
+Ashes_Text_WhereAreWe:
+    .string "Where…? This isn't Mt. Chimney.\nHoopa, where did you bring us?$"
+Ashes_Text_SilphKanto:
+    .string "Silph! Kanto?!\pWe crossed all the way to Kanto?\nThis is where Wally called from!$"
+Ashes_Text_TryCallingMay:
+    .string "May? Red? Can you hear me?\nI'm outside Silph in Kanto!$"
+Ashes_Text_CallFailed:
+    .string "The call won't connect.$"
+Ashes_Text_NoConnection:
+    .string "Nothing… I can't reach anyone.\nSomething's wrong with the signal.$"
+Ashes_Text_EntranceGuard:
+    .string "Hey! You weren't here a moment ago!\pPut that device away.\nNobody gets near Silph!$"
+Ashes_Text_EntranceStandGround:
+    .string "My friend's in there.\nI'm not leaving without him.$"
+Ashes_Text_EntranceGuardDefeat:
+    .string "What?! I wasn't ready for that!$"
+Ashes_Text_EntranceGuardAlarm:
+    .string "This is the front entrance!\nAn intruder just took out my team!\pSeal the streets!\nTell the Boss we've got trouble!$"
 Ashes_Text_LockdownShout:
-    .string "All personnel remain indoors!\nSilph is under Rocket control!$"
+    .string "All units! An intruder at Silph!\nKeep every exit sealed!$"
 Ashes_Text_InsideSilph:
-    .string "Black uniforms. The R on their chests.\nWally described this.\pI need to find him inside.$"
+    .string "So much for slipping in quietly.\pWally, hold on.\nI'm coming.$"
 Ashes_Text_Lockdown:
     .string "Rocket has the streets locked down.\nWally's lead points to Silph.$"
 Ashes_Text_WallyReunion:

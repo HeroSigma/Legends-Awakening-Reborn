@@ -54,6 +54,7 @@ LegendsPastSaffron_Guard_5::
     lockall
     faceplayer
     setspeaker SP_NAME_TEAM_ROCKET
+    goto_if_set FLAG_LA_PAST_SAFFRON_ARRIVED, LegendsPastSaffron_EntranceGuardAlerted
     msgbox LegendsPastSaffron_Guard_5_Text, MSGBOX_DEFAULT
     goto LegendsAshes_End
 
@@ -1309,3 +1310,9 @@ LegendsPastSilph_F11_NPC3_Victory::
 LegendsPastSilph_F11_NPC5_Victory::
     setflag 0x29E
     goto LegendsAshes_End
+
+LegendsPastSaffron_EntranceGuardAlerted:
+    msgbox LegendsPastSaffron_EntranceGuardAlerted_Text, MSGBOX_DEFAULT
+    goto LegendsAshes_End
+LegendsPastSaffron_EntranceGuardAlerted_Text:
+    .string "I've called it in! Every Rocket\nin Silph knows you're coming!$"

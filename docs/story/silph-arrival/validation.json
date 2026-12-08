@@ -1,0 +1,958 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_AcceptHoopa 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_AcceptHoopa 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_AdminDone 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_AdminDone 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_AdminGate 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_AdminGate 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Ariana 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Ariana 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Ariana 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_ArianaAfter 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_ArianaAfter 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_ArianaDefeat 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BackHoenn 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BackHoenn 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BackHoenn 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BirchNext 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BirchNext 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BirchNext 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BirchNext 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BirchNext 4",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BirchNext 5",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BirchReturn 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BlockTheft 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_BlockTheft 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Calibration 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Calibration 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Calibration 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Calibration 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Calibration 4",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Calibration 5",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_CallFailed 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Echo 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Echo 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EntranceGuard 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EntranceGuard 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EntranceGuard 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EntranceGuardAlarm 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EntranceGuardAlarm 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EntranceGuardAlarm 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EntranceGuardAlarm 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EntranceGuardDefeat 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EntranceStandGround 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EntranceStandGround 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EscapeTogether 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_EscapeTogether 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_ExitSealed 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FamilySafe 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FamilySafe 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FamilySafe 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryAnswer 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryAnswer 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryAnswer 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryAnswer 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryChallenge 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryChallenge 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryChallenge 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryChallenge 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryVeteran 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryVeteran 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryVeteran 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryVeteran 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryWelcome 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryWelcome 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryWelcome 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FlanneryWelcome 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FollowHoopa 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_FollowHoopa 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_GruntDefeat 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaFull 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaFull 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaFull 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaJoined 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaJoined 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaJoined 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaReady 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaReady 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaRescue 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaRescue 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaReturns 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaReturns 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaReturns 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaWaiting 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaWaiting 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_HoopaWaiting 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_InThePast 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_InThePast 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_InThePast 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_InsideSilph 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_InsideSilph 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_InsideSilph 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Lockdown 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Lockdown 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_LockdownShout 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_LockdownShout 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MaxieExpansion 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MaxieExpansion 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MaxieExpansion 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MaxieExpansion 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MaxieResponse 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MaxieResponse 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MaxieResponse 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MaxieResponse 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayCozmo 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayCozmo 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayLeave 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayLeave 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayLeave 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayPlan 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayPlan 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayPortalChoice 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayPortalChoice 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayPortalChoice 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayPortalChoice 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayProtectCozmo 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayProtectCozmo 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayPursue 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayPursue 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayPursue 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayPursue 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayStay 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MayStay 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MaySummitWork 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MaySummitWork 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Meteorite 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Meteorite 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Meteorite 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Meteorite 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Meteorite 4",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Meteorite 5",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MountainNext 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_MountainNext 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_NoConnection 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_NoConnection 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_North 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_North 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_North 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PastGiovanni 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PastGiovanni 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PastIntruder 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Petrel 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Petrel 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Petrel 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PetrelAfter 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PetrelAfter 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PetrelDefeat 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PortalPlan 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PortalPlan 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PresentGiovanni 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PresentGiovanni 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PresentGiovanni 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PresentGiovanni 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PresentGiovanni 4",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PresentGiovanni 5",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PresentOrders 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PresentOrders 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_PresentOrders 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Residual 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Residual 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Residual 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Residual 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Resonance 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Resonance 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Resonance 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_Resonance 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_RocketDefeat 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_RocketDone 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_RocketDone 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_RocketGuard 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_RocketGuard 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_SilphKanto 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_SilphKanto 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_SilphKanto 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_SummitFlicker 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_SummitFlicker 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TabithaEscape 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TabithaEscape 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TabithaTheft 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TabithaTheft 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TabithaTheft 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TabithaTheft 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TellBirchTime 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TellBirchTime 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TellBirchTime 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TellBirchTime 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TellBirchTime 4",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TellBirchTime 5",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TryCallingMay 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TryCallingMay 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_TwoGiovannis 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyCoverStairs 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyCoverStairs 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyCoverStairs 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyCoverStairs 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyCoverStairs 4",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyCoverStairs 5",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyFragment 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyFragment 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyFragment 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyFragment 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyHome 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyHome 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyHome 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyPastHints 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyPastHints 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyPastHints 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyReunion 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyReunion 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyReunion 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyReunion 4",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyRoof 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyWait 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyWait 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyWait 2",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WallyWait 3",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WeReachedHim 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WeReachedHim 1",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WhereAreWe 0",
+      "passed": true
+    },
+    {
+      "test": "line fit Ashes_Text_WhereAreWe 1",
+      "passed": true
+    },
+    {
+      "test": "line fit LegendsPastSaffron_EntranceGuardAlerted_Text 0",
+      "passed": true
+    },
+    {
+      "test": "line fit LegendsPastSaffron_EntranceGuardAlerted_Text 1",
+      "passed": true
+    },
+    {
+      "test": "looks around at landing",
+      "passed": true
+    },
+    {
+      "test": "walks to real left sign",
+      "passed": true
+    },
+    {
+      "test": "recognizes Silph after jump",
+      "passed": true
+    },
+    {
+      "test": "call before confrontation",
+      "passed": true
+    },
+    {
+      "test": "arrival not completed before battle",
+      "passed": true
+    },
+    {
+      "test": "guard beside player",
+      "passed": true
+    },
+    {
+      "test": "entrance uses Rocket profile",
+      "passed": true
+    },
+    {
+      "test": "no completion from entering battle",
+      "passed": true
+    },
+    {
+      "test": "alarm follows victory",
+      "passed": true
+    },
+    {
+      "test": "guard clears path after radio",
+      "passed": true
+    },
+    {
+      "test": "player remains at sign",
+      "passed": true
+    },
+    {
+      "test": "completed arrivals do not replay",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "loss keeps arrival pending",
+      "passed": true
+    },
+    {
+      "test": "arrival can retry after loss",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "79d9bd82eace1b0a002d5993dbf0886e4c7a72e0d109c6b5527910be882b47e1"
+}
