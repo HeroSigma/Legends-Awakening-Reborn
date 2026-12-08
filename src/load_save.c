@@ -20,6 +20,8 @@
 #include "agb_flash.h"
 #include "event_data.h"
 #include "constants/event_objects.h"
+#include "constants/maps.h"
+#include "constants/map_event_ids.h"
 
 static void ApplyNewEncryptionKeyToAllEncryptedData(u32 encryptionKey);
 
@@ -221,6 +223,35 @@ void SaveObjectEvents(void)
     }
 }
 
+// Older batteries retain the pre-fix Route 112 guard positions even when
+// Continue refreshes scripts. Repair this blockade before recreating sprites.
+static void RepairSavedCableBlockade(void)
+{
+    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_ROUTE112)
+        || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_ROUTE112)
+        || FlagGet(FLAG_HIDE_ROUTE_112_TEAM_MAGMA))
+        return;
+
+    const struct MapHeader *map = Overworld_GetMapHeaderByGroupAndId(MAP_GROUP(MAP_ROUTE112), MAP_NUM(MAP_ROUTE112));
+    for (u32 guard = 0; guard < map->events->objectEventCount; guard++)
+    {
+        const struct ObjectEventTemplate *target = &map->events->objectEvents[guard];
+        if (target->localId != LOCALID_ROUTE112_GRUNT_1 && target->localId != LOCALID_ROUTE112_GRUNT_2)
+            continue;
+        SetObjEventTemplateCoords(target->localId, target->x, target->y);
+        for (u32 i = 0; i < OBJECT_EVENTS_COUNT; i++)
+        {
+            struct ObjectEvent *obj = &gObjectEvents[i];
+            if (!obj->active || obj->localId != target->localId
+                || obj->mapGroup != MAP_GROUP(MAP_ROUTE112)
+                || obj->mapNum != MAP_NUM(MAP_ROUTE112))
+                continue;
+            obj->initialCoords.x = obj->currentCoords.x = obj->previousCoords.x = target->x + 7;
+            obj->initialCoords.y = obj->currentCoords.y = obj->previousCoords.y = target->y + 7;
+        }
+    }
+}
+
 void LoadObjectEvents(void)
 {
     int i;
@@ -243,6 +274,7 @@ void LoadObjectEvents(void)
             gObjectEvents[i].graphicsId & OBJ_EVENT_MON)
             gObjectEvents[i].active = TRUE;
     }
+    RepairSavedCableBlockade();
     SetMinimumOWESpawnTimer();
 }
 

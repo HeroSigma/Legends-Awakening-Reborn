@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "closed station door 28",
+      "passed": true
+    },
+    {
+      "test": "closed station door 29",
+      "passed": true
+    },
+    {
+      "test": "closed attendant stays inside",
+      "passed": true
+    },
+    {
+      "test": "authorized station entry",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "guard starts sight battle LOCALID_MT_CHIMNEY_MAGMA_GRUNT_1",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "guard starts sight battle LOCALID_MT_CHIMNEY_TABITHA",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "1d0554af6bafe9f05374e016333dc13b042fd4dc9430ee6248121da2ec9564df"
+}
