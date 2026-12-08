@@ -1,0 +1,80 @@
+[
+  {
+    "map": "Kanto_Route10",
+    "local_id": "LOCALID_ROUTE10_RIFT_KIRLIA",
+    "old_script": "PowerPlantRift_Wally",
+    "script": "LegendsAces_PowerPlant"
+  },
+  {
+    "map": "LittlerootTown_ProfessorBirchsLab",
+    "local_id": "LOCALID_LA_LAB_PIKACHU",
+    "old_script": "LegendsArc_PikachuTalk",
+    "script": "LegendsAces_Interact"
+  },
+  {
+    "map": "Kanto_SilphCo_11F",
+    "local_id": "LOCALID_ASHES_MEWTWO",
+    "old_script": "LegendsAshes_TwoGiovannis",
+    "script": "LegendsAces_Mewtwo"
+  },
+  {
+    "map": "Kanto_SilphCo_11F",
+    "local_id": "LOCALID_ASHES_ROOF_KIRLIA",
+    "old_script": "0",
+    "script": "LegendsAces_Interact"
+  },
+  {
+    "map": "Route101",
+    "local_id": "LOCALID_ROUTE101_RED_PIKACHU",
+    "old_script": "0x0",
+    "script": "LegendsAces_Interact"
+  },
+  {
+    "map": "MauvilleCity_Gym",
+    "local_id": "LOCALID_MAUVILLE_RIFT_KIRLIA",
+    "old_script": "MauvilleRift_Wally",
+    "script": "LegendsAces_Mauville"
+  },
+  {
+    "map": "Route102",
+    "local_id": "LOCALID_LA_ROUTE102_RALTS",
+    "old_script": "0x0",
+    "script": "LegendsAces_Interact"
+  },
+  {
+    "map": "MtChimney",
+    "local_id": "LOCALID_LA_CHIMNEY_PIKACHU",
+    "old_script": "ChimneyAlliance_PikachuTalk",
+    "script": "LegendsAces_Interact"
+  },
+  {
+    "map": "MtChimney",
+    "local_id": "LOCALID_LA_CHIMNEY_CHARIZARD",
+    "old_script": "ChimneyAlliance_AceTalk",
+    "script": "LegendsAces_Interact"
+  },
+  {
+    "map": "MtChimney",
+    "local_id": "LOCALID_LA_CHIMNEY_SHARPEDO",
+    "old_script": "ChimneyAlliance_AceTalk",
+    "script": "LegendsAces_Interact"
+  },
+  {
+    "map": "MtChimney",
+    "local_id": "LOCALID_LA_CHIMNEY_CAMERUPT",
+    "old_script": "ChimneyAlliance_AceTalk",
+    "script": "LegendsAces_Interact"
+  },
+  {
+    "map": "MtChimney",
+    "local_id": "LOCALID_LA_CHIMNEY_MAY_PARTNER",
+    "old_script": "ChimneyAlliance_AceTalk",
+    "script": "LegendsAces_Interact"
+  },
+  {
+    "map": "Route103",
+    "local_id": "LOCALID_LA_ROUTE103_PIKACHU",
+    "old_script": "LegendsArc_Route103Meeting",
+    "script": "LegendsAces_Route103"
+  }
+]

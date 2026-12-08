@@ -1,0 +1,654 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "BLASTOISE exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "BLASTOISE nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "BLAZIKEN exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "BLAZIKEN nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "BOUFFALANT exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "BOUFFALANT nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "CAMERUPT exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "CAMERUPT nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "CAMERUPT_MEGA exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "CAMERUPT_MEGA nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "CHARIZARD exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "CHARIZARD nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "CINDERACE exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "CINDERACE nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "COMBUSKEN exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "COMBUSKEN nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "DECIDUEYE exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "DECIDUEYE nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "DECIDUEYE_HISUI exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "DECIDUEYE_HISUI nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "DELPHOX exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "DELPHOX nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "DRAGONITE exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "DRAGONITE nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "DUBWOOL exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "DUBWOOL nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "EEVEE exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "EEVEE nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "EMBOAR exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "EMBOAR nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "EMPOLEON exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "EMPOLEON nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "FERALIGATR exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "FERALIGATR nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "FLYGON exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "FLYGON nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "FOONGUS exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "FOONGUS nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "GALLADE exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "GALLADE nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "GARCHOMP exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "GARCHOMP nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "GARDEVOIR exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "GARDEVOIR nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "GLIMMORA exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "GLIMMORA nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "GRENINJA exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "GRENINJA nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "GROVYLE exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "GROVYLE nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "GYARADOS exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "GYARADOS nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "GYARADOS_MEGA exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "GYARADOS_MEGA nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "HATTERENE exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "HATTERENE nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "HAXORUS exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "HAXORUS nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "HOUNDOOM exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "HOUNDOOM nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "HYDREIGON exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "HYDREIGON nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "INCINEROAR exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "INCINEROAR nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "INFERNAPE exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "INFERNAPE nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "KANGASKHAN exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "KANGASKHAN nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "KIRLIA exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "KIRLIA nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "KLINKLANG exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "KLINKLANG nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "MARSHTOMP exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "MARSHTOMP nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "MEGANIUM exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "MEGANIUM nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "METAGROSS exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "METAGROSS nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "MEWTWO exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "MEWTWO nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "MILOTIC exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "MILOTIC nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "MORPEKO_FULL_BELLY exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "MORPEKO_FULL_BELLY nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "MUDKIP exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "MUDKIP nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "MUSHARNA exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "MUSHARNA nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "NIHILEGO exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "NIHILEGO nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "PERSIAN exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "PERSIAN nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "PIKACHU exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "PIKACHU nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "PROBOPASS exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "PROBOPASS nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "RAICHU_ALOLA exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "RAICHU_ALOLA nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "RALTS exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "RALTS nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "RILLABOOM exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "RILLABOOM nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "SAMUROTT exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "SAMUROTT nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "SAMUROTT_HISUI exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "SAMUROTT_HISUI nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "SCEPTILE exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "SCEPTILE nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "SERPERIOR exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "SERPERIOR nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "SHARPEDO exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "SHARPEDO nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "SHARPEDO_MEGA exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "SHARPEDO_MEGA nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "SILVALLY exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "SILVALLY nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "STOUTLAND exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "STOUTLAND nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "SWAMPERT exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "SWAMPERT nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "TORCHIC exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "TORCHIC nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "TORTERRA exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "TORTERRA nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "TREECKO exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "TREECKO nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "TYPHLOSION exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "TYPHLOSION nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "VOLCARONA exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "VOLCARONA nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "WEAVILE exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "WEAVILE nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "ZOROARK exact visible cry species",
+      "passed": true
+    },
+    {
+      "test": "ZOROARK nonempty short voice",
+      "passed": true
+    },
+    {
+      "test": "TORCHIC variable graphic resolution",
+      "passed": true
+    },
+    {
+      "test": "COMBUSKEN variable graphic resolution",
+      "passed": true
+    },
+    {
+      "test": "BLAZIKEN variable graphic resolution",
+      "passed": true
+    },
+    {
+      "test": "PIKACHU displays message and waits",
+      "passed": true
+    },
+    {
+      "test": "PIKACHU greeting restores controls",
+      "passed": true
+    },
+    {
+      "test": "CHARIZARD displays message and waits",
+      "passed": true
+    },
+    {
+      "test": "CHARIZARD greeting restores controls",
+      "passed": true
+    },
+    {
+      "test": "KIRLIA displays message and waits",
+      "passed": true
+    },
+    {
+      "test": "KIRLIA greeting restores controls",
+      "passed": true
+    },
+    {
+      "test": "SHARPEDO_MEGA displays message and waits",
+      "passed": true
+    },
+    {
+      "test": "SHARPEDO_MEGA greeting restores controls",
+      "passed": true
+    },
+    {
+      "test": "COMBUSKEN displays message and waits",
+      "passed": true
+    },
+    {
+      "test": "COMBUSKEN greeting restores controls",
+      "passed": true
+    },
+    {
+      "test": "Kanto_Route10 LOCALID_ROUTE10_RIFT_KIRLIA linked",
+      "passed": true
+    },
+    {
+      "test": "LittlerootTown_ProfessorBirchsLab LOCALID_LA_LAB_PIKACHU linked",
+      "passed": true
+    },
+    {
+      "test": "Kanto_SilphCo_11F LOCALID_ASHES_MEWTWO linked",
+      "passed": true
+    },
+    {
+      "test": "Kanto_SilphCo_11F LOCALID_ASHES_ROOF_KIRLIA linked",
+      "passed": true
+    },
+    {
+      "test": "Route101 LOCALID_ROUTE101_RED_PIKACHU linked",
+      "passed": true
+    },
+    {
+      "test": "MauvilleCity_Gym LOCALID_MAUVILLE_RIFT_KIRLIA linked",
+      "passed": true
+    },
+    {
+      "test": "Route102 LOCALID_LA_ROUTE102_RALTS linked",
+      "passed": true
+    },
+    {
+      "test": "MtChimney LOCALID_LA_CHIMNEY_PIKACHU linked",
+      "passed": true
+    },
+    {
+      "test": "MtChimney LOCALID_LA_CHIMNEY_CHARIZARD linked",
+      "passed": true
+    },
+    {
+      "test": "MtChimney LOCALID_LA_CHIMNEY_SHARPEDO linked",
+      "passed": true
+    },
+    {
+      "test": "MtChimney LOCALID_LA_CHIMNEY_CAMERUPT linked",
+      "passed": true
+    },
+    {
+      "test": "MtChimney LOCALID_LA_CHIMNEY_MAY_PARTNER linked",
+      "passed": true
+    },
+    {
+      "test": "Route103 LOCALID_LA_ROUTE103_PIKACHU linked",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "a06247587ab5948f5bd2bf1d68c978ac9c04b3016375faead56c251705c09bbc"
+}

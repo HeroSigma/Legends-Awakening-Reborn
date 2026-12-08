@@ -2798,3 +2798,5 @@ Text_LegacyFeatureDisabled:
 .include "data/maps/Galar_42_15_Wild_Area/scripts.inc"
 
 .include "data/scripts/legends_plates.inc"
+
+	.include "data/scripts/legends_aces.inc"

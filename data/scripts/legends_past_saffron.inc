@@ -1223,8 +1223,7 @@ LegendsPastSilph_FloorSign_11_Text:
 LegendsPastSilph_Kirlia::
     lockall
     faceplayer
-    playmoncry SPECIES_KIRLIA, CRY_MODE_NORMAL
-    waitmoncry
+    call LegendsAces_Greeting
     setvar VAR_LAST_TALKED, LOCALID_ASHES_SILPH_WALLY
     goto LegendsAshes_WallySilph
 

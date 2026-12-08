@@ -1,0 +1,9 @@
+# Ace Pokemon greetings
+
+All fourteen currently placed character-ace events across nine maps now have their own vocal response and species cry. Previously some only cried, some had no script, and others opened the trainer's scene directly. These include Red's Pikachu, Wally's Ralts/Kirlia, the Chimney Charizard, Sharpedo, Camerupt and May's evolving partner, and Silph Mewtwo.
+
+`LegendsAces_Greeting` clears the trainer speaker name, resolves the selected object's actual species, plays its normal cry and displays a short vocal line. Examples are Pikachu's "Pikaaaaaa!" and Charizard's "Charrrr!". Dynamic graphics, shiny bits and Mega forms resolve correctly; May's Torchic/Combusken/Blaziken use their own lines and cries. Other roster species have a species-name greeting, allowing future placements to reuse `LegendsAces_Interact`.
+
+Story-linked interactions retain their original continuation after the greeting: Route 103, Mauville Gym, the Power Plant, Silph Kirlia and Mewtwo. Trainer scripts, scene gates, rewards, shiny flags and partner progression remain unchanged. Future roster entries are supported by the greeting helper; this change does not place additional characters.
+
+Validation: full ROM build passed. `tools/la_world/story/test_ace_interactions.py` passed 162 native mGBA checks using a disposable battery, covering every roster species plus evolving partners, variable graphics, exact cry species, short terminated text, five real field greeting flows and restored controls, and all thirteen changed map links. The four story wrappers explicitly continue to their original script; the existing Silph Kirlia continuation is retained. `placements.json` records all changed map references; `validation.json` includes the tested ROM hash. Screenshots capture actual field dialogue.
