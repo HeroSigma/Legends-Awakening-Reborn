@@ -216,3 +216,7 @@ User says Porymap is always closed; do not routinely ask them to close it again 
 ## Rival ace level advantage (2026-12-07)
 
 Named rival aces use min(100, current player level cap + 1). This applies only to slot 5 of Brendan/May route teams, Wally teams, Red, Leaf/Green, Silver's Rustboro team and Barry's Route 110 team. Other slots and non-rival trainers retain existing scaling. Use LegendsTrainer_MemberLegalForTrainer for contextual trainer audits; generic MemberLegal remains strict. Build legal species and moves at the ace's actual level. Player EXP caps and Wally's post-League Flygon progression remain unchanged. May's Chimney field evolution uses the same ace level.
+
+## Hoopa introduction and mountain reunion
+
+FLAG_UNUSED_0x91C is FLAG_LA_KNOWS_HOOPA; FLAG_UNUSED_0x91D is FLAG_LA_UNDERSTANDS_POKEMON. The Pokedex names Hoopa before departure. New Silph escapes return to Mt Chimney (10,8), with VAR_LA_ASHES_STATE 5 pending the mountain reunion and 6 after the Paradigm report. Mt Chimney TEMP_8 hides the temporary returning Wally/Kirlia; TEMP_7 controls the portal. Hoopa's first telepathic invitation establishes Pokemon understanding before its companion/gift flags are granted. Preserve the level-50 joining requirement and native PC/full-storage handling. Flannery's existing town-to-Gym scene remains available when the player subsequently reaches Lavaridge.

@@ -2543,3 +2543,7 @@
 #define FLAG_LA_LEGEND_PLATE_AWAKENED FLAG_UNUSED_0x919
 
 #define FLAG_LA_ROWAN_STARTER FLAG_UNUSED_0x91A // One Sinnoh research partner; reserved
+
+// Hoopa introduction and first Pokemon-language connection.
+#define FLAG_LA_KNOWS_HOOPA FLAG_UNUSED_0x91C
+#define FLAG_LA_UNDERSTANDS_POKEMON FLAG_UNUSED_0x91D

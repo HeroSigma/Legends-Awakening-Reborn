@@ -20,6 +20,7 @@
 #include "constants/maps.h"
 #include "constants/vars.h"
 #include "constants/map_types.h"
+#include "constants/map_event_ids.h"
 #define HOOPA_LOCAL_ID LA_HOOPA_LOCAL_ID
 // Three completed player positions keep Hoopa behind the normal follower.
 static EWRAM_DATA s16 sTrail[3][2] = {0};
@@ -35,6 +36,12 @@ bool32 LegendsAshes_IsSilph(void)
 }
 void LegendsAshes_SetGraphics(void)
 {
+    // Completed older saves keep their established Hoopa relationship.
+    if (VarGet(VAR_LA_ASHES_STATE) >= 6 && (FlagGet(FLAG_LA_HOOPA_COMPANION) || FlagGet(FLAG_LA_HOOPA_JOINED)))
+    {
+        FlagSet(FLAG_LA_KNOWS_HOOPA);
+        FlagSet(FLAG_LA_UNDERSTANDS_POKEMON);
+    }
     VarSet(VAR_OBJ_GFX_ID_D, GetGraphicsIdForMon(SPECIES_HOOPA, FALSE, FALSE));
     VarSet(VAR_OBJ_GFX_ID_E, GetGraphicsIdForMon(SPECIES_MEWTWO, TRUE, FALSE));
     VarSet(VAR_OBJ_GFX_ID_F, GetGraphicsIdForMon(SPECIES_KIRLIA, TRUE, FALSE));
@@ -197,4 +204,11 @@ void LegendsChimney_SetGraphics(void)
     u32 cap = min(MAX_LEVEL, GetCurrentLevelCap() + 1);
     enum Species mayPartner = cap >= 36 ? SPECIES_BLAZIKEN : cap >= 16 ? SPECIES_COMBUSKEN : SPECIES_TORCHIC;
     VarSet(VAR_OBJ_GFX_ID_B, GetGraphicsIdForMon(mayPartner, TRUE, FALSE));
+}
+
+void LegendsHoopa_ShowStandalone(void)
+{
+    u8 id = GetObjectEventIdByLocalId(LOCALID_ASHES_CHIMNEY_HOOPA);
+    if (id < OBJECT_EVENTS_COUNT)
+        ObjectEventSetGraphicsId(&gObjectEvents[id], GetGraphicsIdForMon(SPECIES_HOOPA, FALSE, FALSE));
 }

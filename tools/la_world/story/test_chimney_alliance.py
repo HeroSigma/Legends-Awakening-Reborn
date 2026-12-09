@@ -50,6 +50,7 @@ finish('full_summit_aftermath')
 check('native_completion',flag('FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY'))
 check('hoopa_continuity',flag('FLAG_LA_CHIMNEY_RESONANCE'))
 for n,xy in [('LOCALID_LA_CHIMNEY_RED',(14,7)),('LOCALID_LA_CHIMNEY_PIKACHU',(15,7))]:check('summit_'+n,actor(n)==xy)
+check('summit_partner_has_own_tile',actor('LOCALID_LA_CHIMNEY_MAY_PARTNER')==(15,8))
 print(shot('chimney_alliance_summit'),flush=True)
 # Real west stairs also align the player without crossing the ace standoff.
 invoke('FlagClear',c['FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY'])

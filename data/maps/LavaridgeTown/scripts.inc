@@ -39,7 +39,7 @@ LavaridgeTown_EventScript_HideMapNamePopup::
 	return
 
 LavaridgeTown_OnFrame:
-	map_script_2 VAR_TEMP_6, 0, LegendsAshes_Returned
+	map_script_2 VAR_TEMP_6, 0, LegendsHoopa_LegacyReturnRedirect
 	map_script_2 VAR_LAVARIDGE_TOWN_STATE, 1, LavaridgeTown_EventScript_RivalGiveGoGoggles
 	.2byte 0
 

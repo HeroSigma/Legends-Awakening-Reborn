@@ -2800,3 +2800,5 @@ Text_LegacyFeatureDisabled:
 .include "data/scripts/legends_plates.inc"
 
 	.include "data/scripts/legends_aces.inc"
+
+	.include "data/scripts/legends_hoopa_return.inc"

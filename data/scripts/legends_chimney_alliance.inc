@@ -1,6 +1,7 @@
 @ Mt. Chimney: allied blockade, backup call and three consecutive single battles.
 ChimneyAlliance_Transition::
     callnative LegendsChimney_SetGraphics
+    goto_if_eq VAR_LA_ASHES_STATE, 5, LegendsHoopa_ReturnStaging
     setflag FLAG_TEMP_3
     clearflag FLAG_TEMP_2
     goto_if_set FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY, ChimneyAlliance_CompletedMap
@@ -29,6 +30,7 @@ ChimneyAlliance_Transition::
     setobjectxyperm LOCALID_LA_CHIMNEY_RESERVE, 25, 20
     return
 ChimneyAlliance_CompletedMap:
+    goto_if_eq VAR_LA_ASHES_STATE, 5, LegendsHoopa_ReturnStaging
     setflag FLAG_TEMP_2
     setflag FLAG_LA_CHIMNEY_MAGMA_BEATEN
     setflag FLAG_LA_CHIMNEY_AQUA_BEATEN
@@ -39,7 +41,7 @@ ChimneyAlliance_CompletedMap:
     clearflag FLAG_TEMP_3
     clearflag FLAG_TEMP_6
     setobjectxyperm LOCALID_LA_CHIMNEY_CHARIZARD, 8, 8
-    setobjectxyperm LOCALID_LA_CHIMNEY_MAY_PARTNER, 12, 8
+    setobjectxyperm LOCALID_LA_CHIMNEY_MAY_PARTNER, 15, 8
     setobjectxyperm LOCALID_LA_CHIMNEY_RED, 14, 7
     setobjectxyperm LOCALID_LA_CHIMNEY_PIKACHU, 15, 7
     setobjectxyperm LOCALID_ASHES_CHIMNEY_MAY, 13, 8
@@ -50,6 +52,7 @@ ChimneyAlliance_PartyGone:
 ChimneyAlliance_Return:
     return
 ChimneyAlliance_Frame:
+    map_script_2 VAR_LA_ASHES_STATE, 5, LegendsHoopa_ChimneyReturn
     map_script_2 VAR_LA_CHIMNEY_GAUNTLET, 4, ChimneyAlliance_BackupArrives
     .2byte 0
 
@@ -239,8 +242,8 @@ ChimneyAlliance_SupportToSummit::
     addobject LOCALID_LA_CHIMNEY_PIKACHU
     setobjectxyperm LOCALID_ASHES_CHIMNEY_MAY, 13, 8
     setobjectxy LOCALID_ASHES_CHIMNEY_MAY, 13, 8
-    setobjectxyperm LOCALID_LA_CHIMNEY_MAY_PARTNER, 12, 8
-    setobjectxy LOCALID_LA_CHIMNEY_MAY_PARTNER, 12, 8
+    setobjectxyperm LOCALID_LA_CHIMNEY_MAY_PARTNER, 15, 8
+    setobjectxy LOCALID_LA_CHIMNEY_MAY_PARTNER, 15, 8
     addobject LOCALID_LA_CHIMNEY_MAY_PARTNER
     setobjectxyperm LOCALID_LA_CHIMNEY_CHARIZARD, 8, 8
     setobjectxy LOCALID_LA_CHIMNEY_CHARIZARD, 8, 8

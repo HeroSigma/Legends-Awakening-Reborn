@@ -147,6 +147,7 @@ Ashes_DownTwo:
     step_end
 
 LegendsAshes_ChimneyTransition::
+    setflag FLAG_TEMP_8
     special LegendsAshes_SetGraphics
     setobjectxyperm LOCALID_ASHES_CHIMNEY_HOOPA, 10, 7
     setflag FLAG_TEMP_6
@@ -197,6 +198,7 @@ LegendsAshes_MayRadioDone:
     delay 40
     playmoncry SPECIES_HOOPA, CRY_MODE_NORMAL
     waitmoncry
+    call LegendsHoopa_Identify
     setspeaker SP_NAME_PLAYER
     msgbox Ashes_Text_HoopaReturns, MSGBOX_DEFAULT
     setspeaker SP_NAME_MAY
@@ -216,11 +218,17 @@ LegendsAshes_EnterPast::
     goto_if_set FLAG_LA_CHIMNEY_RESONANCE, LegendsAshes_EnterPastChoice
     call LegendsAshes_ChimneyAftermath
 LegendsAshes_EnterPastChoice:
+    call LegendsHoopa_Identify
     setspeaker SP_NAME_PLAYER
     msgbox Ashes_Text_FollowHoopa, MSGBOX_YESNO
     goto_if_ne VAR_RESULT, YES, LegendsAshes_End
     closemessage
     special HealPlayerParty
+    setvar VAR_0x8004, LOCALID_ASHES_CHIMNEY_HOOPA
+    setvar VAR_0x8005, FALSE
+    callnative PlayDewfordHoopaAnimation
+    playmoncry SPECIES_HOOPA, CRY_MODE_NORMAL
+    delay 48
     setvar VAR_LA_ASHES_STATE, 4
     playse SE_WARP_IN
     warp MAP_KANTOAR_3_10_SAFFRONCITY, 33, 32
@@ -468,17 +476,13 @@ LegendsAshes_TwoGiovannis::
     setspeaker SP_NAME_WALLY
     msgbox Ashes_Text_HoopaRescue, MSGBOX_DEFAULT
     setspeaker SP_NAME_PLAYER
-    msgbox Ashes_Text_AcceptHoopa, MSGBOX_DEFAULT
-    setflag FLAG_LA_HOOPA_COMPANION
-    call LegendsAshes_TryHoopaGift
-    setspeaker SP_NAME_PLAYER
     msgbox Ashes_Text_EscapeTogether, MSGBOX_DEFAULT
     closemessage
     setflag FLAG_LA_WALLY_RESCUED
     clearflag FLAG_HIDE_VERDANTURF_TOWN_WANDAS_HOUSE_WALLY
     setvar VAR_LA_ASHES_STATE, 5
     playse SE_WARP_IN
-    warp MAP_LAVARIDGE_TOWN, 9, 11
+    warp MAP_MT_CHIMNEY, 10, 8
     waitstate
     end
 Ashes_GiovanniPresentExit:
@@ -508,7 +512,7 @@ LegendsAshes_LavaStartReturn:
     setvar VAR_TEMP_6, 0
     return
 LegendsAshes_LavaridgeFrame:
-    map_script_2 VAR_TEMP_6, 0, LegendsAshes_Returned
+    map_script_2 VAR_TEMP_6, 0, LegendsHoopa_LegacyReturnRedirect
     .2byte 0
 LegendsAshes_Returned::
     lockall
@@ -550,6 +554,7 @@ LegendsAshes_HoopaInteract::
     faceplayer
     special LegendsAshes_HoopaPrepare
     goto_if_eq VAR_RESULT, TRUE, LegendsAshes_HoopaJoin
+    goto_if_set FLAG_LA_UNDERSTANDS_POKEMON, LegendsHoopa_CompanionTalk
     setspeaker SP_NAME_NONE
     playmoncry SPECIES_HOOPA, CRY_MODE_NORMAL
     msgbox Ashes_Text_HoopaWaiting, MSGBOX_DEFAULT
@@ -626,7 +631,7 @@ Ashes_Text_WeReachedHim:
 Ashes_Text_MaySummitWork:
     .string "I've copied the recording for Birch.\nYour team needs a rest first.$"
 Ashes_Text_HoopaReturns:
-    .string "That ring… The same kind we saw\nnear Dewford!\pIs it showing us where Wally went?$"
+    .string "Hoopa… So those rings belong to you.\pThat was you near Dewford, wasn't it?\nCan this one take me to Wally?$"
 Ashes_Text_MayPortalChoice:
     .string "This signal is different from the\nnatural wormhole in the woods.\pBut we still don't know where\nit leads. You can prepare first.$"
 Ashes_Text_PortalPlan:

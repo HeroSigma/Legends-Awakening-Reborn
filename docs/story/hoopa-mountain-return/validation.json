@@ -1,0 +1,526 @@
+{
+  "checks": [
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Accept 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Accept 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Accept 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Back 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_BlueShock 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_BlueShock 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_BroughtYouBack 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_BroughtYouBack 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_CallParadigm 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_CallParadigm 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_CallStart 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ClockProof 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ClockProof 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Companion 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Companion 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Dex 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Dex 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Dex 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Dex 3",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_EscortWally 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_EscortWally 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_EscortWally 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_EscortWally 3",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_FirstThought 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_FirstThought 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_FirstThought 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_HearingYou 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_HearingYou 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Name 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Name 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_NewQuestions 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_NewQuestions 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_NextSteps 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_NextSteps 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_NextSteps 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_NextSteps 3",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_NextSteps 4",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_OakShock 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_OakShock 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_OakShock 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_OakShock 3",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_OakShock 4",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_OnlyCry 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_OnlyCry 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_OurWayHome 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_OurWayHome 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ParadigmAnswer 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ParadigmAnswer 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_RedRelief 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_RedRelief 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_RedShock 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_RedShock 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportGiovannis 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportGiovannis 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportGiovannis 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportGiovannis 3",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportHoopa 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportHoopa 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportHoopa 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportHoopa 3",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportTime 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportTime 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportTime 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ReportTime 3",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Seconds 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Seconds 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Stay 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Stay 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_Stay 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ThankYou 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_ThankYou 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_TimeDifference 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_TimeDifference 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_TimeDifference 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_TimeDifference 3",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_TimeShock 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_TimeShock 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_TooSoon 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_TooSoon 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WaitForHim 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WaitForHim 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WallyAccount 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WallyAccount 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WallyAccount 2",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WallyAccount 3",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WallyHome 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WallyHome 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WallyShock 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WallyShock 1",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WhatHappened 0",
+      "passed": true
+    },
+    {
+      "test": "font HoopaStory_Text_WhatHappened 1",
+      "passed": true
+    },
+    {
+      "test": "partner staged clear of Blue",
+      "passed": true
+    },
+    {
+      "test": "Hoopa visible before named introduction",
+      "passed": true
+    },
+    {
+      "test": "understanding not granted by Dex",
+      "passed": true
+    },
+    {
+      "test": "Dex records Hoopa identity",
+      "passed": true
+    },
+    {
+      "test": "Dex marks seen only",
+      "passed": true
+    },
+    {
+      "test": "no early companion",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "same mountain entry coordinates",
+      "passed": true
+    },
+    {
+      "test": "waiting gang LOCALID_LA_BLUE_CHIMNEY",
+      "passed": true
+    },
+    {
+      "test": "waiting gang LOCALID_LA_CHIMNEY_RED",
+      "passed": true
+    },
+    {
+      "test": "waiting gang LOCALID_ASHES_CHIMNEY_MAY",
+      "passed": true
+    },
+    {
+      "test": "waiting gang LOCALID_LA_CHIMNEY_PIKACHU",
+      "passed": true
+    },
+    {
+      "test": "waiting gang LOCALID_LA_CHIMNEY_CHARIZARD",
+      "passed": true
+    },
+    {
+      "test": "waiting gang LOCALID_LA_CHIMNEY_MAY_PARTNER",
+      "passed": true
+    },
+    {
+      "test": "Wally does not precede the player",
+      "passed": true
+    },
+    {
+      "test": "Wally walked clear of ring",
+      "passed": true
+    },
+    {
+      "test": "Kirlia follows Wally",
+      "passed": true
+    },
+    {
+      "test": "player clears portal lane",
+      "passed": true
+    },
+    {
+      "test": "Hoopa approaches player",
+      "passed": true
+    },
+    {
+      "test": "ability not granted before first exchange",
+      "passed": true
+    },
+    {
+      "test": "understanding established before report",
+      "passed": true
+    },
+    {
+      "test": "companion waits until invitation and report",
+      "passed": true
+    },
+    {
+      "test": "chapter completes on mountain",
+      "passed": true
+    },
+    {
+      "test": "low-cap Hoopa remains companion",
+      "passed": true
+    },
+    {
+      "test": "static Hoopa removed",
+      "passed": true
+    },
+    {
+      "test": "Flannery not moved remotely",
+      "passed": true
+    },
+    {
+      "test": "return never replays",
+      "passed": true
+    },
+    {
+      "test": "Wally heads home after leaving scene",
+      "passed": true
+    },
+    {
+      "test": "old completed companion save compatible",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "legacy pending return reaches mountain",
+      "passed": true
+    },
+    {
+      "test": "bedroom_spawn_0",
+      "passed": true
+    },
+    {
+      "test": "wake_and_no_exploration_supplies_0",
+      "passed": true
+    },
+    {
+      "test": "old owned Hoopa not duplicated",
+      "passed": true
+    },
+    {
+      "test": "old owned Hoopa not also a companion",
+      "passed": true
+    }
+  ],
+  "user_save_loaded": false,
+  "rom_sha256": "951750804e80266d8e1468729e3034c6ac7a54b61ccf1e34100ada1abfbb826b"
+}
